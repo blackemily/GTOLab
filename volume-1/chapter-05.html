@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Understanding Poker Ranges | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem;letter-spacing:.02em}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg .red{fill:#e58a85}.chapter-visual svg .gold{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg .green{fill:#6eaa83;stroke:#6eaa83}.chapter-visual svg .dark{fill:#17382f}.chapter-visual svg rect{fill:#17483c}.chapter-visual svg rect.gold{fill:#d7b46a}.chapter-visual svg rect.cell{fill:#286354;stroke:#497e6e;stroke-width:1}.chapter-visual svg .cards rect{fill:#f4eedf;stroke:#d7b46a}.chapter-visual svg .seat circle{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg ellipse{fill:#124638;stroke:#d6e5dc}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 310" role="img" aria-label="Poker ranges"><title>Poker ranges</title><g transform="translate(92 28)"><rect x="0" y="0" width="316" height="216" rx="8"/><g id="grid"><rect x="5" y="5" width="25" height="25" rx="3" class="gold"/><rect x="33" y="5" width="25" height="25" rx="3" class="cell"/><rect x="61" y="5" width="25" height="25" rx="3" class="cell"/><rect x="89" y="5" width="25" height="25" rx="3" class="gold"/><rect x="117" y="5" width="25" height="25" rx="3" class="cell"/><rect x="145" y="5" width="25" height="25" rx="3" class="cell"/><rect x="173" y="5" width="25" height="25" rx="3" class="gold"/><rect x="201" y="5" width="25" height="25" rx="3" class="cell"/><rect x="229" y="5" width="25" height="25" rx="3" class="cell"/><rect x="257" y="5" width="25" height="25" rx="3" class="gold"/><rect x="285" y="5" width="25" height="25" rx="3" class="cell"/><rect x="5" y="33" width="25" height="25" rx="3" class="cell"/><rect x="33" y="33" width="25" height="25" rx="3" class="cell"/><rect x="61" y="33" width="25" height="25" rx="3" class="gold"/><rect x="89" y="33" width="25" height="25" rx="3" class="cell"/><rect x="117" y="33" width="25" height="25" rx="3" class="cell"/><rect x="145" y="33" width="25" height="25" rx="3" class="gold"/><rect x="173" y="33" width="25" height="25" rx="3" class="cell"/><rect x="201" y="33" width="25" height="25" rx="3" class="cell"/><rect x="229" y="33" width="25" height="25" rx="3" class="gold"/><rect x="257" y="33" width="25" height="25" rx="3" class="cell"/><rect x="285" y="33" width="25" height="25" rx="3" class="cell"/><rect x="5" y="61" width="25" height="25" rx="3" class="cell"/><rect x="33" y="61" width="25" height="25" rx="3" class="gold"/><rect x="61" y="61" width="25" height="25" rx="3" class="cell"/><rect x="89" y="61" width="25" height="25" rx="3" class="cell"/><rect x="117" y="61" width="25" height="25" rx="3" class="gold"/><rect x="145" y="61" width="25" height="25" rx="3" class="cell"/><rect x="173" y="61" width="25" height="25" rx="3" class="cell"/><rect x="201" y="61" width="25" height="25" rx="3" class="gold"/><rect x="229" y="61" width="25" height="25" rx="3" class="cell"/><rect x="257" y="61" width="25" height="25" rx="3" class="cell"/><rect x="285" y="61" width="25" height="25" rx="3" class="gold"/><rect x="5" y="89" width="25" height="25" rx="3" class="gold"/><rect x="33" y="89" width="25" height="25" rx="3" class="cell"/><rect x="61" y="89" width="25" height="25" rx="3" class="cell"/><rect x="89" y="89" width="25" height="25" rx="3" class="gold"/><rect x="117" y="89" width="25" height="25" rx="3" class="cell"/><rect x="145" y="89" width="25" height="25" rx="3" class="cell"/><rect x="173" y="89" width="25" height="25" rx="3" class="gold"/><rect x="201" y="89" width="25" height="25" rx="3" class="cell"/><rect x="229" y="89" width="25" height="25" rx="3" class="cell"/><rect x="257" y="89" width="25" height="25" rx="3" class="gold"/><rect x="285" y="89" width="25" height="25" rx="3" class="cell"/><rect x="5" y="117" width="25" height="25" rx="3" class="cell"/><rect x="33" y="117" width="25" height="25" rx="3" class="cell"/><rect x="61" y="117" width="25" height="25" rx="3" class="gold"/><rect x="89" y="117" width="25" height="25" rx="3" class="cell"/><rect x="117" y="117" width="25" height="25" rx="3" class="cell"/><rect x="145" y="117" width="25" height="25" rx="3" class="gold"/><rect x="173" y="117" width="25" height="25" rx="3" class="cell"/><rect x="201" y="117" width="25" height="25" rx="3" class="cell"/><rect x="229" y="117" width="25" height="25" rx="3" class="gold"/><rect x="257" y="117" width="25" height="25" rx="3" class="cell"/><rect x="285" y="117" width="25" height="25" rx="3" class="cell"/><rect x="5" y="145" width="25" height="25" rx="3" class="cell"/><rect x="33" y="145" width="25" height="25" rx="3" class="gold"/><rect x="61" y="145" width="25" height="25" rx="3" class="cell"/><rect x="89" y="145" width="25" height="25" rx="3" class="cell"/><rect x="117" y="145" width="25" height="25" rx="3" class="gold"/><rect x="145" y="145" width="25" height="25" rx="3" class="cell"/><rect x="173" y="145" width="25" height="25" rx="3" class="cell"/><rect x="201" y="145" width="25" height="25" rx="3" class="gold"/><rect x="229" y="145" width="25" height="25" rx="3" class="cell"/><rect x="257" y="145" width="25" height="25" rx="3" class="cell"/><rect x="285" y="145" width="25" height="25" rx="3" class="gold"/><rect x="5" y="173" width="25" height="25" rx="3" class="gold"/><rect x="33" y="173" width="25" height="25" rx="3" class="cell"/><rect x="61" y="173" width="25" height="25" rx="3" class="cell"/><rect x="89" y="173" width="25" height="25" rx="3" class="gold"/><rect x="117" y="173" width="25" height="25" rx="3" class="cell"/><rect x="145" y="173" width="25" height="25" rx="3" class="cell"/><rect x="173" y="173" width="25" height="25" rx="3" class="gold"/><rect x="201" y="173" width="25" height="25" rx="3" class="cell"/><rect x="229" y="173" width="25" height="25" rx="3" class="cell"/><rect x="257" y="173" width="25" height="25" rx="3" class="gold"/><rect x="285" y="173" width="25" height="25" rx="3" class="cell"/></g><text x="158" y="248" class="small">Many possible combinations form one range</text></g></svg><figcaption>A range is a collection of hands, not one holding</figcaption></figure><h1 id="chapter-5-understanding-poker-ranges">Chapter 5 — Understanding
+Poker Ranges</h1>
+<p>A poker player never knows an opponent’s exact cards until the hand
+is shown. Every decision before the showdown is made with incomplete
+information. The most useful way to organize that uncertainty is to
+think in ranges: the collection of hands an opponent could reasonably
+hold after taking a particular action.</p>
+<p>A range is not a wild guess that includes every possible combination.
+It is a working estimate based on position, prior action, stack depth,
+and the choices the opponent has made. The estimate can be broad when
+little information is available and narrower as the hand develops.</p>
+<h2 id="from-one-hand-to-a-group-of-possible-hands">From one hand to a
+group of possible hands</h2>
+<p>Suppose a player raises from early position. It is possible that the
+player holds pocket aces, but it is also possible to hold kings, queens,
+ace-king, or other hands included in a sensible early-position opening
+range. The raise represents all of those possibilities.</p>
+<p>If the same player raises from the button after everyone folds, the
+range can be wider. There are fewer opponents left to act, and the
+button will have position after the flop. The action is still a raise,
+but the likely range is different because the circumstances are
+different.</p>
+<p>This is why a player should not automatically assign one premium hand
+to every raise. The action provides information, not certainty.</p>
+<h2 id="how-ranges-change-as-the-hand-develops">How ranges change as the
+hand develops</h2>
+<p>A range is filtered by each action. A player who calls a preflop
+raise may have many hands at first. If that player then calls a large
+bet on a coordinated flop, some of the weakest hands become less likely.
+If the player raises the turn, the range may become more concentrated
+around strong made hands and selected draws.</p>
+<p>This process is sometimes called narrowing a range. The player starts
+with a plausible group of hands and removes combinations that are less
+consistent with the action. It is not necessary to calculate every
+combination at the table. The goal is to make a disciplined estimate
+rather than focus on one imagined holding.</p>
+<h2 id="strong-medium-and-weak-parts-of-a-range">Strong, medium, and
+weak parts of a range</h2>
+<p>For practical decisions, it helps to divide a range into broad
+categories:</p>
+<ul>
+<li><strong>Strong hands:</strong> combinations that can comfortably bet
+for value or continue against substantial pressure.</li>
+<li><strong>Medium-strength hands:</strong> combinations with showdown
+value that may prefer checking, calling smaller bets, or controlling the
+pot.</li>
+<li><strong>Weak hands:</strong> combinations that have little chance of
+winning at showdown and may need to fold or occasionally bluff when the
+situation supports it.</li>
+</ul>
+<p>These categories are relative. Top pair can be strong on one board
+and medium-strength on another. A missed draw may be a weak hand at
+showdown but a reasonable bluff candidate if it has useful blockers and
+the betting story is credible.</p>
+<h2 id="your-own-range-matters-too">Your own range matters too</h2>
+<p>Range thinking is not only about reading opponents. It also helps
+organize the player’s own actions. If a player bets only strong hands,
+the betting range becomes too narrow and predictable. If the player bets
+every weak hand as a bluff, the range becomes too weak and can be called
+profitably.</p>
+<p>A balanced betting range contains a sensible relationship between
+value hands and bluffs. The exact relationship depends on the bet size
+and the situation. A practical player can begin by asking three
+questions:</p>
+<ol type="1">
+<li>Which worse hands can call this bet?</li>
+<li>Which better hands might fold?</li>
+<li>If the opponent calls, does this hand still have a reasonable chance
+to win?</li>
+</ol>
+<p>If there are no worse hands to call and no better hands to fold,
+betting may have little purpose. Checking may be better.</p>
+<h2 id="ranges-are-estimates-not-facts">Ranges are estimates, not
+facts</h2>
+<p>A common mistake is to treat a range estimate as certainty. Live
+players sometimes call raises with hands that a chart would normally
+fold. They sometimes make unusual bets with weak hands. The player
+should remain open to new information.</p>
+<p>A range is a tool for reasoning. It should become more accurate as
+evidence accumulates, but it should never be confused with knowledge of
+the hidden cards. If the action does not support a confident conclusion,
+the player should preserve uncertainty rather than invent a precise
+read.</p>
+<h2 id="a-practical-example">A practical example</h2>
+<p>A player opens from the cutoff and the big blind calls. The flop is
+J♠ 8♦ 4♣. The big blind checks and the cutoff bets small. The big blind
+calls.</p>
+<p>The big blind’s preflop calling range may include suited connectors,
+broadway hands, pocket pairs, and some weaker hands. After calling the
+flop, the big blind is less likely to hold hands with no pair, no draw,
+and no backdoor potential. The range may now contain J-x, 8-x, pocket
+pairs, straight backdoor possibilities, and occasional slow-played
+strong hands.</p>
+<p>On the turn, the cutoff should not think, “The opponent has a jack.”
+The opponent can have many hands. The next decision should account for
+the full group and how the turn card changes its composition.</p>
+<h2 id="chapter-takeaway">Chapter takeaway</h2>
+<p>Ranges are the foundation of practical GTO. Every action represents a
+group of possible hands, and that group changes as the hand develops.
+The player should estimate ranges from position and action, divide them
+into broad strength categories, and avoid treating guesses as facts.</p>
+<p><strong>At the table:</strong> Replace “What does the opponent have?”
+with “What hands could reasonably take this action?” That question
+produces better decisions.</p>
+<nav class="chapter-nav"><a class="prev" href="chapter-04.html">← Previous</a><a class="next" href="chapter-06.html">Next chapter →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

@@ -1,1 +1,291 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minimum Defense Frequency | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg rect{fill:#17483c}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 280" role="img" aria-label="Minimum Defense Frequency diagram"><title>Minimum Defense Frequency</title><rect x="55" y="50" width="390" height="48" rx="9"/><text x="250" y="80">POT $100 · BET $50</text><rect x="55" y="125" width="260" height="35" rx="7"/><rect x="315" y="125" width="130" height="35" rx="7"/><text x="185" y="148">DEFEND ~66.7%</text><text x="380" y="148">FOLD</text><text x="250" y="220" class="small">Range-level benchmark, not a hand-by-hand rule</text></svg><figcaption>The theoretical defense benchmark falls as the opponent’s bet grows relative to the pot.</figcaption></figure><h1>Chapter 30 — Minimum Defense Frequency</h1><p>Minimum Defense Frequency (MDF) is a theoretical guide to how often a range must continue against a bet to prevent an opponent from profiting automatically with any two cards. It is a range-level concept, not a command to call with a particular weak hand.</p><h2><h2>The basic relationship</h2><p>In a simplified heads-up situation, MDF = pot ÷ (pot + bet). If the pot is $100 and the opponent bets $50, MDF is 100 ÷ 150, or about 66.7%. The defending range would continue roughly two-thirds of the time in the theoretical model.</p><h2>What the number means</h2><p>If you fold more often than this threshold, a perfectly chosen zero-equity bluff could profit immediately with any two cards under the model’s assumptions. Defending enough prevents that automatic profit. It does not mean every hand should call, and it does not mean the opponent is actually bluffing at the required frequency.</p><h2>Select hands that can continue</h2><p>Strong made hands naturally continue. Then consider hands with useful equity, draws, pairs with relevant blockers, and hands that can improve. The weakest parts of the range are folded. The exact selection depends on board texture, position, prior action, and which hands reached this street.</p><h2>Why live low-stakes play needs judgment</h2><p>MDF assumes a balanced opponent who can bluff appropriately and a simplified betting situation. Many live opponents do not bluff enough in certain large-bet spots. Against a player whose range is clearly value-heavy, folding more than theoretical MDF can be correct. Conversely, do not assume every bet is always strong.</p><h2>Avoid the two extremes</h2><p>Calling every bet to “defend enough” burns money. Folding nearly everything makes you easy to bluff. Use MDF as a diagnostic: if you fold too often across similar situations, examine whether your range is under-defended. Then use the opponent’s actual tendencies and the board to choose hands.</p><h2>Practical application</h2><p>Learn the relationship between pot size and bet size. Treat the calculated frequency as a reference point for the range, then select the best hands to continue. Never force a marginal bluff-catcher into a call solely to satisfy a percentage.</p><h2>Chapter takeaway</h2><p>MDF is a range-level benchmark. It helps identify over-folding, but it does not override evidence that an opponent’s betting range is unusually strong.</p><nav class="chapter-nav"><a class="prev" href="chapter-29.html">← Previous</a><a class="next" href="chapter-31.html">Next →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minimum Defense Frequency | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 30 — Minimum Defense Frequency</h1><p>A poker player does not have to call every bet to prevent an opponent from bluffing profitably.</p>
+<p>However, folding too frequently creates an opportunity for opponents to exploit that behavior.</p>
+<h2>Imagine a player who folds almost every time an opponent makes a substantial bet. The</h2><p>opponent does not need a strong hand to make money. The opponent can simply bluff more often, knowing that the player will surrender too many pots.</p>
+<p>This is one of the problems that Game Theory Optimal poker attempts to solve.</p>
+<h2>Minimum Defense Frequency, commonly called MDF, provides a mathematical guideline for</h2><p>how often a player should continue against an opponent's bet to prevent that opponent from automatically profiting with bluffs.</p>
+<h2>MDF is particularly useful when studying balanced poker strategy because it connects bet</h2><p>sizing, bluffing, calling, and folding into one practical concept.</p>
+<p>The objective is not to call every bet or defend every hand.</p>
+<h2>The objective is to avoid folding so frequently that an opponent can exploit the player's strategy</h2><p>with automatic bluffs.</p>
+<p>1. What Is Minimum Defense Frequency? Minimum Defense Frequency is the minimum percentage of a player's range that must continue against a bet to prevent an opponent from making an automatic profit with a completely unsuccessful bluff.</p>
+<p>In practical terms, MDF answers this question:</p>
+<h2>How often must a player defend against a bet so that an opponent cannot profit simply</h2><p>by bluffing every time?</p>
+<p>The answer depends on the size of the bet relative to the pot.</p>
+<p>A small bet requires the defending player to continue more frequently.</p>
+<p>A large bet allows the defending player to fold more frequently.</p>
+<h2>This relationship is important because the opponent risks different amounts of money</h2><p>depending on the size of the bet.</p>
+<h2>For example, an opponent betting $25 into a $100 pot risks relatively little to win the existing</h2><p>pot.</p>
+<p>An opponent betting $100 into the same pot risks considerably more.</p>
+<h2>The larger the bet, the less frequently the defender must continue to prevent an automatic profit</h2><p>from a zero-equity bluff.</p>
+<p>2. The MDF Formula The basic formula is:</p>
+<h2>[</h2><p>MDF=\frac{\text{Pot}}{\text{Pot}+\text{Bet}} ]</p>
+<p>The pot is the amount already in the middle before the opponent makes the bet.</p>
+<p>The bet is the amount the opponent wagers.</p>
+<h2>The result is the minimum percentage of the defending player's range that should continue</h2><p>under the simplified MDF model.</p>
+<p>Consider a pot of $100.</p>
+<p>An opponent bets $50.</p>
+<p>The calculation is:</p>
+<h2>[</h2><p>MDF=\frac{100}{100+50} ]</p>
+<h2>[</h2><p>MDF=0.667 ]</p>
+<p>The minimum defense frequency is approximately 66.7%.</p>
+<h2>The player should therefore continue with approximately two-thirds of the relevant range and</h2><p>fold approximately one-third.</p>
+<p>Continuing does not necessarily mean calling every hand.</p>
+<p>It can include calling and raising.</p>
+<h2>The calculation describes how frequently the range should defend, not which individual hands</h2><p>must defend.</p>
+<p>3. How Bet Size Changes MDF The relationship between bet size and minimum defense frequency is straightforward.</p>
+<h2>As the opponent increases the size of the bet, the defending player is allowed to fold a larger</h2><p>percentage of the range.</p>
+<p>The following table shows the relationship.</p>
+<h2>Opponent's           Minimum defense</h2><p>bet                  frequency 25% of pot      80% 33% of pot      75% 50% of pot      66.7% 66.7% of pot    60% 75% of pot      57.1% 100% of pot     50% 125% of pot     44.4% 150% of pot     40% 200% of pot     33.3%</p>
+<p>The table reveals an important principle.</p>
+<p>Small bets require wider defense. Large bets permit tighter defense.</p>
+<p>Suppose the pot contains $100.</p>
+<p>An opponent makes a $25 bet.</p>
+<h2>The defender needs to continue with approximately 80% of the range under the simplified MDF</h2><p>calculation.</p>
+<p>If the opponent instead bets $100, the defender needs to continue with only 50%.</p>
+<h2>The opponent's larger bet creates more pressure and makes folding a greater portion of the</h2><p>range mathematically acceptable.</p>
+<h2>This does not mean every large bet should be respected or every small bet should be called. It</h2><p>establishes a theoretical baseline for defending a range.</p>
+<p>4. Why MDF Matters MDF is important because poker opponents can use bet sizing to pressure players into folding too frequently.</p>
+<p>Consider a player who folds 75% of the time whenever an opponent bets half the pot.</p>
+<p>The theoretical MDF for that bet size is approximately 66.7%.</p>
+<p>The player is defending only 25% of the range.</p>
+<p>An opponent who recognizes this weakness can increase the frequency of bluffs.</p>
+<p>The opponent does not need to hold a strong hand every time.</p>
+<p>The defender is surrendering too many pots.</p>
+<h2>Now consider a player who continues with approximately 67% of the range against the same</h2><p>bet.</p>
+<h2>The opponent cannot automatically profit by bluffing with every hand that has no chance of</h2><p>winning at showdown.</p>
+<p>The defender has removed that simple source of exploitation.</p>
+<p>This is the central purpose of MDF.</p>
+<p>It makes excessive folding more difficult to exploit.</p>
+<p>5. MDF Does Not Mean Calling 67% of Hands One of the most common misunderstandings about MDF is the belief that a player must call a certain percentage of hands.</p>
+<p>That is not what the formula says.</p>
+<p>MDF describes the percentage of a range that should continue.</p>
+<p>The continuing range may contain:</p>
+<ul><li>Calls with strong hands.</li><li>Calls with medium-strength hands.</li><li>Calls with selected draws.</li><li>Raises with very strong hands.</li><li>Raises with selected bluffs or semi-bluffs.</li></ul>
+<p>For example, if the opponent bets half the pot, the theoretical MDF is approximately 66.7%.</p>
+<p>The defender might construct a continuing range that includes:</p>
+<ul><li>All very strong hands.</li><li>Most strong one-pair hands.</li><li>Selected medium-strength hands.</li><li>Appropriate draws.</li><li>Some hands that can profitably raise.</li></ul>
+<p>The remaining hands fold.</p>
+<p>The exact composition depends on the board, position, ranges, and available actions.</p>
+<p>A player should not randomly select two-thirds of the hands in a range and call with them.</p>
+<p>Hand strength and the characteristics of the situation still matter.</p>
+<p>6. MDF and the Mathematics of Bluffing MDF is closely connected to the profitability of a bluff.</p>
+<p>Consider a pot containing $100.</p>
+<p>An opponent bets $50.</p>
+<p>The opponent is risking $50 to win the $100 already in the pot.</p>
+<p>If the defender folds, the opponent wins the pot.</p>
+<h2>If the defender calls and the opponent's bluff has no chance of winning, the opponent loses the</h2><p>$50 bet.</p>
+<p>The opponent's expected value from a pure bluff is:</p>
+<ul><li>If the defender folds: +$100.</li><li>If the defender calls: −$50.</li></ul>
+<p>The break-even fold frequency is:</p>
+<h2>[</h2><p>\frac{50}{100+50}=33.3% ]</p>
+<h2>The opponent needs the defender to fold approximately one-third of the time to make the bluff</h2><p>break even.</p>
+<p>If the defender folds more frequently than that, the bluff becomes profitable.</p>
+<p>If the defender folds less frequently, the bluff loses money under these simplified assumptions.</p>
+<p>The defending player's MDF is the complementary percentage:</p>
+<h2>[</h2><p>100%-33.3%=66.7% ]</p>
+<p>This explains why the MDF formula works.</p>
+<h2>It is designed to prevent an opponent's completely unsuccessful bluffs from becoming</h2><p>automatically profitable because of excessive folding.</p>
+<p>7. MDF and Balanced Defense A balanced defensive strategy does not call every bet.</p>
+<p>It distributes calls, raises, and folds across the range in a way that makes the strategy difficult to exploit.</p>
+<p>Consider a player defending against a half-pot bet.</p>
+<p>The theoretical MDF is approximately 66.7%.</p>
+<p>The player needs enough continuing hands to discourage automatic bluffing.</p>
+<h2>However, the player should not defend with every weak hand merely to reach the required</h2><p>percentage.</p>
+<p>A balanced defense should include hands with appropriate characteristics.</p>
+<p>These may include:</p>
+<h2>Strong made hands</h2>
+<h2>Sets, two pair, overpairs, and strong top-pair combinations often belong in the continuing range,</h2><p>depending on the board and betting action.</p>
+<h2>Medium-strength hands</h2>
+<h2>Some one-pair hands can be useful bluff catchers, particularly when the opponent has enough</h2><p>potential bluffs.</p>
+<h2>Drawing hands</h2>
+<h2>Flush draws, straight draws, and combination draws may continue because they have the</h2><p>potential to improve.</p>
+<h2>Hands suitable for raising</h2>
+<p>Some strong hands and selected draws may be better used as raises rather than calls.</p>
+<h2>Hands that should fold</h2>
+<h2>Weak holdings with little showdown value, poor improvement prospects, or unfavorable blockers</h2><p>may be folded.</p>
+<h2>The goal is to construct a range that can withstand pressure without continuing with too many</h2><p>unprofitable hands.</p>
+<p>8. MDF on Different Board Textures The MDF formula itself does not change because of the board.</p>
+<p>However, the hands available for defense do change.</p>
+<p>This is an important distinction.</p>
+<h2>A theoretical calculation might suggest continuing with 66.7% of the range against a half-pot</h2><p>bet.</p>
+<p>But the actual board may leave the defender with very few strong hands.</p>
+<h2>Dry boards</h2><p>Consider a board such as:</p>
+<h2>K♣ 7♦ 2♠</h2>
+<p>The board is relatively disconnected and contains few immediate draws.</p>
+<p>A player who defended before the flop may have several reasonable one-pair hands.</p>
+<h2>Depending on the ranges involved, the defender may be able to continue with a substantial</h2><p>number of hands.</p>
+<h2>Wet boards</h2><p>Consider a board such as:</p>
+<h2>J♠ 10♠ 8♦</h2>
+<p>This board contains straight and flush possibilities.</p>
+<p>Some hands have significant drawing equity.</p>
+<p>Other hands may be vulnerable to numerous turn cards.</p>
+<p>The defending player must consider the available draws and the opponent's range.</p>
+<h2>A hand that might be a comfortable call on a dry board may be much less attractive on a</h2><p>coordinated board.</p>
+<h2>Paired boards</h2><p>Consider:</p>
+<h2>Q♣ 7♦ 7♠</h2>
+<p>The board has a different structure.</p>
+<p>Some hands have showdown value, while others may have difficulty improving.</p>
+<p>The defender should evaluate how the board interacts with both ranges.</p>
+<p>MDF does not eliminate the need to understand board texture.</p>
+<h2>It simply provides a baseline for how frequently the range should defend under the simplified</h2><p>model.</p>
+<p>9. MDF and Position Position influences the quality of defensive decisions.</p>
+<h2>A player in position generally has more information because the opponent acts first on later</h2><p>streets.</p>
+<p>A player out of position must make decisions without knowing what the opponent will do next.</p>
+<p>This affects the practical value of continuing with marginal hands.</p>
+<p>Consider two situations.</p>
+<p>Situation A: The player is in position.</p>
+<p>The player calls a flop bet and will act after the opponent on the turn.</p>
+<h2>The player may have more opportunities to control the pot, take a free card, or respond to the</h2><p>opponent's action.</p>
+<p>Situation B: The player is out of position.</p>
+<p>The player calls the same flop bet but must act first on the turn.</p>
+<p>The opponent may apply additional pressure.</p>
+<p>The player may be forced to make another difficult decision.</p>
+<h2>The theoretical MDF calculation for the immediate bet is unchanged, but the practical quality of</h2><p>the available calls can differ.</p>
+<p>This is one reason a player should not use MDF as an automatic calling rule.</p>
+<p>10. MDF Across Multiple Streets MDF becomes more complicated when the hand continues beyond the current betting round.</p>
+<p>A player may defend against a flop bet and then face another bet on the turn.</p>
+<p>The player may defend again on the river.</p>
+<p>Each street introduces new information and changes the range of possible hands.</p>
+<p>Suppose a player calls a flop bet with a medium-strength hand.</p>
+<p>The turn brings a card that completes a possible straight.</p>
+<p>The opponent makes another large bet.</p>
+<p>The player should not assume that the original flop defense requires another call.</p>
+<p>The turn is a new decision.</p>
+<p>The player must evaluate:</p>
+<ul><li>The new pot size.</li><li>The new bet size.</li><li>The changed board.</li><li>The opponent's remaining range.</li><li>The player's current equity.</li><li>The possibility of future betting.</li></ul>
+<p>The player may correctly defend on the flop and fold on the turn.</p>
+<p>That is not inconsistent.</p>
+<p>The information available has changed.</p>
+<h2>MDF should be applied to the relevant betting decision, not treated as a commitment to continue</h2><p>throughout the hand.</p>
+<p>11. Why MDF Is Not an Absolute Rule in Live Low-Stakes Poker MDF is a useful theoretical concept, but live low-stakes games require practical judgment.</p>
+<h2>Many 2 and 3 opponents do not bluff frequently enough to make strict MDF defense profitable</h2><p>against them.</p>
+<p>Some players make large bets almost exclusively with strong hands.</p>
+<p>Others call too frequently and rarely bluff.</p>
+<p>Some players use bet sizing that does not correspond to a balanced strategy.</p>
+<p>Against these opponents, blindly defending according to MDF can cost money.</p>
+<p>Consider a player who makes a pot-sized river bet.</p>
+<p>The theoretical MDF is 50%.</p>
+<h2>But suppose the opponent is an unusually straightforward player who almost never bluffs on the</h2><p>river.</p>
+<p>The defender may not have enough equity to call with half the range.</p>
+<p>Folding more than 50% may be the correct practical decision.</p>
+<p>The player is not required to defend against bluffs that the opponent rarely makes.</p>
+<h2>The difference between theoretical and practical defense</h2>
+<h2>Theoretical MDF assumes a simplified strategic environment in which the opponent may choose</h2><p>an appropriate bluffing frequency.</p>
+<p>Real opponents do not always behave that way.</p>
+<p>A practical player should therefore distinguish between:</p>
+<ul><li>Defending against a theoretically balanced opponent.</li><li>Defending against an opponent who bluffs too frequently.</li><li>Defending against an opponent who bluffs too rarely.</li><li>Defending against an opponent whose betting patterns are not yet known.</li></ul>
+<h2>The strongest practical approach begins with sound theoretical principles and adjusts when</h2><p>reliable information becomes available.</p>
+<p>12. When to Defend More Than MDF MDF is a minimum theoretical defense guideline against a zero-equity bluff under simplified assumptions.</p>
+<p>There are situations where continuing more frequently can be appropriate.</p>
+<h2>When the opponent bluffs too often</h2><p>If an opponent bluffs more frequently than a balanced strategy would require, the player may need to call more often.</p>
+<p>The opponent is putting too much money into the pot with weak hands.</p>
+<p>Folding too frequently allows the opponent to profit.</p>
+<h2>When the opponent uses small bets</h2><p>Small bets require relatively wide defense.</p>
+<p>If the opponent bets only 25% of the pot, the theoretical MDF is 80%.</p>
+<p>Folding too frequently against these bets can surrender too much value.</p>
+<h2>When the player's range contains many strong hands</h2><p>A board may favor the defender's range.</p>
+<h2>The defender may have enough strong hands and suitable bluff catchers to continue</h2><p>comfortably.</p>
+<h2>When the opponent's range contains many bluffs</h2>
+<h2>If the opponent has a large number of missed draws or weak hands, calling may become more</h2><p>attractive.</p>
+<h2>The player should consider the entire betting sequence rather than treating the final bet in</h2><p>isolation.</p>
+<p>13. When to Defend Less Than MDF There are also situations where folding more frequently than the theoretical MDF is correct.</p>
+<h2>Against opponents who rarely bluff</h2><p>Some live players make large bets only when they have strong hands.</p>
+<p>Against these players, marginal bluff catchers may not be worth calling.</p>
+<h2>When the board strongly favors the opponent</h2><p>A board may create a situation where the opponent has many more strong combinations.</p>
+<p>The defender may have fewer hands that can comfortably continue.</p>
+<h2>When the opponent's range is unusually strong</h2><p>A player who calls a flop bet, calls a turn bet, and then makes a large river bet may have a much stronger range than a player who makes the same bet immediately on the flop.</p>
+<p>The action sequence matters.</p>
+<h2>When rake and practical costs matter</h2><p>In live cash games, rake reduces the amount of money available to players.</p>
+<h2>Marginal calls that appear close to break-even before rake may become unprofitable after</h2><p>accounting for the actual game conditions.</p>
+<p>The player should not defend simply to satisfy a theoretical percentage.</p>
+<p>14. MDF and Bluff Catchers A bluff catcher is a hand that is usually behind an opponent's value hands but can beat the opponent's bluffs.</p>
+<p>For example, a player holds second pair on the river.</p>
+<p>The opponent makes a large bet.</p>
+<h2>The player's hand may beat missed flush draws and other bluffs, but lose to most stronger</h2><p>made hands.</p>
+<p>The decision depends on how frequently the opponent is bluffing.</p>
+<p>MDF can help explain why the defender needs some bluff catchers in the continuing range.</p>
+<p>However, it does not establish that every medium-strength hand should call.</p>
+<p>A bluff catcher must still have enough equity to justify the price.</p>
+<p>Suppose the pot contains $100 and the opponent bets $100.</p>
+<p>The player must call $100 to compete for a final pot of $300.</p>
+<p>The required equity is:</p>
+<h2>[</h2><p>\frac{100}{300}=33.3% ]</p>
+<p>The player needs to win at least one-third of the time to break even before considering rake.</p>
+<p>If the opponent's range contains too few bluffs, the player should fold.</p>
+<h2>The theoretical MDF for the pot-sized bet is 50%, but the player may have a reason to defend</h2><p>less frequently against this particular opponent.</p>
+<h2>This demonstrates the difference between defending a range in theory and evaluating an</h2><p>individual hand in practice.</p>
+<p>15. MDF and the Importance of Bet Sizing MDF also helps explain why bet sizing is a strategic weapon.</p>
+<p>A player who makes a large bet can force an opponent to defend less frequently.</p>
+<p>A player who makes a small bet allows the opponent to continue with a wider range.</p>
+<p>Consider a $100 pot.</p>
+<p>An opponent has three choices:</p>
+<h2>Bet        Bet</h2><p>MDF size     amount Small    $25           80% 66.7 Medium $50 % Large    $100          50%</p>
+<p>The large bet creates greater pressure.</p>
+<p>However, the player making the bet is risking more money.</p>
+<p>The larger bet must therefore be supported by an appropriate range and strategy.</p>
+<p>A large bet is not automatically better than a small one.</p>
+<p>The player must consider:</p>
+<ul><li>Which hands are betting for value.</li><li>Which hands are bluffing.</li><li>How often the opponent is likely to fold.</li><li>How much equity the betting range has when called.</li><li>Whether the board supports the chosen size.</li></ul>
+<h2>MDF helps explain the defender's response, while expected value helps evaluate the bettor's</h2><p>decision.</p>
+<p>16. A Practical MDF Decision System A live player can use the following process when facing a bet.</p>
+<p>Step 1: Identify the pot size.</p>
+<p>Determine how much money is in the pot before the opponent's bet.</p>
+<p>Step 2: Identify the bet size.</p>
+<p>Compare the bet with the existing pot.</p>
+<p>Step 3: Estimate the theoretical MDF.</p>
+<p>Use the formula:</p>
+<h2>[</h2><p>MDF=\frac{\text{Pot}}{\text{Pot}+\text{Bet}} ]</p>
+<p>Step 4: Evaluate the board.</p>
+<p>Determine whether the board is dry, wet, paired, or highly coordinated.</p>
+<p>Step 5: Consider the opponent's range.</p>
+<p>Identify the hands that can reasonably make this bet.</p>
+<p>Step 6: Identify the hands suitable for continuing.</p>
+<p>Separate strong made hands, medium-strength bluff catchers, and appropriate draws.</p>
+<p>Step 7: Consider calls and raises.</p>
+<p>The defending range may contain both calling hands and raising hands.</p>
+<p>Step 8: Adjust for the opponent.</p>
+<p>Defend more against players who bluff frequently. Defend less against players who rarely bluff.</p>
+<p>Step 9: Consider future streets.</p>
+<p>Do not call the flop without considering the possibility of facing additional pressure.</p>
+<p>Step 10: Make the best decision with the available information.</p>
+<h2>MDF is a guideline, not an instruction to call with a predetermined percentage of individual</h2><p>hands.</p>
+<p>17. MDF Practice Examples Example 1: A quarter-pot bet The pot contains $100.</p>
+<p>The opponent bets $25.</p>
+<p>The MDF calculation is:</p>
+<h2>[</h2><p>MDF=\frac{100}{100+25} ]</p>
+<h2>[</h2><p>MDF=80% ]</p>
+<p>The defender should theoretically continue with approximately 80% of the range.</p>
+<p>The player should not fold too frequently against this small bet.</p>
+<h2>Example 2: A half-pot bet</h2><p>The pot contains $100.</p>
+<p>The opponent bets $50.</p>
+<h2>[</h2><p>MDF=\frac{100}{100+50} ]</p>
+<h2>[</h2><p>MDF=66.7% ]</p>
+<p>The defender should theoretically continue with approximately two-thirds of the range.</p>
+<h2>Example 3: A pot-sized bet</h2><p>The pot contains $100.</p>
+<p>The opponent bets $100.</p>
+<h2>[</h2><p>MDF=\frac{100}{100+100} ]</p>
+<h2>[</h2><p>MDF=50% ]</p>
+<p>The defender should theoretically continue with approximately half of the range.</p>
+<h2>Example 4: A double-pot bet</h2><p>The pot contains $100.</p>
+<p>The opponent bets $200.</p>
+<h2>[</h2><p>MDF=\frac{100}{100+200} ]</p>
+<h2>[</h2><p>MDF=33.3% ]</p>
+<h2>The defender can theoretically fold approximately two-thirds of the range without allowing a</h2><p>zero-equity bluff to automatically profit.</p>
+<h2>Example 5: A straightforward river opponent</h2><p>The pot contains $100.</p>
+<p>The opponent bets $100.</p>
+<p>The theoretical MDF is 50%.</p>
+<h2>However, the opponent has shown a consistent tendency to make large river bets only with</h2><p>strong hands.</p>
+<p>The defender holds a marginal one-pair hand.</p>
+<p>Decision: Folding may be correct.</p>
+<p>The theoretical percentage does not override reliable information about the opponent.</p>
+<h2>Example 6: An aggressive opponent</h2><p>The pot contains $100.</p>
+<p>The opponent bets $50.</p>
+<p>The theoretical MDF is 66.7%.</p>
+<h2>The opponent has shown a tendency to bluff frequently and use small bets to pressure</h2><p>opponents.</p>
+<p>The defender should be cautious about folding too many medium-strength hands.</p>
+<h2>Decision: The player should consider defending more frequently with appropriate bluff catchers</h2><p>and draws.</p>
+<h2>Chapter 30 Takeaway</h2><p>Minimum Defense Frequency provides a mathematical guideline for defending against bets without becoming automatically exploitable by bluffs.</p>
+<p>The most important principles are:</p>
+<p>●   MDF is calculated by dividing the pot by the pot plus the opponent's bet. ●   Smaller bets require wider theoretical defense. ●   Larger bets permit tighter theoretical defense. ●   MDF describes the percentage of a range that continues, not a required calling frequency for individual hands. ●   Continuing can include calling and raising. ●   Board texture affects which hands are suitable for defense. ●   Position and future betting influence the practical value of marginal calls. ●   MDF does not require a player to continue on every street. ●   Bluff catchers help protect a defending range. ●   Opponent tendencies can justify defending more or less frequently than the theoretical baseline. ●   Live low-stakes players should not blindly apply MDF against opponents who rarely bluff. ●   Bet sizing influences how frequently an opponent can profitably bluff.</p>
+<h2>The central lesson is that a player must defend often enough to discourage automatic</h2><p>bluffs, but not so often that weak hands become expensive commitments.</p>
+<p>MDF provides the theoretical starting point. Good poker judgment determines how to apply it.</p>
+<h2>The next chapter examines how equity is realized in actual play, including why a hand's</h2><p>theoretical share of the pot is not always the amount of money it ultimately collects.</p><nav class="chapter-nav"><a class="prev" href="chapter-29.html">← Previous</a><a class="next" href="chapter-31.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

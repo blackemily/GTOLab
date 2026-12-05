@@ -1,46 +1,161 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Defending the Blinds | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem;letter-spacing:.02em}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg .red{fill:#e58a85}.chapter-visual svg .gold{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg .green{fill:#6eaa83;stroke:#6eaa83}.chapter-visual svg .dark{fill:#17382f}.chapter-visual svg rect{fill:#17483c}.chapter-visual svg rect.gold{fill:#d7b46a}.chapter-visual svg rect.cell{fill:#286354;stroke:#497e6e;stroke-width:1}.chapter-visual svg .cards rect{fill:#f4eedf;stroke:#d7b46a}.chapter-visual svg .seat circle{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg ellipse{fill:#124638;stroke:#d6e5dc}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 310" role="img" aria-label="Defending the blinds"><title>Defending the blinds</title><g><ellipse cx="250" cy="145" rx="185" ry="100"/><ellipse cx="250" cy="145" rx="130" ry="65"/><circle cx="115" cy="145" r="28" class="gold"/><circle cx="385" cy="145" r="28" class="gold"/><text x="115" y="150" class="dark">SB</text><text x="385" y="150" class="dark">BB</text><text x="250" y="140" class="small">POT</text><path d="M115 175L165 215M385 175L335 215"/><text x="250" y="270" class="small">Discounted price does not erase positional disadvantage</text></g></svg><figcaption>The price is better, but position remains difficult</figcaption></figure><h1 id="chapter-14-defending-the-blinds">Chapter 14 — Defending the
-Blinds</h1>
-<p>The small blind and big blind are difficult positions because they
-must act early after the flop. The big blind has already posted a forced
-bet, which improves the price of a call, but that discount does not make
-every hand playable. The small blind has invested less and will usually
-face the disadvantage of acting first on every postflop street.</p>
-<h2 id="big-blind-defense">Big-blind defense</h2>
-<p>The big blind should defend more hands against a small late-position
-raise than against a large early-position raise. The reason is
-straightforward: the late-position opener can have a wider range, while
-the big blind is receiving a better price relative to the pot. Against a
-tight early-position raise, weak hands are more likely to be dominated
-and should be folded more often.</p>
-<p>The number of callers matters. When several players enter the pot,
-the big blind may receive attractive immediate odds, but the chance of
-winning at showdown falls because more opponents can hold strong hands.
-Suited and connected hands can perform well in multiway pots when the
-price is right, but weak offsuit hands often struggle.</p>
-<h2 id="small-blind-strategy">Small-blind strategy</h2>
-<p>The small blind is not simply another big blind. It is out of
-position against every other player and has less money invested. When
-action folds to the small blind, raising can prevent the big blind from
-seeing a cheap flop and can establish initiative. Completing by calling
-can be reasonable in some structures, but it should be a deliberate
-choice rather than a default.</p>
-<p>Against a raise, the small blind should avoid calling too widely. A
-call creates a pot in which the player is likely to act first on every
-street. Strong hands can three-bet for value, while selected hands may
-be used as bluffs. Many marginal hands are better folded.</p>
-<h2 id="playability-after-the-flop">Playability after the flop</h2>
-<p>A blind defense should consider more than the immediate pot odds.
-Hands that make strong pairs, straights, and flushes can realize equity
-better than hands that make weak pairs with poor kickers. The player
-should also consider whether the opponent is likely to continuation-bet
-frequently and whether the hand can continue on different board
-textures.</p>
-<h2 id="chapter-takeaway">Chapter takeaway</h2>
-<p>Blind defense is price-sensitive, but position and hand playability
-remain important. The big blind can defend wider than other seats in
-many situations; the small blind must account for its persistent
-postflop disadvantage.</p>
-<p><strong>At the table:</strong> Defend more against small
-late-position opens, defend less against large early-position opens, and
-do not let the posted blind dictate the decision.</p>
-<nav class="chapter-nav"><a class="prev" href="chapter-13.html">← Previous</a><a class="next" href="chapter-15.html">Next chapter →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Defending the Blinds | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 14 — Defending the Blinds</h1><h2>The small blind and big blind are two of the most challenging positions in Texas Hold'em. Both</h2><p>positions require players to invest money before seeing their cards, and both frequently face raises from opponents who have positional advantages.</p>
+<h2>Defending the blinds is an important part of a complete preflop strategy. A player who folds too</h2><p>often gives opponents an opportunity to steal the blinds. A player who defends too frequently invests money in weak hands that can become difficult to play after the flop.</p>
+<p>The objective is to find the right balance.</p>
+<h2>Practical GTO does not require defending every blind. It requires recognizing when the price,</h2><p>position, hand strength, and effective stacks justify continuing.</p>
+<p>This chapter develops a practical system for defending the blinds in live 2 and 3 games.</p>
+<p>1. Understanding Blind Defense When another player raises before the flop, the small blind and big blind must decide whether to:</p>
+<ul><li>Fold.</li><li>Call.</li><li>Three-bet.</li></ul>
+<p>These decisions are different from opening a pot.</p>
+<h2>When everyone folds to a player in late position, that player can open with a raise. When</h2><p>someone has already raised, the blinds must evaluate the strength of the raiser's range and decide whether their own hands can profitably continue.</p>
+<p>Consider a 2 game.</p>
+<p>The small blind posts $1, and the big blind posts $2.</p>
+<p>A player on the button raises to $6.</p>
+<p>The small blind must contribute another $5 to call. The big blind must contribute another $4.</p>
+<p>Although the big blind has a better price, neither player should automatically defend.</p>
+<p>The decision depends on more than the amount already invested.</p>
+<p>2. Why the Big Blind Defends More Hands The big blind generally defends more hands than the small blind because it has already posted a full blind.</p>
+<p>This creates better pot odds.</p>
+<p>Suppose the button raises to $6 in a 2 game, and the small blind folds.</p>
+<p>The pot contains:</p>
+<ul><li>$1 from the small blind.</li><li>$2 from the big blind.</li><li>$6 from the button.</li></ul>
+<p>The total pot is $9.</p>
+<p>The big blind must call another $4. If it calls, the pot becomes $13.</p>
+<p>The big blind is risking $4 to compete for a final pot of $13.</p>
+<p>The immediate break-even equity requirement is:</p>
+<h2>[</h2><p>\frac{4}{13}\times100=30.8% ]</p>
+<h2>This calculation assumes no future betting and ignores rake. It is a starting point for</h2><p>understanding the price, not a complete answer to the decision.</p>
+<h2>The big blind can defend more widely because it receives better odds. However, the player</h2><p>must still consider how the hand will perform after the flop.</p>
+<p>3. The Big Blind Against Different Positions The position of the original raiser matters.</p>
+<h2>A player raising under the gun is generally using a stronger opening range than a player raising</h2><p>from the button.</p>
+<p>The big blind should not defend against these two ranges in exactly the same way.</p>
+<h2>Against an early-position raise</h2><p>The big blind should generally use a relatively selective defense.</p>
+<p>Hands that may be appropriate include:</p>
+<ul><li>Most pocket pairs.</li><li>Strong suited aces.</li></ul>
+<ul><li>Strong suited broadway combinations.</li><li>Selected offsuit broadway hands.</li><li>Some suited connectors, depending on the price.</li></ul>
+<p>Weak offsuit aces and kings can be dangerous because they frequently make dominated pairs.</p>
+<h2>For example, K-8 offsuit may make top pair on a king-high flop, but an early-position raiser</h2><p>could have A-K, K-Q, or another stronger combination.</p>
+<p>The player should not confuse making a pair with having a strong hand.</p>
+<h2>Against a middle-position raise</h2><p>The big blind can generally defend somewhat more widely.</p>
+<h2>The raiser's opening range may include additional suited hands, pocket pairs, and broadway</h2><p>combinations.</p>
+<h2>The big blind can consider additional suited connectors and weaker broadway hands when the</h2><p>price is reasonable.</p>
+<h2>Against a cutoff or button raise</h2><p>The big blind can generally defend the widest range against these positions.</p>
+<p>Late-position players have an incentive to open more hands because fewer opponents remain.</p>
+<p>Their opening ranges therefore contain more combinations that are not premium holdings.</p>
+<h2>The big blind can respond by defending with additional suited hands, connectors, pocket pairs,</h2><p>and selected offsuit combinations.</p>
+<p>The important distinction is that a wider defense does not mean an unlimited defense.</p>
+<p>The player still needs to consider the raise size, effective stack, and postflop playability.</p>
+<p>4. Hand Selection in the Big Blind The big blind should evaluate hands according to several characteristics.</p>
+<h2>High-card strength</h2>
+<p>Hands such as A-K, A-Q, and K-Q have useful high-card strength.</p>
+<h2>Suitedness</h2>
+<p>Suited hands can make flushes and sometimes have additional straight potential.</p>
+<h2>Connectivity</h2>
+<p>Connected hands can make straights and strong draws.</p>
+<h2>Domination risk</h2>
+<h2>Weak aces and kings can make pairs that are frequently beaten by stronger versions of the</h2><p>same hand.</p>
+<h2>Effective stack</h2>
+<h2>Speculative hands become more attractive when sufficient money remains behind to justify their</h2><p>potential.</p>
+<h2>For example, 8-7 suited can be a reasonable defense against a button raise at an appropriate</h2><p>price.</p>
+<p>The hand has connectivity and flush potential.</p>
+<p>By contrast, 8-3 offsuit has limited potential and is generally a fold.</p>
+<p>The big blind should not defend simply because the additional call seems small.</p>
+<p>5. The Small Blind: A More Difficult Position The small blind faces a more difficult situation.</p>
+<p>It has posted half a blind, but it will generally act first after the flop.</p>
+<p>If the small blind calls a raise, it gives the original raiser the advantage of position.</p>
+<p>The big blind may also remain involved, creating the possibility of a multiway pot.</p>
+<p>These disadvantages make the small blind's defense strategy more selective.</p>
+<p>A practical small-blind defense should emphasize:</p>
+<ul><li>Strong pocket pairs.</li><li>Strong suited aces.</li><li>Strong offsuit aces.</li><li>Strong suited broadway hands.</li><li>Selected suited connectors.</li><li>Other hands with reasonable postflop potential when the price justifies continuing.</li></ul>
+<p>The small blind should be particularly careful with weak offsuit hands.</p>
+<p>A hand that is a reasonable big-blind defense may be a poor small-blind call.</p>
+<p>6. Calling Versus Three-Betting From the Small Blind When the small blind faces a raise, it must decide whether to fold, call, or three-bet.</p>
+<h2>Three-betting can be attractive because it avoids entering too many pots by calling out of</h2><p>position.</p>
+<h2>However, the player should not automatically reraise every hand that is strong enough to</h2><p>continue.</p>
+<h2>Three-betting for value</h2><p>Premium hands are natural candidates:</p>
+<ul><li>A-A</li><li>K-K</li><li>Q-Q</li><li>A-K</li><li>J-J in appropriate situations</li></ul>
+<p>Other hands may be suitable depending on the raiser's position and opening range.</p>
+<h2>The purpose is to build a larger pot with a hand that is strong enough to receive action from</h2><p>weaker hands.</p>
+<h2>Calling</h2><p>Calling can be appropriate with hands that have sufficient value but are not necessarily strong enough to reraise.</p>
+<p>The small blind must recognize that it will be out of position after the flop.</p>
+<h2>A marginal call can become expensive when the opponent uses that positional advantage</h2><p>effectively.</p>
+<h2>Folding</h2><p>Folding is frequently the correct decision with weak hands.</p>
+<h2>The small blind should not feel obligated to defend simply because it has already posted $1 in a</h2><p>2 game.</p>
+<p>That money is already committed.</p>
+<p>The current decision concerns whether putting in additional money is worthwhile.</p>
+<p>7. Three-Betting From the Big Blind The big blind should also include three-bets in its defense strategy.</p>
+<p>A player who only calls or folds allows opponents to raise without facing enough resistance.</p>
+<p>Three-betting can:</p>
+<ul><li>Build a pot with strong hands.</li><li>Put pressure on a wide opening range.</li><li>Win the pot before the flop.</li><li>Discourage opponents from raising too freely.</li></ul>
+<h2>The big blind can generally three-bet more widely against late-position raises than against early-</h2><p>position raises.</p>
+<p>The foundation should still be value.</p>
+<p>Premium hands such as A-A, K-K, Q-Q, and A-K are natural candidates.</p>
+<p>Selected additional hands may be appropriate depending on the opponent and position.</p>
+<h2>Bluff three-bets can be introduced selectively, but the player should not assume that every low-</h2><p>stakes opponent will fold to pressure.</p>
+<p>8. The Effect of Raise Size The size of the original raise changes the price of defending.</p>
+<p>A small raise generally gives the blinds better immediate pot odds.</p>
+<p>A large raise requires a greater investment and should normally be met with a stronger defense.</p>
+<p>Consider the big blind in a 2 game.</p>
+<h2>Button</h2><p>Additional big-blind call raise $4            $2 $6            $4 $10           $8 $15           $13</p>
+<p>The larger the raise, the more selective the big blind should generally become.</p>
+<h2>This does not mean that every $4 raise should be called or every $15 raise should be folded</h2><p>against.</p>
+<p>It means the price must be included in the decision.</p>
+<p>A player should never defend the same range automatically against every raise size.</p>
+<p>9. Multiway Pots and Blind Defense When a raise receives several calls, the blinds may receive attractive pot odds.</p>
+<p>However, multiway pots create additional difficulties.</p>
+<p>A hand that performs reasonably well against one opponent may perform poorly against three.</p>
+<p>The chance that someone has a strong made hand increases as more players enter.</p>
+<p>One-pair hands become less reliable, and bluffs become less effective.</p>
+<p>Drawing hands may also need stronger odds.</p>
+<p>Suppose the big blind holds 8-7 suited.</p>
+<p>The button raises, and two players call before the action reaches the big blind.</p>
+<h2>The big blind may have a reasonable price and a hand with drawing potential. A call could be</h2><p>appropriate if the effective stacks are deep enough.</p>
+<p>However, the player must recognize that the resulting pot will be multiway.</p>
+<p>The hand should not be defended automatically just because other players have already called.</p>
+<p>10. Effective Stack Size Effective stack size is the amount of money that can potentially be won from the opponent with the smaller relevant stack.</p>
+<p>It affects the value of speculative hands.</p>
+<p>Consider a big blind holding 5-5 against a raise.</p>
+<h2>If the effective stack is deep and the price is reasonable, calling may be attractive because the</h2><p>player can potentially win a substantial amount after flopping a set.</p>
+<p>If the effective stack is short, the potential reward may not justify the call.</p>
+<p>The same principle applies to suited connectors.</p>
+<h2>Deep stacks can make hands with strong drawing potential more attractive. Short stacks reduce</h2><p>the potential payoff.</p>
+<p>However, deep stacks do not make every speculative call profitable.</p>
+<h2>The player still needs a reasonable price and must be prepared to fold when the flop does not</h2><p>cooperate.</p>
+<p>11. Playing After Defending the Big Blind A successful preflop defense does not guarantee that the player should continue after the flop.</p>
+<p>The big blind will generally be out of position against the original raiser.</p>
+<p>The player must evaluate how the flop interacts with both ranges.</p>
+<h2>When the flop connects strongly</h2><p>The big blind calls with 8♠ 7♠.</p>
+<p>The flop comes:</p>
+<h2>9♠ 6♦ 5♠</h2>
+<p>The player has a strong combination of straight and flush possibilities.</p>
+<h2>Depending on the opponent's action and bet size, the hand may justify continuing aggressively</h2><p>or calling.</p>
+<h2>When the flop misses</h2><p>The same hand sees:</p>
+<h2>A♣ K♦ 2♥</h2>
+<p>The player has no pair and limited immediate drawing potential.</p>
+<p>The big blind should not continue automatically simply because it defended preflop.</p>
+<h2>When the big blind makes a weak pair</h2><p>The big blind calls with K♣ 8♦.</p>
+<p>The flop comes:</p>
+<h2>K♠ 9♥ 4♦</h2>
+<p>The player has top pair, but the kicker is weak.</p>
+<h2>The hand may justify continuing, but the player should be cautious about building a large pot</h2><p>against heavy resistance.</p>
+<p>The important lesson is that preflop defense and postflop continuation are separate decisions.</p>
+<p>12. Common Blind-Defense Mistakes Defending because money is already invested The blind is a sunk cost. The player should not put in more money simply to avoid surrendering the original investment.</p>
+<h2>Treating the small blind and big blind the same</h2><p>The big blind receives better pot odds. The small blind has a greater positional disadvantage.</p>
+<p>Their strategies should differ.</p>
+<h2>Defending too widely against early-position raises</h2><p>An early-position raise generally represents a stronger range than a button raise.</p>
+<p>The blinds should respond accordingly.</p>
+<h2>Ignoring raise size</h2><p>A small raise and a large raise offer different prices.</p>
+<p>The player should adjust the defense.</p>
+<h2>Calling too frequently from the small blind</h2><p>The small blind will usually be out of position after the flop. Marginal calls can become difficult to play.</p>
+<h2>Assuming every suited hand is worth defending</h2><p>Suitedness improves a hand, but it does not overcome every other weakness.</p>
+<h2>Continuing automatically after the flop</h2><p>A preflop defense does not create an obligation to continue betting or calling on later streets.</p>
+<p>13. A Practical Blind-Defense Checklist Before defending a blind, ask:</p>
+<ol><li>Which position did the original raiser open from?</li><li>How large was the raise?</li><li>Am I in the small blind or big blind?</li><li>Does my hand have sufficient strength and postflop potential?</li><li>Am I likely to make dominated pairs?</li><li>What are the effective stacks?</li><li>Are there other callers?</li><li>Would calling or three-betting put me in a difficult situation after the flop?</li></ol>
+<p>Then choose the appropriate action:</p>
+<ul><li>Fold when the hand and price do not justify continuing.</li><li>Call when the pot odds and hand characteristics support a profitable defense.</li><li>Three-bet when the hand and situation justify building a larger pot or applying pressure.</li></ul>
+<h2>Chapter 14 Takeaway</h2>
+<h2>Defending the blinds is not about protecting money already posted. It is about making profitable</h2><p>decisions when facing a raise.</p>
+<p>The most important principles are:</p>
+<p>●   The big blind generally defends more hands than the small blind because it receives better pot odds. ●   The small blind must account for its positional disadvantage. ●   The raiser's position influences how wide the blinds should defend. ●   Larger raises generally require stronger defending hands. ●   Pot odds matter, but raw equity must be realized after the flop. ●   Three-betting should be part of blind defense, particularly with strong value hands. ●   Weak offsuit hands frequently create difficult postflop situations. ●   Speculative calls depend on effective stack size. ●   Multiway pots require additional caution. ●   Defending preflop does not mean continuing automatically after the flop.</p>
+<h2>The central lesson is that a good player protects profitable opportunities, not every blind</h2><p>that has been posted.</p>
+<h2>Folding the big blind is sometimes correct. Folding the small blind is often correct. The objective</h2><p>is to avoid unnecessary losses while continuing with hands that have a reasonable chance of winning.</p>
+<h2>The next chapter moves from preflop strategy to the flop, where the player must evaluate board</h2><p>texture, compare the ranges of both players, and decide whether betting, checking, or folding is appropriate.</p><nav class="chapter-nav"><a class="prev" href="chapter-13.html">← Previous</a><a class="next" href="chapter-15.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

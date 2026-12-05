@@ -1,1 +1,270 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Understanding the Flop | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg .green{fill:#6eaa83;stroke:#6eaa83}.chapter-visual svg .gold{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg .red{fill:#e58a85;stroke:#e58a85}.chapter-visual svg rect{fill:#17483c}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 300" role="img" aria-label="Understanding the Flop diagram"><title>Understanding the Flop</title><rect x="25" y="55" width="135" height="90" rx="12"/><rect x="182" y="55" width="135" height="90" rx="12"/><rect x="339" y="55" width="135" height="90" rx="12"/><text x="92" y="92">DRY</text><text x="92" y="118" class="small">K · 7 · 2</text><text x="249" y="92">WET</text><text x="249" y="118" class="small">J · 10 · 8</text><text x="406" y="92">MONOTONE</text><text x="406" y="118" class="small">A · 9 · 4 ♠</text><path d="M92 165 V205 H406 V165"/><text x="249" y="245" class="small">Board texture changes available draws and hand strength</text></svg><figcaption>Three common flop textures and the strategic questions they create</figcaption></figure><h1>Chapter 16 — Understanding the Flop</h1><p>A flop is not simply three cards that either helped or missed a player. It is the first shared picture of the hand: the texture, the possible made hands, the draws, and the way the board interacts with the ranges that reached it. A sound flop decision begins by describing that picture before deciding whether to bet, check, call, or fold.</p><h2>Read the board before reading your hand</h2><p>Start with the three community cards. Are they paired? Are they close in rank? Do they share a suit? Can they support a straight? A board such as K-7-2 with three different suits is relatively dry: few draws are available and many turn cards will not change the basic structure. A board such as J-10-8 with two cards of one suit is wet: many straight draws, pair-plus-draw hands, and flush draws are possible. These labels are practical shorthand, not rigid categories.</p><h2>Paired, connected, and monotone boards</h2><p>A paired board reduces the number of possible two-pair combinations but creates trips and full-house possibilities. Connected boards create more straight draws and more ways for a turn card to change relative hand strength. A monotone flop, with all three cards sharing a suit, means a flush is already possible; however, most hands do not hold a flush, and a single suited card is not automatically a reason to continue. Consider how many credible combinations each range contains.</p><h2>Who benefits from this flop?</h2><p>A preflop raiser may have more overpairs and strong high-card combinations on a high, disconnected flop. A caller may have more low two-pair and set combinations on a low, connected flop. This is a starting hypothesis, not a guarantee. The positions, preflop action, and number of players matter. In a multiway pot, someone is more likely to have connected with the board, so automatic continuation bets become less attractive.</p><h2>Classify your hand and its vulnerability</h2><p>Separate your holding into a practical category: strong made hand, medium-strength showdown hand, weak pair, draw, or air. Then ask how vulnerable it is. Top pair on K-7-2 rainbow is different from top pair on J-10-8 with two hearts. On the second board, many turns can create straights, flushes, two pair, or stronger pair combinations. A vulnerable hand may benefit from protection, but betting is not mandatory if checking keeps the pot manageable and protects your checking range.</p><h2>A repeatable flop routine</h2><p>Before acting, identify the board texture, the number of opponents, your position, the likely range advantage, your hand category, and the available draws. Then choose a plan. Bet when worse hands can call or better hands can fold often enough to justify it. Check when your hand benefits from pot control, when the board favors the caller, or when betting would isolate you against stronger hands. Fold when the price and equity do not justify continuing.</p><h2>Chapter takeaway</h2><p>At the table: Name the board texture out loud in your head, then decide what your hand is trying to accomplish. Do not bet merely because the flop arrived.</p><nav class="chapter-nav"><a class="prev" href="chapter-15.html">← Previous</a><a class="next" href="chapter-17.html">Next →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Understanding the Flop | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 16 — Understanding the Flop</h1><p>The flop is where Texas Hold'em becomes a different game.</p>
+<h2>Before the flop, players make decisions based on their two private cards, their position, the</h2><p>actions of their opponents, and the size of the effective stacks.</p>
+<h2>After the flop, three community cards become available to everyone. Those cards can</h2><p>dramatically change the strength of a hand and the relationship between the ranges of the players involved.</p>
+<h2>A player who held a premium starting hand before the flop may now have a weak hand. A</h2><p>player who called with a speculative hand may suddenly have a powerful combination.</p>
+<h2>The challenge is to understand what the flop means for the entire situation, not simply whether it</h2><p>helped the two cards in front of the player.</p>
+<p>Practical GTO begins with a disciplined examination of the board.</p>
+<h2>The player must recognize the type of flop, identify possible hands and draws, evaluate how the</h2><p>board interacts with the preflop action, and determine whether the situation favors betting, checking, or folding.</p>
+<p>This chapter develops that process without requiring a solver.</p>
+<p>1. Reading the Community Cards Every flop contains three community cards.</p>
+<h2>Those cards can be used in combination with a player's two private cards to make the best</h2><p>possible five-card poker hand.</p>
+<p>The first task is to identify what the flop contains.</p>
+<p>Consider these three examples:</p>
+<p>Flop A:</p>
+<h2>A♠ 8♦ 3♣</h2>
+<p>Flop B:</p>
+<h2>J♠ 10♠ 9♦</h2>
+<p>Flop C:</p>
+<h2>K♥ K♦ 5♣</h2>
+<p>These are three very different boards.</p>
+<h2>Flop A is relatively disconnected. The cards are separated in rank, and there are no immediate</h2><p>flush draws.</p>
+<p>Flop B is highly coordinated. It contains connected cards and two cards of the same suit. Several straight and flush possibilities exist.</p>
+<h2>Flop C contains a pair. The repeated king changes the number of possible combinations and</h2><p>affects how likely different players are to hold strong hands.</p>
+<p>A player should be able to recognize these characteristics immediately.</p>
+<h2>The first question after seeing the flop should not simply be, &quot;Did I hit something?&quot;</h2>
+<p>It should be:</p>
+<p>What kind of board is this, and how does it affect the hands each player could have?</p>
+<p>2. Understanding Dry Boards A dry board is a flop with relatively few immediate drawing possibilities.</p>
+<p>Consider:</p>
+<h2>A♣ 7♦ 2♠</h2>
+<p>The cards are disconnected, and each card has a different suit.</p>
+<p>There is no immediate flush draw, and there are relatively few obvious straight draws.</p>
+<p>This board is generally considered dry.</p>
+<h2>Dry boards tend to produce fewer powerful draws than coordinated boards. That can make</h2><p>certain betting decisions simpler.</p>
+<p>For example, suppose a player raised before the flop with A-K and an opponent called.</p>
+<p>The flop comes:</p>
+<h2>A♣ 7♦ 2♠</h2>
+<p>The preflop raiser has top pair with top kicker.</p>
+<h2>This is a favorable situation for the player holding A-K. The hand is strong relative to many</h2><p>possible opposing hands, and there are relatively few immediate draws that could overtake it.</p>
+<p>However, a dry board does not guarantee that the preflop raiser has the best hand.</p>
+<p>An opponent could have a set, two pair, or another strong holding.</p>
+<p>The player should still consider the opponent's range and betting action.</p>
+<h2>Other examples of dry boards</h2><p>●   K♣ 8♦ 3♠ ●   Q♥ 6♣ 2♦ ●   A♦ 9♠ 4♣ ●   J♣ 7♥ 2♦</p>
+<h2>These boards generally offer fewer immediate drawing combinations than highly connected or</h2><p>two-suited flops.</p>
+<h2>A dry board often permits more straightforward value betting, but the correct action still depends</h2><p>on the ranges involved.</p>
+<p>3. Understanding Wet Boards A wet board is a flop with numerous drawing possibilities.</p>
+<p>Consider:</p>
+<h2>J♠ 10♠ 9♦</h2>
+<p>This flop contains three connected ranks and two spades.</p>
+<p>Possible holdings include:</p>
+<ul><li>A flush draw.</li><li>An open-ended straight draw.</li><li>A pair with a straight draw.</li><li>Two pair.</li><li>Sets.</li><li>Made straights.</li></ul>
+<p>Many different hands can continue against a bet.</p>
+<p>The board is therefore much more dynamic than a disconnected flop.</p>
+<h2>A player holding A-A may still have an overpair, but the hand is vulnerable to numerous turn and</h2><p>river cards.</p>
+<h2>The opponent could already have a straight, two pair, or a set. Even when the opponent is</h2><p>behind, several cards may improve the opponent's hand.</p>
+<p>This does not mean that an overpair should automatically be checked or folded.</p>
+<h2>It means the player must recognize that the hand is more vulnerable than it would be on a dry</h2><p>board.</p>
+<h2>Other examples of wet boards</h2><p>●   10♥ 9♥ 8♣ ●   8♠ 7♠ 5♦ ●   Q♣ J♦ 10♣ ●   6♥ 5♥ 4♠</p>
+<p>Wet boards require greater attention to draws, possible made hands, and future cards.</p>
+<h2>A player should be especially careful about assuming that a one-pair hand is strong enough to</h2><p>play a large pot.</p>
+<p>4. Coordinated and Disconnected Boards Board coordination describes how closely the community cards relate to one another.</p>
+<p>A coordinated board contains cards that work together to create straight or flush possibilities.</p>
+<p>A disconnected board contains cards that have relatively little relationship to one another.</p>
+<p>Consider the difference:</p>
+<h2>Board           Description</h2><p>A♠ K♦ 4♣ Disconnected 10♠ 9♦ 8♣ Highly connected Q♥ 7♣ 2♦ Disconnected Connected and two- 8♠ 7♠ 6♦ suited K♣ K♦ 3♥ Paired and relatively dry</p>
+<h2>The distinction matters because coordinated boards create more possible combinations of</h2><p>strong hands and draws.</p>
+<h2>On a disconnected board, a player may be able to make a straightforward value bet with top</h2><p>pair.</p>
+<p>On a coordinated board, the same top pair may need more caution.</p>
+<h2>Why coordination matters</h2>
+<p>Suppose a player holds K-Q.</p>
+<p>On a flop of:</p>
+<h2>K♣ 7♦ 2♠</h2>
+<p>The player has top pair with a strong kicker.</p>
+<p>On a flop of:</p>
+<h2>K♠ J♠ 10♦</h2>
+<p>The player also has top pair, but the situation is different.</p>
+<h2>The second board creates straight and flush possibilities. It also connects with a wider variety of</h2><p>hands that an opponent might have called with before the flop.</p>
+<p>The two hands have the same basic label—top pair—but their practical strength is not identical.</p>
+<p>This is an example of relative hand strength.</p>
+<p>5. Paired Boards A paired board contains two cards of the same rank.</p>
+<p>For example:</p>
+<h2>K♠ K♦ 6♣</h2>
+<p>Or:</p>
+<h2>9♥ 9♣ 4♦</h2>
+<p>Paired boards change the possible hand combinations.</p>
+<h2>A player holding an ace on a K-K-6 board has not made a pair of kings, but the board itself</h2><p>already contains two kings.</p>
+<p>A player holding a king has three of a kind.</p>
+<h2>A player holding a pocket pair below kings may have a full house if the board and hand combine</h2><p>appropriately.</p>
+<h2>The player should recognize that paired boards reduce some possible combinations while</h2><p>creating other strong holdings.</p>
+<h2>Playing a paired board</h2><p>Suppose the preflop raiser holds A-Q and the flop is:</p>
+<h2>K♠ K♦ 6♣</h2>
+<p>The player has no pair, but the board may still be favorable for the raiser's overall range.</p>
+<p>The opponent may have missed the flop as well.</p>
+<h2>A bet could sometimes win the pot, but the decision should depend on the preflop ranges and</h2><p>the opponent's likely holdings.</p>
+<p>Now suppose the player holds K-Q.</p>
+<p>The player has trips with a queen kicker.</p>
+<h2>This is a much stronger hand, although the possibility of an opponent holding another king or a</h2><p>full house must still be considered as the action develops.</p>
+<h2>Paired boards should not be treated as automatically safe or dangerous. Their meaning</h2><p>depends on the cards, ranges, and action.</p>
+<p>6. Two-Suited and Monotone Boards The suits of the flop are another important consideration.</p>
+<p>A two-suited flop contains two cards of the same suit.</p>
+<p>For example:</p>
+<h2>A♠ 9♠ 4♦</h2>
+<p>An opponent holding two spades has a flush draw.</p>
+<h2>A player holding one spade has a possible backdoor flush draw, depending on the turn and</h2><p>river.</p>
+<p>A monotone flop contains three cards of the same suit.</p>
+<p>For example:</p>
+<h2>K♥ 8♥ 3♥</h2>
+<p>A player holding two hearts already has a flush.</p>
+<h2>A player holding one heart may have additional possibilities, depending on the rules of the game</h2><p>and the remaining community cards.</p>
+<h2>Monotone boards require careful hand evaluation because the possible flushes affect the</h2><p>relative strength of pairs, sets, and two-pair hands.</p>
+<h2>Why suits matter</h2><p>Consider two flops:</p>
+<h2>A♣ 8♦ 3♠</h2>
+<h2>A♠ 8♠ 3♦</h2>
+<p>The ranks are identical, but the second flop creates an immediate flush draw.</p>
+<p>That changes the range of hands that can continue and the potential danger of future cards.</p>
+<p>A player should always identify whether the flop is:</p>
+<ul><li>Rainbow: all three cards have different suits.</li><li>Two-suited: two cards share a suit.</li><li>Monotone: all three cards share a suit.</li></ul>
+<p>This simple classification helps organize the rest of the decision.</p>
+<p>7. How the Flop Changes Hand Strength A starting hand does not have a fixed value throughout a poker hand.</p>
+<p>Its strength changes as community cards appear.</p>
+<p>Consider A-K.</p>
+<p>Before the flop, A-K is a premium starting hand.</p>
+<p>Now compare three possible flops.</p>
+<p>Flop 1:</p>
+<h2>A♦ 7♣ 2♠</h2>
+<p>The player has top pair with top kicker.</p>
+<p>Flop 2:</p>
+<h2>K♥ 9♦ 4♣</h2>
+<p>The player has top pair with top kicker again.</p>
+<p>Flop 3:</p>
+<h2>J♠ 10♠ 8♦</h2>
+<p>The player has no pair.</p>
+<p>The same starting hand has three different situations.</p>
+<h2>The player must not continue treating A-K as a premium hand simply because it was strong</h2><p>before the flop.</p>
+<p>The flop determines what the hand has become.</p>
+<h2>A strong starting hand can miss</h2><p>A-A, K-K, and A-K are powerful before the flop.</p>
+<p>But a missed flop can leave a player with a hand that needs to be checked or folded.</p>
+<p>For example, A-K on:</p>
+<h2>9♣ 7♦ 4♠</h2>
+<p>has only ace-high unless additional cards improve it.</p>
+<h2>The player should not assume that the opponent missed simply because the preflop raiser held</h2><p>a strong hand.</p>
+<h2>A speculative hand can improve dramatically</h2><p>A player holding 8♠ 7♠ may call a raise in an appropriate situation.</p>
+<p>The flop comes:</p>
+<h2>9♠ 6♠ 5♦</h2>
+<p>The player now has a powerful combination of straight and flush possibilities.</p>
+<p>The hand has changed from a speculative preflop holding into a strong drawing hand.</p>
+<h2>The important lesson is that the flop must be evaluated independently of the original starting-</h2><p>hand label.</p>
+<p>8. Top Pair Is Not Always a Strong Hand One of the most common mistakes in low-stakes poker is overvaluing top pair.</p>
+<h2>Top pair can be a strong hand, but its value depends on the board and the opponent's possible</h2><p>holdings.</p>
+<p>Consider K-Q on:</p>
+<h2>K♣ 8♦ 3♠</h2>
+<p>This is generally a favorable flop for K-Q.</p>
+<p>Now consider K-Q on:</p>
+<h2>K♠ J♠ 10♦</h2>
+<p>The player still has top pair, but the board is much more coordinated.</p>
+<p>An opponent could have:</p>
+<ul><li>A straight.</li><li>Two pair.</li><li>A set.</li><li>A strong straight draw.</li><li>A flush draw combined with other possibilities.</li></ul>
+<p>The hand is still worth evaluating, but it should not be treated as equally secure.</p>
+<h2>A practical rule</h2><p>The more coordinated the board, the more carefully a player should evaluate one-pair hands.</p>
+<p>That does not mean folding every time an opponent bets.</p>
+<p>It means avoiding automatic commitment with a hand that may be vulnerable.</p>
+<p>9. Identifying Possible Drawing Hands After identifying the general board texture, the player should recognize the available draws.</p>
+<p>The most common are:</p>
+<h2>Flush draw</h2>
+<h2>A player has four cards of the same suit between the private cards and community cards and</h2><p>needs one more card of that suit to complete a flush.</p>
+<h2>Open-ended straight draw</h2>
+<p>A player has four consecutive ranks and can complete a straight with a card at either end.</p>
+<p>For example, 8-9 on a 6-7-10 flop can complete a straight with a 5 or a jack.</p>
+<h2>Gutshot straight draw</h2>
+<p>A player needs one specific rank to complete a straight.</p>
+<p>For example, 8-9 on a 6-10-2 flop needs a 7.</p>
+<h2>Combination draw</h2>
+<h2>A player has more than one drawing possibility, such as a flush draw and a straight draw at the</h2><p>same time.</p>
+<h2>These draws matter because they affect the equity of hands and the number of cards that can</h2><p>change the outcome.</p>
+<h2>A player holding top pair on a wet board should recognize that an opponent may have</h2><p>substantial drawing equity even when currently behind.</p>
+<p>10. How the Flop Relates to Preflop Action The flop should never be evaluated in isolation.</p>
+<p>The action before the flop provides information about the possible hands each player can hold.</p>
+<p>Suppose a player raises from under the gun and receives a call from the big blind.</p>
+<p>The flop comes:</p>
+<h2>A♣ K♦ 5♠</h2>
+<p>The original raiser may have many combinations of strong aces, kings, and premium pairs.</p>
+<h2>The big blind may have some of those hands too, but may also have a wider collection of</h2><p>weaker hands and speculative holdings.</p>
+<p>Now consider:</p>
+<h2>8♠ 7♠ 6♦</h2>
+<h2>This board connects with many suited connectors and lower pocket-pair combinations that can</h2><p>appear in a big-blind defending range.</p>
+<h2>The original raiser may still have overpairs and strong high-card combinations, but the board</h2><p>creates a different strategic situation.</p>
+<p>The preflop action helps the player understand which hands are plausible.</p>
+<p>This is why practical GTO emphasizes ranges rather than trying to guess one exact hand.</p>
+<p>The player should ask:</p>
+<ul><li>Which strong hands could my opponent have?</li><li>Which draws could be present?</li><li>Which hands would reasonably have called before the flop?</li><li>Which parts of my own range connect with this board?</li><li>Which parts of the opponent's range connect with it?</li></ul>
+<p>These questions lead to better decisions than focusing only on the player's two cards.</p>
+<p>11. A Practical Flop-Reading Procedure A player does not need to perform a complicated analysis every time the flop appears.</p>
+<p>A simple procedure can organize the decision.</p>
+<h2>Step 1: Identify the board type</h2><p>Is the flop:</p>
+<ul><li>Dry or wet?</li><li>Coordinated or disconnected?</li><li>Paired or unpaired?</li><li>Rainbow, two-suited, or monotone?</li></ul>
+<h2>Step 2: Identify your hand</h2><p>Determine whether you have:</p>
+<ul><li>No pair.</li><li>A weak pair.</li><li>Middle pair.</li><li>Top pair.</li><li>An overpair.</li><li>Two pair.</li><li>Three of a kind.</li><li>A straight or flush.</li><li>A drawing hand.</li></ul>
+<h2>Step 3: Identify possible opponent hands</h2><p>Consider the preflop action and the opponent's likely range.</p>
+<p>Do not assume that the opponent has missed the flop.</p>
+<h2>Step 4: Evaluate vulnerability</h2><p>Ask whether future cards could easily change the strength of your hand.</p>
+<h2>A top pair on a dry board is generally less vulnerable than a top pair on a highly coordinated</h2><p>board.</p>
+<h2>Step 5: Consider the number of opponents</h2><p>A hand that is strong against one opponent may be much less secure against three.</p>
+<p>The more players involved, the more likely someone has connected strongly with the board.</p>
+<h2>Step 6: Decide whether betting, checking, or folding is appropriate</h2><p>The board texture is one factor in the decision, not the entire decision.</p>
+<p>The player must also consider position, range strength, previous action, bet size, and pot size.</p>
+<h2>Practical Examples</h2>
+<p>The following examples demonstrate how to apply the process.</p>
+<h2>Example 1: A dry ace-high flop</h2><p>A player raises before the flop with A-K.</p>
+<p>One opponent calls.</p>
+<p>The flop is:</p>
+<h2>A♣ 8♦ 3♠</h2>
+<p>The player has top pair with top kicker.</p>
+<p>The board is relatively dry and disconnected.</p>
+<h2>This is a favorable situation for the player. There are relatively few immediate draws, and the</h2><p>hand is likely to be ahead of many hands that called before the flop.</p>
+<p>A value bet may be appropriate.</p>
+<p>The player should still pay attention to raises and other signs of strong resistance.</p>
+<h2>Example 2: A highly coordinated flop</h2><p>A player raises with A-A.</p>
+<p>An opponent calls.</p>
+<p>The flop is:</p>
+<h2>J♠ 10♠ 9♦</h2>
+<p>The player has an overpair.</p>
+<p>However, the board contains straight and flush possibilities.</p>
+<p>The opponent could have a made straight, two pair, a set, or a strong draw.</p>
+<h2>The player should not automatically build a large pot simply because A-A was the best possible</h2><p>starting pair.</p>
+<p>The hand remains strong, but its vulnerability must be recognized.</p>
+<h2>Example 3: A paired flop</h2><p>A player raises with A-Q.</p>
+<p>The big blind calls.</p>
+<p>The flop is:</p>
+<h2>K♠ K♦ 4♣</h2>
+<p>The player has ace-high.</p>
+<p>The board is paired and relatively dry.</p>
+<h2>The preflop raiser may have a range advantage, but the player does not have to bet</h2><p>automatically.</p>
+<h2>The decision depends on the opponent's range, the size of the pot, and the betting strategy</h2><p>being used.</p>
+<h2>A check can be a reasonable choice when there is little value in betting and the hand benefits</h2><p>from reaching the next card.</p>
+<h2>Example 4: A strong drawing hand</h2><p>A player holds 8♠ 7♠.</p>
+<p>The flop is:</p>
+<h2>9♠ 6♠ 5♦</h2>
+<p>The player has both a flush draw and a straight draw.</p>
+<p>This is a powerful drawing situation.</p>
+<h2>The player has multiple ways to improve and may also have some chance of winning without</h2><p>completing the draw if the opponent folds.</p>
+<h2>A bet or raise may be appropriate depending on the previous action, position, and opponent's</h2><p>range.</p>
+<p>This is different from holding a weak draw with only one possible improvement route.</p>
+<h2>Example 5: Top pair on a dangerous board</h2><p>A player holds K-Q.</p>
+<p>The flop is:</p>
+<h2>K♠ J♠ 10♦</h2>
+<p>The player has top pair with a queen kicker.</p>
+<p>The board is highly coordinated.</p>
+<p>The opponent could have a straight, two pair, a set, or several strong draws.</p>
+<p>The player should not assume that top pair is strong enough to play for the entire stack.</p>
+<h2>A disciplined decision may involve checking, calling a reasonable bet, or folding against</h2><p>sufficiently strong action, depending on the circumstances.</p>
+<p>13. Common Flop-Reading Mistakes Looking only at personal cards</p>
+<h2>The flop affects both players. The player must consider the entire board and the opponent's</h2><p>possible holdings.</p>
+<h2>Treating every top pair as equally strong</h2>
+<p>Top pair on a dry board and top pair on a coordinated board are different situations.</p>
+<h2>Ignoring flush and straight possibilities</h2>
+<p>A player who overlooks available draws may underestimate the danger of future cards.</p>
+<h2>Assuming the preflop raiser always has the advantage</h2>
+<p>Some flops connect much better with the range of the caller.</p>
+<h2>Continuing because the starting hand was strong</h2>
+<p>A-A before the flop does not guarantee a strong hand after the flop.</p>
+<h2>Overreacting to every coordinated board</h2>
+<h2>A wet board does not automatically require checking or folding. Strong hands and powerful</h2><p>draws can still justify betting.</p>
+<h2>Ignoring the number of opponents</h2>
+<p>The more opponents involved, the more carefully the player should evaluate marginal hands.</p>
+<h2>Chapter 16 Takeaway</h2><p>Understanding the flop is the first major skill in postflop poker.</p>
+<p>The most important principles are:</p>
+<p>●   Read all three community cards before deciding how to proceed. ●   Recognize dry, wet, coordinated, disconnected, and paired boards. ●   Identify whether the flop is rainbow, two-suited, or monotone. ●   Understand that the same starting hand can have very different strength on different flops. ●   Evaluate top pair according to board texture and relative hand strength. ●   Recognize possible flush draws, straight draws, and combination draws. ●   Consider how the flop interacts with the preflop ranges of both players. ●   Be more cautious with marginal hands when several opponents are involved.</p>
+<ul><li>Do not continue automatically simply because the starting hand was strong.</li><li>Do not fold automatically simply because the board is coordinated.</li></ul>
+<h2>The central lesson is that the flop changes the entire hand. A player must evaluate what</h2><p>the community cards mean for both ranges, not just what they mean for the two cards in front of him.</p>
+<p>A disciplined flop analysis creates the foundation for every decision that follows.</p>
+<h2>The next chapter introduces two important concepts that build directly on this analysis: range</h2><p>advantage and nut advantage. These concepts help explain why certain players are better positioned to bet on particular flops and why checking can sometimes be the strongest decision.</p><nav class="chapter-nav"><a class="prev" href="chapter-15.html">← Previous</a><a class="next" href="chapter-17.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

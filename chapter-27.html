@@ -1,1 +1,300 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bluffing the River | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg rect{fill:#17483c}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 280" role="img" aria-label="Bluffing the River diagram"><title>Bluffing the River</title><circle cx="250" cy="105" r="55"/><text x="250" y="100">BLUFF</text><text x="250" y="123" class="small">$100</text><rect x="35" y="205" width="180" height="45" rx="9"/><rect x="285" y="205" width="180" height="45" rx="9"/><text x="125" y="233">FOLD: win pot</text><text x="375" y="233">CALL: risk chips</text><path d="M215 135 L145 205 M285 135 L355 205"/></svg><figcaption>River bluff math: the larger the wager relative to the pot, the more often the opponent must fold.</figcaption></figure><h1>Chapter 27 — Bluffing the River</h1><p>A river bluff tries to make a better hand fold. Unlike a semi-bluff, a pure river bluff has no future card to improve it. Its profitability therefore depends on fold equity, the pot size, the bet size, and whether your story is credible.</p><h2><h2>Select a hand that makes sense</h2><p>A good bluff candidate usually has little or no showdown value and blocks some of the opponent’s strongest calling hands. It should also have arrived at the river through a line that a strong value hand could plausibly take. A random weak hand is not automatically a good bluff.</p><h2>Use the price to understand the required folds</h2><p>Suppose the pot is $100 and you bet $100. You risk $100 to win the $100 already in the pot. Ignoring ties and future action, the bluff needs the opponent to fold more than 50% of the time to show an immediate profit. If you bet $50 into $100, you risk $50 to win $100, so the required fold rate is one-third. Larger bets create more pressure but risk more money.</p><h2>Tell a coherent story</h2><p>Ask whether your line represents credible value hands. Did you raise preflop with hands that connect with the board? Did you continue betting on cards that improve your range? Would you really choose this size with the value hands you are representing? If the story does not fit, a thoughtful opponent may call.</p><h2>Blockers and missed draws</h2><p>A blocker is a card in your hand that reduces the combinations of certain hands your opponent can hold. Holding a card that removes likely strong calls can improve a bluff. Conversely, holding a card that blocks the missed draws your opponent might have bluffed can make a call more attractive for you. Think in combinations, not just card names.</p><h2>Know when to abandon the bluff</h2><p>Do not bluff merely because you missed a draw or because you have already invested money. If the opponent’s range is strong, the board favors their likely holdings, or the player rarely folds, checking or surrendering is often the disciplined choice.</p><h2>River bluff checklist</h2><p>Before bluffing, ask: Which better hands fold? Is the size sufficient? Does my line credibly represent value? Do my cards block calls? Is this opponent capable of folding? If several answers are uncertain, preserve the chips.</p><h2>Chapter takeaway</h2><p>A river bluff needs a credible value story and enough folds at the chosen price. Missing a draw is not, by itself, a reason to bluff.</p><nav class="chapter-nav"><a class="prev" href="chapter-26.html">← Previous</a><a class="next" href="chapter-28.html">Next →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bluffing the River | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 27 — Bluffing the River</h1><p>Bluffing is one of the most misunderstood parts of poker.</p>
+<h2>Some players bluff too often because they believe aggression is always profitable. Others rarely</h2><p>bluff because they are afraid of being called. Both approaches create problems.</p>
+<h2>A successful poker player understands that bluffing is not about trying to win every pot. It is</h2><p>about identifying situations in which an opponent is likely to fold a better hand often enough to make the attempt profitable.</p>
+<p>The river is particularly important because it is the final opportunity to apply pressure. There are no more community cards coming. The opponent must decide whether to call or fold based on the hand that exists now.</p>
+<p>This makes river bluffing powerful, but it also makes mistakes expensive.</p>
+<h2>A player who bluffs without considering the opponent's range, the board, the betting history, and</h2><p>the likelihood of a fold can lose substantial money.</p>
+<h2>Practical GTO provides a disciplined approach. It recognizes that a balanced strategy needs</h2><p>some bluffs, but it also recognizes that not every missed hand should become a bluff.</p>
+<p>The central principle is:</p>
+<h2>A profitable river bluff requires a believable story, an opponent capable of folding, and a</h2><p>bet size that gives the opponent a reason to release a better hand.</p>
+<p>1. Understanding River Bluffing A river bluff is a bet made with a hand that is unlikely to win at showdown, with the intention of making a better hand fold.</p>
+<p>Unlike a value bet, a bluff does not depend on getting called by a weaker hand.</p>
+<p>The player wants the opponent to fold.</p>
+<p>Consider a simple example.</p>
+<p>The player holds:</p>
+<h2>A♠ Q♠</h2>
+<p>The board is:</p>
+<h2>K♠ 8♠ 4♦ 3♣ 2♥</h2>
+<p>The player has missed the flush draw and holds ace-high.</p>
+<p>The opponent has called bets on the flop and turn.</p>
+<p>The player now has a decision.</p>
+<h2>Checking is unlikely to win very often if the opponent has a pair. Betting may force a hand such</h2><p>as a weak king, a middle pair, or another marginal holding to fold.</p>
+<p>The player should consider bluffing only if the opponent is capable of folding those hands.</p>
+<p>If the opponent calls nearly every river bet with any pair, the bluff is unlikely to work.</p>
+<h2>The important distinction is that a missed draw is merely a hand that failed to improve. It does</h2><p>not automatically become a profitable bluff.</p>
+<p>2. Why Bluffing Can Be Profitable A bluff can win a pot even when the player's cards have little or no showdown value.</p>
+<p>Suppose the pot contains $100.</p>
+<p>The player bets $50.</p>
+<p>The opponent must call $50 to compete for a final pot of $200.</p>
+<p>If the opponent folds, the player wins the existing $100 without having to show a winning hand.</p>
+<h2>The bluff is profitable when the opponent folds often enough to compensate for the times the</h2><p>bluff is called.</p>
+<h2>A simple example</h2><p>Assume the player makes a $50 bluff into a $100 pot.</p>
+<p>For simplicity, assume the bluff always loses when called and ignore other possible outcomes.</p>
+<p>If the opponent folds:</p>
+<ul><li>The player wins $100.</li></ul>
+<p>If the opponent calls:</p>
+<ul><li>The player loses the $50 bet.</li></ul>
+<p>The bluff breaks even when the opponent folds two-thirds of the time.</p>
+<p>The calculation is:</p>
+<h2>[</h2><p>\frac{50}{100+50}=33.3% ]</p>
+<h2>The opponent must call 33.3% of the time to make the call indifferent, meaning the opponent</h2><p>must fold approximately 66.7% of the time for the bluff to break even under these assumptions.</p>
+<p>This is a useful way to understand the relationship between bet size and fold frequency.</p>
+<p>A larger bluff requires more folds.</p>
+<p>A smaller bluff requires fewer folds.</p>
+<h2>However, a smaller bet may also be more likely to receive a call. The player must consider both</h2><p>sides of the decision.</p>
+<p>3. The Importance of the Betting Story A river bluff should make sense in the context of the entire hand.</p>
+<h2>The opponent has watched the player act on the flop and turn. Those actions create an</h2><p>impression of what the player may hold.</p>
+<p>A sudden river bet that does not fit the previous betting pattern may appear suspicious.</p>
+<p>A credible bluff is supported by the way the hand developed.</p>
+<h2>Example: Representing a completed flush</h2><p>The player holds:</p>
+<h2>A♣ Q♣</h2>
+<p>The board is:</p>
+<h2>K♣ 8♣ 4♦ 3♠ 2♣</h2>
+<p>The player has missed the flush draw.</p>
+<p>The player raised before the flop, bet the flop, and bet the turn.</p>
+<p>The river completes the club flush.</p>
+<p>The player now has an opportunity to represent a flush.</p>
+<h2>The opponent may have a king or another one-pair hand and may decide that the player has</h2><p>completed the draw.</p>
+<p>A river bluff could be effective if the opponent is capable of folding a pair.</p>
+<h2>However, the player must also consider whether the opponent could hold a club or a strong</h2><p>hand that will not fold.</p>
+<p>The river card creates a credible story, but it does not guarantee a successful bluff.</p>
+<h2>Example: Representing a straight</h2><p>The player holds:</p>
+<h2>A♦ Q♦</h2>
+<p>The board is:</p>
+<h2>K♠ 10♥ 7♣ 6♦ 8♠</h2>
+<p>The river creates additional straight possibilities.</p>
+<p>The player has missed the draw and holds ace-high.</p>
+<h2>If the player has represented a strong hand throughout the betting sequence, the river may</h2><p>provide an opportunity to represent a completed straight.</p>
+<h2>But if the player checked the flop and turn and suddenly makes a large river bet, the opponent</h2><p>may question the story.</p>
+<h2>The player should consider whether the line taken throughout the hand supports the hand being</h2><p>represented.</p>
+<p>4. Selecting Appropriate Bluff Candidates Not every weak hand is equally suitable for bluffing.</p>
+<p>Some hands have characteristics that make them better bluff candidates than others.</p>
+<p>A good bluff candidate generally has:</p>
+<ul><li>Little chance of winning at showdown.</li><li>A credible reason to have reached the river.</li><li>Cards that reduce the likelihood of the opponent holding certain strong hands.</li><li>A board that supports the hand being represented.</li><li>A reasonable chance of making the opponent fold.</li></ul>
+<h2>The player should not attempt to memorize a list of specific bluffing hands. Instead, the player</h2><p>should understand why some hands make better candidates.</p>
+<h2>Missed draws</h2><p>Missed draws are natural bluff candidates because they often have little showdown value.</p>
+<p>Examples include:</p>
+<ul><li>A missed flush draw.</li><li>A missed straight draw.</li><li>A combination draw that failed to complete.</li><li>Some unpaired hands that continued betting on earlier streets.</li></ul>
+<p>However, a missed draw should not be bluffed automatically.</p>
+<p>If the opponent is unlikely to fold a pair, checking may be the better decision.</p>
+<h2>Hands with no showdown value</h2><p>Suppose the player holds:</p>
+<h2>Q♠ J♠</h2>
+<p>The board is:</p>
+<h2>A♦ 9♣ 5♥ 3♠ 2♣</h2>
+<p>The player has no pair and little chance of winning at showdown.</p>
+<h2>If the opponent has shown weakness and the player's betting history supports a strong hand, a</h2><p>river bluff may be worth considering.</p>
+<p>If the opponent has called several large bets, the likelihood of a successful bluff may be too low.</p>
+<h2>Avoid turning useful showdown hands into bluffs</h2><p>Suppose the player holds:</p>
+<h2>A♠ 10♠</h2>
+<p>The board is:</p>
+<h2>K♦ 10♥ 6♣ 3♠ 2♦</h2>
+<p>The player has second pair.</p>
+<p>The hand may win at showdown against missed draws and weaker pairs.</p>
+<h2>Turning this hand into a bluff can be a mistake because the player already has some chance of</h2><p>winning without betting.</p>
+<h2>A bluff should generally be considered with hands that have little value at showdown, rather</h2><p>than automatically converting hands with reasonable showdown value into bluffs.</p>
+<p>5. Understanding Blockers A blocker is a card in the player's hand that reduces the number of combinations of a particular hand the opponent can hold.</p>
+<p>Blockers are useful when selecting river bluffs.</p>
+<h2>For example, if the player holds the ace of a particular suit, fewer combinations of the</h2><p>opponent's ace-high flush are available.</p>
+<p>This can make the player's hand a more attractive bluff candidate in certain situations.</p>
+<h2>Example: A flush blocker</h2><p>The board is:</p>
+<h2>K♣ 9♣ 6♦ 4♣ 2♠</h2>
+<p>The player holds:</p>
+<h2>A♣ Q♦</h2>
+<p>The player has no made flush, but holds the ace of clubs.</p>
+<h2>The ace of clubs is important because it reduces the number of possible ace-high club flushes</h2><p>the opponent can hold.</p>
+<h2>If the opponent's likely range contains flushes, the player's ace of clubs can make a bluff more</h2><p>attractive.</p>
+<p>However, the blocker does not prove that the opponent lacks a flush.</p>
+<h2>The player must still consider the opponent's earlier actions and the likelihood that the opponent</h2><p>can fold.</p>
+<h2>Blockers are supporting information</h2><p>A common mistake is treating a blocker as a reason to bluff by itself.</p>
+<p>Holding an important card does not automatically make a bluff profitable.</p>
+<p>The player should still ask:</p>
+<ul><li>Is the opponent's range capable of folding?</li><li>Does the betting history support the represented hand?</li><li>Does the board favor the player's perceived range?</li><li>Is the opponent likely to recognize the pressure?</li><li>Is the bet size appropriate?</li></ul>
+<p>Blockers help refine a decision. They do not replace the decision.</p>
+<p>6. Bluffing and the Opponent's Range The opponent's range is the collection of hands the opponent could reasonably hold based on the actions taken.</p>
+<h2>River bluffing becomes much easier to evaluate when the player considers that range rather</h2><p>than imagining one specific hand.</p>
+<p>Suppose the opponent has called a flop bet and a turn bet.</p>
+<p>The opponent may have:</p>
+<ul><li>Top pair.</li><li>Middle pair.</li><li>A pocket pair.</li><li>Two pair.</li><li>A set.</li><li>A completed draw.</li><li>A missed draw.</li></ul>
+<p>The player should determine which of these hands are likely to fold.</p>
+<p>If most of the opponent's range consists of hands that will call, the bluff is unattractive.</p>
+<h2>If a substantial portion consists of medium-strength hands that may fold, the bluff becomes</h2><p>more promising.</p>
+<h2>Example: A river card that changes the opponent's decision</h2><p>The player holds:</p>
+<h2>A♠ Q♠</h2>
+<p>The board is:</p>
+<h2>K♦ 10♣ 6♥ 4♠ 2♦</h2>
+<p>The opponent called the flop and turn.</p>
+<p>The player has missed a draw and holds ace-high.</p>
+<p>If the opponent's range contains many pairs, a bluff may have limited success.</p>
+<h2>Now imagine the river is a card that completes a draw the player could reasonably have</h2><p>represented.</p>
+<p>The opponent may have to reconsider the strength of a one-pair hand.</p>
+<p>The river card matters because it changes the relationship between the two ranges.</p>
+<h2>The player should not bluff merely because the river looks frightening. The card must make</h2><p>sense for the hands the player could have taken the betting line with.</p>
+<h2>Bluff-to-Value Relationships</h2>
+<p>Practical GTO recognizes that a betting range should not consist entirely of value hands.</p>
+<p>If a player only bets strong hands, an observant opponent can eventually fold more often.</p>
+<p>Bluffs make the player's betting range less predictable.</p>
+<p>The relationship between bluffs and value bets is influenced by the size of the bet.</p>
+<h2>A large bet generally requires a different balance between value hands and bluffs than a small</h2><p>bet.</p>
+<h2>For example, if a player makes a pot-sized bet, the opponent receives different pot odds than</h2><p>when facing a small bet.</p>
+<h2>The larger the bet, the more pressure the player applies, but the more often the bluff must</h2><p>succeed to be profitable when it has no showdown value.</p>
+<h2>A practical illustration</h2><p>Suppose the player bets $100 into a $100 pot.</p>
+<p>The opponent must call $100 to compete for a final pot of $300.</p>
+<p>The opponent needs to win approximately one-third of the time to justify calling.</p>
+<h2>From the bettor's perspective, if the bet is a pure bluff with no chance of winning when called,</h2><p>the bluff needs to succeed more than half the time to be profitable.</p>
+<p>The reason is that the player risks $100 to win $100.</p>
+<p>A pot-sized bluff that gets called loses $100. A pot-sized bluff that gets a fold wins $100.</p>
+<p>The break-even fold frequency is 50%.</p>
+<h2>This is a simplified example. Actual river strategies include value hands, different hand</h2><p>combinations, and opponent-specific considerations.</p>
+<h2>Why value hands and bluffs belong together</h2><p>A player who only bets strong hands becomes predictable.</p>
+<p>A player who bluffs too often becomes easy to call.</p>
+<p>A sound strategy includes a reasonable combination of value bets and selected bluffs.</p>
+<p>The goal is not to bluff a fixed number of times in every situation.</p>
+<h2>The goal is to make the betting range difficult to exploit while still choosing bluffs that have a</h2><p>practical chance of success.</p>
+<h2>Chapter 31 will examine bluff-to-value ratios and how bet sizing affects the mathematical</h2><p>relationship in greater detail.</p>
+<p>8. Choosing the Right Bluff Size The size of a river bluff should reflect the hands the player wants the opponent to fold.</p>
+<p>A small bluff may be enough to make a weak hand fold.</p>
+<p>A larger bluff may be needed to put pressure on a stronger one-pair holding.</p>
+<p>The player should avoid choosing a size simply because it looks intimidating.</p>
+<h2>Small bluffs</h2><p>Small bets can be useful when:</p>
+<ul><li>The opponent has a weak range.</li><li>The player is targeting marginal pairs.</li><li>A modest bet creates enough pressure.</li><li>The opponent has shown a tendency to fold to small bets.</li></ul>
+<p>A small bluff risks less money, but it may not create enough pressure against a stronger hand.</p>
+<h2>Medium bluffs</h2><p>A medium-sized bet can apply meaningful pressure without risking the entire pot.</p>
+<h2>It may be appropriate when the opponent's range contains several hands that are capable of</h2><p>folding.</p>
+<h2>Large bluffs</h2><p>Large bets can be effective when:</p>
+<ul><li>The player can credibly represent a very strong hand.</li><li>The opponent has a range containing hands that can fold.</li><li>The river card favors the player's perceived range.</li><li>The opponent is capable of making disciplined folds.</li></ul>
+<p>Large bluffs are expensive when they fail.</p>
+<p>They should be used selectively, not as a routine response to missed draws.</p>
+<h2>Bet sizing should have a purpose</h2><p>Before betting, the player should be able to answer:</p>
+<h2>&quot;What hands am I trying to make fold?&quot;</h2>
+<p>If the player cannot identify those hands, the bluff probably has no clear target.</p>
+<p>9. Recognizing When Not to Bluff Knowing when not to bluff is just as important as knowing when to bluff.</p>
+<p>In many live low-stakes games, opponents call too frequently.</p>
+<h2>A player who continues trying to bluff these opponents may lose money even when the bluff</h2><p>appears theoretically reasonable.</p>
+<h2>Do not bluff calling stations</h2><p>A calling station is an opponent who calls too often and does not fold enough marginal hands.</p>
+<p>Against this player:</p>
+<ul><li>Reduce river bluffs.</li><li>Value bet more frequently.</li><li>Avoid large bluffs designed to force folds.</li><li>Do not assume that a missed draw will make the opponent fold.</li></ul>
+<h2>If an opponent regularly calls with any pair, a river bluff targeting one-pair hands is unlikely to</h2><p>succeed.</p>
+<h2>Do not bluff multiple opponents unnecessarily</h2><p>When several opponents remain in the pot, the chance that at least one has a strong hand increases.</p>
+<p>A bluff that might work against one opponent may be much less effective against two or three.</p>
+<p>Multiway river bluffs should be used selectively.</p>
+<h2>Do not bluff when the story is inconsistent</h2><p>If the player's actions on earlier streets do not support the hand being represented, the opponent may recognize the inconsistency.</p>
+<h2>For example, a player who checked every street and suddenly makes an enormous river bet</h2><p>may have difficulty representing a strong hand convincingly.</p>
+<p>There are exceptions, but the player should have a reason for choosing that line.</p>
+<h2>Do not bluff merely because the opponent checked</h2><p>A check does not necessarily mean weakness.</p>
+<h2>The opponent may have a medium-strength hand, a trap, or a strong hand that does not need to</h2><p>bet.</p>
+<h2>The player should consider the opponent's range rather than assuming that a check creates an</h2><p>automatic bluff opportunity.</p>
+<h2>Do not bluff simply because the player missed</h2><p>A missed flush draw is not an obligation to bet.</p>
+<h2>Sometimes the correct decision is to accept that the hand did not improve and stop investing</h2><p>money.</p>
+<p>10. Bluffing Against Different Types of Opponents River bluffing depends heavily on the opponent's behavior.</p>
+<h2>Against calling stations</h2><p>Bluff less frequently.</p>
+<p>These opponents call too often, making it difficult to generate enough folds.</p>
+<p>The better approach is usually to concentrate on value betting.</p>
+<h2>Against tight opponents</h2><p>Tight players may be more willing to fold marginal hands.</p>
+<p>They can be suitable bluff targets when the player's betting line is credible.</p>
+<h2>However, a tight player who continues through multiple streets may have a stronger range than</h2><p>expected.</p>
+<h2>The player should distinguish between an opponent who folds easily and one who is simply</h2><p>selective.</p>
+<h2>Against aggressive opponents</h2><p>Aggressive players may recognize bluff opportunities and may also make calls that other players would avoid.</p>
+<p>They can be difficult targets.</p>
+<h2>The player should consider whether the opponent is likely to interpret the bet as a genuine value</h2><p>hand or an attempt to take advantage of a weakness.</p>
+<h2>Against passive opponents</h2>
+<h2>Passive opponents may rarely bluff themselves, but that does not necessarily mean they fold</h2><p>frequently.</p>
+<p>Some passive players call with weak hands and simply avoid betting.</p>
+<h2>The player should observe actual folding behavior rather than assuming that a quiet opponent is</h2><p>easy to bluff.</p>
+<p>11. River Bluffing in Live 2 and 3 Games The practical environment of live low-stakes poker creates important considerations.</p>
+<h2>Players often enter pots with wider ranges than expected. Some call multiple streets with weak</h2><p>pairs. Others become cautious when facing a large river bet.</p>
+<p>These differences create opportunities, but they also require discipline.</p>
+<h2>Look for opponents who can fold</h2><p>The best bluff target is not necessarily the player who appears nervous or uncomfortable.</p>
+<h2>It is the player whose betting and calling decisions demonstrate an ability to release marginal</h2><p>hands.</p>
+<p>A player who folds to pressure on earlier streets may also be capable of folding on the river.</p>
+<p>A player who calls every street with a weak pair is a poor bluff target.</p>
+<h2>Pay attention to the number of players</h2><p>Bluffing heads-up is generally easier than bluffing into several opponents.</p>
+<p>When multiple players remain, the player should be more selective.</p>
+<h2>Avoid relying on physical tells</h2><p>Physical behavior can be misleading.</p>
+<p>A player may appear uncomfortable while holding a strong hand, or relaxed while bluffing.</p>
+<p>The more reliable information comes from the actions taken:</p>
+<ul><li>How often does the opponent call?</li><li>How often does the opponent fold?</li><li>What kinds of hands has the opponent shown down?</li><li>Does the opponent make large river bets with strong hands?</li><li>Does the opponent continue with weak pairs?</li></ul>
+<p>Observable betting behavior should be the foundation of the decision.</p>
+<p>12. A Practical River Bluffing Decision System Before making a river bluff, work through the following questions.</p>
+<p>Step 1: Does the hand have showdown value?</p>
+<p>If the hand can win by checking, consider whether bluffing is necessary.</p>
+<p>Step 2: What better hands am I trying to make fold?</p>
+<p>Identify the opponent's likely one-pair or other marginal holdings.</p>
+<p>Step 3: Is the opponent capable of folding those hands?</p>
+<p>A bluff against a calling station is usually unattractive.</p>
+<p>Step 4: Does the board support the hand I am representing?</p>
+<p>The river card should make the represented hand plausible.</p>
+<p>Step 5: Does the betting history support the bluff?</p>
+<p>The previous actions should make sense for the strong hand being represented.</p>
+<p>Step 6: Do my cards provide useful blockers?</p>
+<h2>Consider whether the cards in the player's hand reduce the likelihood of certain strong opponent</h2><p>holdings.</p>
+<p>Step 7: How many opponents remain?</p>
+<p>Be more cautious when bluffing into multiple players.</p>
+<p>Step 8: What bet size will create the necessary pressure?</p>
+<h2>The bet should be large enough to make the intended hands consider folding, but not so large</h2><p>that the risk becomes unreasonable.</p>
+<p>Step 9: What happens if the opponent calls?</p>
+<p>The player should understand the financial risk before making the bet.</p>
+<p>Step 10: Is checking the better decision?</p>
+<p>If the bluff has little chance of success, checking may be the most profitable action.</p>
+<p>13. River Bluffing Practice Examples Example 1: A missed flush draw against a tight opponent</p>
+<p>The player holds:</p>
+<h2>A♠ Q♠</h2>
+<p>The board is:</p>
+<h2>K♠ 8♠ 4♦ 3♣ 2♥</h2>
+<p>The opponent called the flop and turn bets.</p>
+<p>The player missed the flush draw.</p>
+<p>The opponent is known to fold marginal pairs to large river bets.</p>
+<p>Decision: A bluff may be appropriate.</p>
+<h2>The player has little showdown value, the betting history may support a strong hand, and the</h2><p>opponent is capable of folding.</p>
+<h2>The player should still consider whether the opponent's range contains too many strong hands</h2><p>to make the bluff worthwhile.</p>
+<h2>Example 2: A missed draw against a calling station</h2><p>The player holds:</p>
+<h2>J♣ 10♣</h2>
+<p>The board is:</p>
+<h2>A♦ 8♣ 4♣ 3♠ 2♥</h2>
+<p>The player has missed the draw.</p>
+<p>The opponent called two bets and is known to call river bets with any pair.</p>
+<p>Decision: Do not bluff automatically.</p>
+<p>The opponent is unlikely to fold a pair, and the player has little reason to expect enough folds.</p>
+<p>Checking is generally preferable.</p>
+<h2>Example 3: A river card that completes a straight</h2><p>The player holds:</p>
+<h2>A♠ Q♦</h2>
+<p>The board is:</p>
+<h2>K♣ 10♥ 7♠ 6♦ 8♣</h2>
+<p>The player has missed the draw.</p>
+<p>The river creates additional straight possibilities.</p>
+<p>The opponent has a one-pair hand and may be concerned about the completed straight.</p>
+<p>Decision: Consider a bluff only if the player's previous actions support the represented hand.</p>
+<h2>A river card that looks threatening is not enough by itself. The player must consider whether the</h2><p>opponent believes the player could realistically hold the straight.</p>
+<h2>Example 4: A bluff with a useful blocker</h2><p>The player holds:</p>
+<h2>A♣ 9♦</h2>
+<p>The board is:</p>
+<h2>K♣ 10♣ 6♣ 4♥ 2♠</h2>
+<p>The player does not have a flush, but holds the ace of clubs.</p>
+<p>The opponent has shown weakness and may have a marginal pair.</p>
+<h2>Decision: The ace of clubs may make this a more attractive bluff candidate because it reduces</h2><p>the number of possible ace-high club flushes the opponent can hold.</p>
+<p>The player must still consider whether the opponent can fold the hands being targeted.</p>
+<h2>Example 5: Bluffing into two opponents</h2><p>The player holds:</p>
+<h2>Q♠ J♠</h2>
+<p>The board is:</p>
+<h2>A♠ 9♣ 5♦ 3♥ 2♣</h2>
+<p>Two opponents have called earlier bets.</p>
+<p>The player has missed the draw.</p>
+<p>Decision: Avoid the bluff in most ordinary circumstances.</p>
+<h2>Both opponents have continued, and at least one may have an ace or another pair. The player</h2><p>needs a strong reason to expect both opponents to fold.</p>
+<h2>Example 6: Checking instead of bluffing</h2>
+<p>The player holds:</p>
+<h2>A♦ 10♦</h2>
+<p>The board is:</p>
+<h2>K♠ 10♣ 7♥ 4♠ 2♦</h2>
+<p>The player has second pair.</p>
+<p>The opponent checks the river.</p>
+<p>Decision: Consider checking.</p>
+<p>The player's hand may be good enough to win against missed draws or weaker pairs.</p>
+<p>Turning it into a bluff risks making better hands call while forcing weaker hands to fold.</p>
+<p>The player should not bluff merely because the opponent has shown weakness.</p>
+<h2>Chapter 27 Takeaway</h2><p>River bluffing is an important part of a balanced poker strategy, but it must be selective.</p>
+<h2>A good bluff is based on the opponent's likely range, the player's betting history, the board, and</h2><p>the opponent's ability to fold.</p>
+<p>The most important principles are:</p>
+<ul><li>A river bluff attempts to make a better hand fold.</li><li>A missed draw is not automatically a good bluff.</li><li>The betting history must support the hand being represented.</li><li>Bluff candidates should generally have little showdown value.</li><li>Blockers can improve the attractiveness of certain bluff candidates.</li><li>The opponent's range determines which hands may fold.</li><li>Bet size influences how often a bluff must succeed.</li><li>A balanced strategy includes both value bets and selected bluffs.</li><li>Calling stations are generally poor bluff targets.</li><li>Bluffing into multiple opponents requires additional caution.</li><li>Checking is often better than making an unsuccessful bluff.</li><li>The player should know which better hands the bluff is intended to make fold.</li></ul>
+<h2>The central lesson is that a successful bluff is not simply an aggressive bet. It is a</h2><p>calculated attempt to make an opponent release a hand that would otherwise win.</p>
+<h2>Practical GTO does not require bluffing constantly. It requires choosing bluffs carefully enough</h2><p>that opponents cannot assume every river bet represents a strong hand.</p>
+<h2>The next chapter begins Part Six, which examines the mathematics behind GTO. The first</h2><p>subject is pot odds: understanding the price of a call, calculating the equity required to continue, and recognizing when a decision is profitable.</p><nav class="chapter-nav"><a class="prev" href="chapter-26.html">← Previous</a><a class="next" href="chapter-28.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

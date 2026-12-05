@@ -1,63 +1,200 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Betting Frequencies and Balanced Play | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem;letter-spacing:.02em}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg .red{fill:#e58a85}.chapter-visual svg .gold{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg .green{fill:#6eaa83;stroke:#6eaa83}.chapter-visual svg .dark{fill:#17382f}.chapter-visual svg rect{fill:#17483c}.chapter-visual svg rect.gold{fill:#d7b46a}.chapter-visual svg rect.cell{fill:#286354;stroke:#497e6e;stroke-width:1}.chapter-visual svg .cards rect{fill:#f4eedf;stroke:#d7b46a}.chapter-visual svg .seat circle{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg ellipse{fill:#124638;stroke:#d6e5dc}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 310" role="img" aria-label="Betting frequencies"><title>Betting frequencies</title><g><rect x="55" y="55" width="390" height="175" rx="12"/><rect x="80" y="95" width="210" height="38" rx="5" class="green"/><rect x="290" y="95" width="120" height="38" rx="5" class="gold"/><text x="185" y="120" class="dark">BET</text><text x="350" y="120" class="dark">CHECK</text><text x="250" y="175" class="small">Frequencies describe the mix of actions</text></g></svg><figcaption>A balanced strategy mixes actions across a range</figcaption></figure><h1 id="chapter-9-betting-frequencies-and-balanced-play">Chapter 9 —
-Betting Frequencies and Balanced Play</h1>
-<p>A betting frequency is how often a player chooses an action when a
-particular situation occurs. A player might bet a flop with some portion
-of a range, check with the rest, and use different sizes with different
-hands. Practical GTO does not require memorizing a frequency for every
-possible board. It requires understanding why a range should contain
-more than one kind of hand and why predictable choices can be
-exploited.</p>
-<h2 id="why-frequency-matters">Why frequency matters</h2>
-<p>Imagine a player continuation-bets every flop after raising preflop.
-The opponent can respond by continuing more often, because the bettor’s
-action does not necessarily represent strength. Now imagine the player
-bets only when holding a very strong hand. Opponents can fold too often
-and avoid paying off those hands. Both patterns make the player’s
-strategy easier to read.</p>
-<p>A balanced strategy combines value hands, bluffs, and checks. The
-exact mix depends on the board, ranges, position, and bet size. The
-objective is not to bluff a fixed percentage in every situation. It is
-to avoid making one action reveal too much about the player’s cards.</p>
-<h2 id="betting-and-checking-both-have-jobs">Betting and checking both
-have jobs</h2>
-<p>A bet can earn value from worse hands, deny equity to hands with a
-chance to improve, or apply pressure to an opponent’s range. A check can
-control the pot, protect the checking range, realize equity, or induce a
-bluff. Checking is not automatically weakness, and betting is not
-automatically strength.</p>
-<p>A player who checks some strong hands makes it harder for an opponent
-to attack every check. A player who sometimes bets draws and weaker
-hands makes it harder for an opponent to fold whenever a bet arrives.
-These ideas are more useful than trying to remember an isolated
-percentage.</p>
-<h2 id="choose-hands-that-work-well-together">Choose hands that work
-well together</h2>
-<p>When selecting bets, consider how the hand performs against the
-opponent’s continuing range. Strong made hands often want value. Some
-draws benefit from fold equity and can improve when called.
-Medium-strength hands may prefer checking because they have showdown
-value but do not want a large pot.</p>
-<p>The same hand can change categories on a different board. Top pair on
-a dry, disconnected flop may be a comfortable value bet. Top pair on a
-coordinated board facing a raise may need caution. Strategy is tied to
-the complete situation, not just the name of the hand.</p>
-<h2 id="a-practical-approach-without-solver-numbers">A practical
-approach without solver numbers</h2>
-<p>Start with three questions: Which worse hands can call? Which better
-hands might fold? What happens if the opponent raises? If the answer to
-the first question is strong, a value bet may be available. If better
-hands can fold and the player has useful equity when called, a bluff may
-be reasonable. If neither purpose is clear, checking is often
-sensible.</p>
-<p>Do not force a bluff simply because a range is supposed to contain
-bluffs. Do not force a value bet when worse hands are unlikely to call.
-A practical strategy uses sound hand selection first and frequency
-awareness second.</p>
-<h2 id="chapter-takeaway">Chapter takeaway</h2>
-<p>Balanced play means that bets and checks contain a sensible mixture
-of hand strengths and purposes. It does not mean betting randomly or
-using identical frequencies on every board.</p>
-<p><strong>At the table:</strong> Before betting, identify the reason
-for the bet and consider what your checking range contains. Avoid
-patterns that make your cards obvious.</p>
-<nav class="chapter-nav"><a class="prev" href="chapter-08.html">← Previous</a><a class="next" href="chapter-10.html">Next chapter →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Betting Frequencies and Balanced Play | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 9 — Betting Frequencies and Balanced Play</h1><h2>One of the most important differences between ordinary poker and Game Theory Optimal poker</h2><p>is that GTO does not assume a player should always make the same decision with every hand.</p>
+<h2>Sometimes a player should bet. Sometimes the player should check. Sometimes the same hand</h2><p>may be played differently in otherwise similar situations.</p>
+<p>This introduces two important concepts: betting frequencies and balanced play.</p>
+<p>A betting frequency describes how often a player takes a particular action in a given situation. Balanced play means constructing a strategy in which the player's betting and checking ranges contain an appropriate mixture of strong hands, medium-strength hands, and weaker hands.</p>
+<p>The purpose is to avoid becoming predictable.</p>
+<h2>If a player only bets when holding a strong hand, opponents can eventually recognize that</h2><p>pattern. If a player only checks when holding a weak hand, opponents can take advantage of those checks.</p>
+<h2>A balanced strategy makes it more difficult for opponents to know what a player holds simply by</h2><p>observing whether that player bets or checks.</p>
+<h2>This chapter explains how frequencies work, why checking is an important part of a sound</h2><p>strategy, and how mixed strategies help prevent predictable decisions.</p>
+<p>1. What Is a Betting Frequency? A betting frequency is the percentage of times a player chooses to bet when facing a particular situation.</p>
+<p>For example, imagine a player reaches the flop with a particular range of hands.</p>
+<p>The player might bet with some hands and check with others.</p>
+<h2>If the player bets 60 percent of the time and checks 40 percent of the time in that defined</h2><p>situation, the betting frequency is 60 percent and the checking frequency is 40 percent.</p>
+<h2>These numbers are simply an illustration. They are not a universal GTO recommendation for</h2><p>every flop.</p>
+<h2>The important point is that a strategy can be described in terms of how often different actions</h2><p>are taken.</p>
+<p>Consider a player who raises before the flop and receives a call from the big blind.</p>
+<p>The flop is:</p>
+<h2>A♠ 8♦ 3♣</h2>
+<h2>The preflop raiser may have a range containing strong aces, medium pairs, pocket pairs, and</h2><p>unpaired hands.</p>
+<p>The player might choose to bet some of those hands and check others.</p>
+<h2>A strong ace may be a natural value bet. A weaker hand may benefit from checking. Some</h2><p>hands may be suitable for either action, depending on the overall strategy.</p>
+<p>A frequency describes the distribution of those decisions across the range.</p>
+<p>It does not necessarily mean the player must use a particular percentage in every situation.</p>
+<p>2. Why Players Sometimes Bet and Sometimes Check A common misconception is that betting represents strength while checking represents weakness.</p>
+<p>That is not how balanced poker works.</p>
+<p>A player checks for several legitimate reasons:</p>
+<ul><li>To control the size of the pot.</li><li>To avoid betting with a hand that does not benefit from a bet.</li><li>To allow an opponent an opportunity to bluff.</li><li>To protect the checking range with strong hands.</li><li>To preserve the ability to call or raise later.</li><li>To avoid building a large pot with a medium-strength hand.</li></ul>
+<p>Checking can be a strategically strong decision.</p>
+<p>Imagine holding A♣ K♦ on a flop of:</p>
+<h2>K♠ 8♥ 3♣</h2>
+<p>You have top pair with top kicker.</p>
+<p>Betting may be reasonable because weaker kings, pairs, and other hands could call.</p>
+<h2>But checking may also have a purpose. It can keep the pot manageable, protect the checking</h2><p>range, and allow the opponent to make a mistake by betting with a weaker hand.</p>
+<p>The correct choice depends on the ranges, board, position, and betting strategy.</p>
+<h2>The important lesson is that checking should not automatically be treated as surrendering</h2><p>control of the hand.</p>
+<p>3. What Does Balanced Play Mean? Balanced play means that a player's strategy does not reveal too much information about the strength of the player's hand.</p>
+<p>Consider a player who always bets with strong hands and always checks with weak hands.</p>
+<p>After observing this pattern, an opponent can make easier decisions.</p>
+<h2>When the player bets, the opponent can become cautious. When the player checks, the</h2><p>opponent can apply pressure.</p>
+<p>The player has effectively divided the range into two obvious categories.</p>
+<h2>A balanced strategy avoids making the betting range exclusively strong or the checking range</h2><p>exclusively weak.</p>
+<h2>For example, a player may sometimes check a strong hand. The player may also sometimes</h2><p>bet a medium-strength hand or a bluff.</p>
+<p>This creates uncertainty for the opponent.</p>
+<h2>If the opponent knows that a check can represent either a strong hand or a weaker hand, it</h2><p>becomes more difficult to attack every check.</p>
+<h2>Likewise, if the opponent knows that a bet can represent value or a bluff, the opponent cannot</h2><p>automatically fold whenever the player bets.</p>
+<h2>Balance is not about making every action equally likely. It is about constructing ranges that do</h2><p>not become unnecessarily transparent.</p>
+<p>4. Understanding Mixed Strategies A mixed strategy is a strategy in which a player uses more than one action with the same hand or hand category in a particular situation.</p>
+<p>For example, imagine a player holding a medium-strength hand on a particular flop.</p>
+<p>The player may sometimes bet and sometimes check.</p>
+<p>Why would a player do that?</p>
+<h2>Because neither action is necessarily best in every possible circumstance, and using only one</h2><p>action may make the player's overall strategy easier to exploit.</p>
+<p>Mixed strategies are an important part of GTO.</p>
+<p>They allow a player to avoid repeating the same decision in every similar situation.</p>
+<h2>A theoretical strategy may recommend that a particular hand be bet some percentage of the</h2><p>time and checked the rest of the time.</p>
+<p>The exact frequency depends on the situation and the strategy being analyzed.</p>
+<h2>For a player using practical GTO without a solver, the goal is not to memorize complicated</h2><p>percentages for every hand.</p>
+<h2>The goal is to understand why certain hands should sometimes be played aggressively and</h2><p>sometimes passively.</p>
+<p>5. Why Predictable Decisions Become Vulnerable Imagine an opponent who has developed a clear pattern.</p>
+<p>Whenever the opponent bets the flop, the opponent has a strong made hand.</p>
+<p>Whenever the opponent checks, the opponent has missed the flop.</p>
+<p>This makes the opponent relatively easy to play against.</p>
+<p>Against the bets, a player can fold weaker hands more confidently.</p>
+<p>Against the checks, a player can apply pressure.</p>
+<p>The opponent has provided information through repeated decisions.</p>
+<h2>Now imagine a player who sometimes checks strong hands, sometimes bets medium-strength</h2><p>hands, and sometimes bluffs.</p>
+<p>That player is more difficult to read.</p>
+<h2>An opponent cannot automatically assume that a bet represents a strong hand or that a check</h2><p>represents a weak one.</p>
+<p>This is one of the central purposes of balanced play.</p>
+<h2>A player wants opponents to make decisions without having complete information about the</h2><p>strength of the hand.</p>
+<p>6. Betting and Checking Both Need Strong Hands One practical way to understand balance is to think about how strong hands are distributed between betting and checking ranges.</p>
+<h2>A player who bets only strong hands creates a very strong betting range but a weak checking</h2><p>range.</p>
+<p>That may appear attractive at first. However, the checking range becomes vulnerable.</p>
+<p>An opponent can bet aggressively whenever the player checks.</p>
+<p>A more balanced approach includes some strong hands in the checking range.</p>
+<p>Consider holding a set of eights on a flop of:</p>
+<h2>8♠ 6♦ 2♣</h2>
+<p>The player has a very strong hand.</p>
+<p>Betting may be appropriate because weaker pairs and draws could continue.</p>
+<p>But checking may also be useful in some situations.</p>
+<h2>A check can disguise the strength of the hand, protect the checking range, and give an</h2><p>opponent an opportunity to bet.</p>
+<h2>The player should not automatically check every strong hand. Nor should the player</h2><p>automatically bet every strong hand.</p>
+<p>The decision depends on the board, opponent's range, position, and overall strategy.</p>
+<h2>The important principle is that a checking range should not consist entirely of hands that cannot</h2><p>continue against a bet.</p>
+<p>7. Bluffing Is Part of a Balanced Betting Range A balanced betting range generally contains both value bets and bluffs.</p>
+<h2>A value bet is made with a hand that expects to be called by enough weaker hands to make the</h2><p>bet profitable.</p>
+<h2>A bluff is made with a hand that is not strong enough to win reliably at showdown but may cause</h2><p>a stronger hand to fold.</p>
+<p>If a player never bluffs, opponents can fold more often when facing that player's bets.</p>
+<p>If a player bluffs too frequently, opponents can call more often.</p>
+<p>A balanced strategy considers both possibilities.</p>
+<p>Imagine a player makes a large river bet.</p>
+<p>The opponent must consider whether the bet represents a strong hand or a bluff.</p>
+<h2>If the betting range contains only strong hands, the opponent can fold almost every bluff-</h2><p>catching hand.</p>
+<p>If the betting range contains too many bluffs, the opponent can call more frequently.</p>
+<p>The balance between value hands and bluffs makes the decision more difficult.</p>
+<h2>This does not mean every bet must contain a precise mathematical ratio of value hands to</h2><p>bluffs. The appropriate relationship depends on the bet size, the board, and the ranges involved.</p>
+<h2>The practical lesson is that bluffing should be a planned part of the strategy, not an emotional</h2><p>reaction to losing a pot.</p>
+<p>8. Betting Frequencies Depend on the Board A player should not use the same betting frequency on every flop.</p>
+<p>Different boards interact differently with the ranges of the players involved.</p>
+<p>Consider two examples.</p>
+<h2>Example A: A relatively dry board</h2>
+<p>The flop is:</p>
+<h2>A♠ 8♦ 3♣</h2>
+<h2>The preflop raiser may have a range advantage because the raiser can hold many strong ace</h2><p>combinations.</p>
+<p>The board is relatively disconnected and does not offer many immediate draws.</p>
+<p>In some situations, this can support frequent smaller bets.</p>
+<h2>However, the player still needs to decide which hands benefit from betting and which hands</h2><p>should check.</p>
+<h2>Example B: A coordinated board</h2>
+<p>The flop is:</p>
+<h2>9♠ 8♠ 7♦</h2>
+<p>This board creates possible straights, flush draws, two-pair combinations, and sets.</p>
+<p>The caller may have many hands that connect strongly with this board.</p>
+<h2>The preflop raiser should not assume that the same betting strategy used on the ace-high board</h2><p>will work here.</p>
+<p>Checking may become more important, and betting decisions may need to be more selective.</p>
+<p>The difference is not simply the strength of the player's individual hand.</p>
+<p>The difference is how the entire range interacts with the board.</p>
+<p>This is why betting frequencies depend on the situation.</p>
+<p>9. Frequency Does Not Mean Randomness Without Purpose Mixed strategies are sometimes misunderstood as random decision-making.</p>
+<h2>A player might hear that GTO uses different actions with the same hand and conclude that the</h2><p>player should simply alternate between betting and checking.</p>
+<p>That is not the idea.</p>
+<p>A mixed strategy has a purpose.</p>
+<p>The strategy is constructed so that the player's overall range remains difficult to exploit.</p>
+<p>A player may use a mixed strategy with a hand that has reasons to take either action.</p>
+<h2>For example, a medium-strength hand might benefit from betting for protection but also benefit</h2><p>from checking to control the pot.</p>
+<p>The player does not need to flip a coin without understanding the situation.</p>
+<h2>The player first determines which actions make strategic sense. Randomization, when</h2><p>appropriate, helps distribute those actions rather than making the same decision every time.</p>
+<p>For practical low-stakes poker, a simplified approach is sufficient:</p>
+<ul><li>Identify hands that clearly benefit from betting.</li><li>Identify hands that clearly benefit from checking.</li><li>Recognize hands that could reasonably take either action.</li><li>Avoid automatically choosing the same action with every hand in a category.</li></ul>
+<p>The objective is consistency in the overall strategy, not randomness for its own sake.</p>
+<p>10. How to Think About Frequencies Without a Solver A player does not need to memorize exact betting frequencies to apply the basic principles of GTO.</p>
+<p>Instead, think about the range in three broad groups.</p>
+<h2>Hands that usually want to bet</h2>
+<h2>These include strong value hands that can receive calls from weaker holdings and selected</h2><p>bluffs that benefit from fold equity.</p>
+<h2>Hands that usually want to check</h2>
+<h2>These may include medium-strength hands that benefit from pot control, weak hands that have</h2><p>little reason to bet, and some strong hands that protect the checking range.</p>
+<h2>Hands that can mix between betting and checking</h2>
+<p>These are hands for which both actions may have strategic advantages.</p>
+<h2>The categories are not permanent. A hand may move from one category to another as the</h2><p>board changes or the betting action develops.</p>
+<p>This approach gives the player a practical framework without requiring exact solver outputs.</p>
+<p>11. A Practical Example: Building a Balanced Flop Strategy Consider the following situation:</p>
+<ul><li>You raise from the button.</li><li>The big blind calls.</li><li>The flop comes K♣ 8♦ 3♠.</li></ul>
+<p>Your range contains several types of hands:</p>
+<h2>Strong hands</h2>
+<ul><li>A-K.</li><li>K-Q.</li><li>K-J.</li><li>Pocket sets.</li><li>Other strong made hands.</li></ul>
+<h2>Medium-strength hands</h2>
+<ul><li>A weaker king.</li><li>Pocket queens.</li><li>Pocket jacks.</li><li>Middle pairs.</li></ul>
+<h2>Weak or unpaired hands</h2>
+<ul><li>Missed suited connectors.</li><li>Unpaired broadway hands.</li><li>Other hands that have not connected with the flop.</li></ul>
+<p>A simplistic strategy might bet every strong hand and check every weak hand.</p>
+<p>But that creates an obvious pattern.</p>
+<p>A more balanced strategy considers how each group should be distributed.</p>
+<p>Some strong hands can bet for value. Some may check to protect the checking range.</p>
+<h2>Some medium-strength hands may bet for protection or value, while others may check to control</h2><p>the pot.</p>
+<h2>Some weaker hands may be appropriate bluffs, while others should simply check and give up</h2><p>when necessary.</p>
+<p>The player is not trying to make every category behave identically.</p>
+<p>The player is constructing a range that can respond to different actions from the opponent.</p>
+<p>This is the practical meaning of balanced play.</p>
+<p>12. Why Checking Can Protect Your Range The checking range is the collection of hands with which a player checks in a particular situation.</p>
+<h2>Protecting that range means ensuring that it contains enough strength that an opponent cannot</h2><p>automatically attack it.</p>
+<p>Imagine an opponent knows that every time you check the flop, you have a weak hand.</p>
+<p>The opponent can bet almost any two cards and put you under pressure.</p>
+<p>Now imagine that you sometimes check with a set, two pair, or another strong hand.</p>
+<p>The opponent must be more careful.</p>
+<p>A bet against your checking range could run into a strong hand.</p>
+<p>This uncertainty protects the checking range.</p>
+<h2>It also makes checking a meaningful strategic action rather than simply an admission of</h2><p>weakness.</p>
+<h2>This concept will become particularly important in later chapters dealing with continuation</h2><p>betting and turn strategy.</p>
+<p>13. Practical GTO Versus Perfect Frequency Calculations Professional solver analysis can produce very detailed recommendations.</p>
+<h2>A solver may recommend that a particular combination bet 70 percent of the time and check 30</h2><p>percent of the time in a specific situation.</p>
+<p>Those frequencies may depend on:</p>
+<ul><li>The exact cards held.</li><li>The board.</li><li>The preflop ranges.</li></ul>
+<ul><li>The bet size.</li><li>The stack sizes.</li><li>The position of each player.</li><li>The assumptions built into the model.</li></ul>
+<p>A player at a live 2 or 3 table does not need to reproduce every one of those calculations.</p>
+<p>This book is designed to teach the underlying principles in a practical way.</p>
+<h2>The player should understand why a range needs both betting and checking hands, why some</h2><p>hands benefit from mixed strategies, and why predictable decisions can become vulnerable.</p>
+<p>The objective is not to pretend that simplified guidelines are identical to exact solver solutions.</p>
+<p>The objective is to develop a disciplined strategy informed by GTO principles.</p>
+<p>14. Common Mistakes With Betting Frequencies Several mistakes can undermine a player's strategy.</p>
+<h2>Betting every time a hand is strong</h2>
+<p>This makes the betting range too obvious and can leave the checking range unprotected.</p>
+<h2>Checking every time a hand is weak</h2>
+<p>This can make the checking range vulnerable to aggressive opponents.</p>
+<h2>Bluffing without considering the range</h2>
+<h2>A bluff should make sense in relation to the board and the hands the player could reasonably</h2><p>represent.</p>
+<h2>Using the same betting frequency on every board</h2>
+<h2>A dry ace-high board and a connected middle-card board do not necessarily support the same</h2><p>strategy.</p>
+<h2>Treating mixed strategies as meaningless randomness</h2>
+<p>A mixed strategy has a purpose. It distributes actions to maintain a sound overall range.</p>
+<h2>Trying to memorize exact percentages without understanding the situation</h2>
+<h2>A frequency taken from one situation may be inappropriate in another. The board, positions,</h2><p>ranges, and bet sizes matter.</p>
+<h2>The solution is to understand the strategic reason behind the action rather than memorize</h2><p>isolated numbers.</p>
+<p>15. A Practical Decision Checklist Before betting or checking, consider these questions:</p>
+<ol><li>What is the strength of my hand?</li><li>How does my entire range interact with this board?</li><li>Which weaker hands could call a bet?</li><li>Which stronger hands might raise?</li><li>Does my hand benefit from protection?</li><li>Would checking control the size of the pot?</li><li>Should my checking range contain some strong hands?</li><li>Am I becoming too predictable by always taking the same action?</li></ol>
+<p>These questions encourage the player to think beyond the individual hand.</p>
+<h2>They also provide a foundation for the more detailed betting strategies introduced in later</h2><p>chapters.</p>
+<h2>Chapter 9 Takeaway</h2><p>Betting frequencies describe how often a player chooses different actions in a particular situation. Balanced play uses a mixture of strong hands, medium-strength hands, and weaker hands across betting and checking ranges.</p>
+<p>The most important principles are:</p>
+<p>●    Betting is not always a sign of strength. ●    Checking is not automatically a sign of weakness. ●    A balanced strategy includes strong hands in the checking range. ●    Betting ranges can contain both value hands and bluffs. ●    Mixed strategies prevent a player from becoming unnecessarily predictable. ●    Betting frequencies depend on the board, position, ranges, and bet sizes. ●    Practical GTO requires understanding the reasons behind decisions, not memorizing isolated percentages.</p>
+<p>The central lesson is simple:</p>
+<h2>A good poker strategy does not reveal the strength of a hand every time a player bets or</h2><p>checks.</p>
+<h2>The player should develop a strategy in which both actions can represent a meaningful range of</h2><p>possibilities.</p>
+<h2>With these building blocks in place, the book can now move into preflop strategy. The next</h2><p>section begins with the most basic and important preflop decision: which starting hands should be played.</p><nav class="chapter-nav"><a class="prev" href="chapter-08.html">← Previous</a><a class="next" href="chapter-10.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

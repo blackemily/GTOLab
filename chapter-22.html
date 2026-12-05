@@ -1,1 +1,332 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Understanding the Turn Card | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg rect{fill:#17483c}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 290" role="img" aria-label="Understanding the Turn Card"><title>Understanding the Turn Card</title><rect x="45" y="65" width="120" height="115" rx="12"/><rect x="190" y="65" width="120" height="115" rx="12"/><rect x="335" y="65" width="120" height="115" rx="12"/><text x="105" y="105">FLOP</text><text x="105" y="135" class="small">Initial plan</text><text x="250" y="105">TURN</text><text x="250" y="135" class="small">Reassess</text><text x="395" y="105">RIVER</text><text x="395" y="135" class="small">Final decision</text><path d="M165 122 H190 M310 122 H335"/><text x="250" y="235" class="small">Each street updates the range and the decision</text></svg><figcaption>A street-by-street process keeps decisions connected</figcaption></figure><h1>Chapter 22 — Understanding the Turn Card</h1><p>The turn is the fourth community card and often the street where a hand’s strategic direction becomes clearer. The pot is usually larger, the remaining stack is smaller relative to the pot, and one card can change which range is favored. Reassess the hand rather than carrying the flop plan forward automatically.</p><h2>Classify the turn</h2><p>A turn card can be a blank, an overcard, a card that pairs the board, a card that completes a draw, or a card that creates a new draw. “Blank” is relative: a low card may be harmless to one range but improve a caller’s small pairs or two-pair combinations. Consider the card in relation to the board and both ranges.</p><h2>Who benefits from the card?</h2><p>Ask whether the turn improves the preflop raiser’s range, the caller’s range, or neither substantially. An ace may favor a player whose preflop range contains more strong aces. A low connecting card may favor a blind defender with more suited and connected holdings. Avoid treating high cards as automatically good for the aggressor or low cards as automatically good for the caller.</p><h2>Continue aggression selectively</h2><p>A second bet is most attractive when the turn improves your value hands, gives your bluffs useful equity, or places pressure on a capped portion of the opponent’s range. If the turn is bad for your range and good for the caller, checking may be preferable. Do not barrel merely because you bet the flop.</p><h2>Control the pot</h2><p>When holding a medium-strength hand, checking can keep the pot manageable and allow you to reach showdown. When holding a strong hand on a draw-heavy board, betting can charge draws and build value. The turn is a useful point to consider the likely river pot and whether you are willing to face a large bet.</p><h2>Plan for the river</h2><p>Before acting, identify which river cards you welcome, which ones are dangerous, and what you will do if the opponent calls. This does not require predicting the exact river. It means choosing a turn action that leaves you with a coherent range and realistic options on the final street.</p><h2>Chapter takeaway</h2><p>At the table: Label the turn card, identify which range it helps, and revise the plan accordingly.</p><nav class="chapter-nav"><a class="prev" href="chapter-21.html">← Previous</a><a class="next" href="chapter-23.html">Next →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Understanding the Turn Card | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 22 — Understanding the Turn Card</h1><p>The turn is one of the most important streets in Texas Hold'em.</p>
+<h2>The flop gives players their first opportunity to evaluate their hands against the community</h2><p>cards. The turn adds another card, changes possible combinations, creates new draws, completes existing draws, and can dramatically alter the strength of both players' ranges.</p>
+<h2>A player who was comfortably ahead on the flop may suddenly find himself behind. A player</h2><p>who checked the flop may pick up a powerful hand on the turn. A drawing hand may become a made hand, while a seemingly harmless card may create new problems.</p>
+<h2>The turn is also where many recreational players make expensive mistakes. Some continue</h2><p>betting simply because they bet the flop. Others call too often because they have already invested money in the pot. Still others become overly cautious when a potentially dangerous card appears.</p>
+<p>A practical GTO player approaches the turn differently.</p>
+<h2>The player evaluates the new board, considers how the card affects both ranges, and decides</h2><p>whether to continue betting, check, call, raise, or fold.</p>
+<p>The important principle is simple:</p>
+<p>The turn is a new decision, not an automatic continuation of the flop decision.</p>
+<p>1. What the Turn Card Changes The turn is the fourth community card.</p>
+<h2>After the flop, players have seen three community cards. The turn adds a fourth, leaving only</h2><p>one community card to come.</p>
+<p>This changes the strategic situation in several ways.</p>
+<ul><li>Some draws become completed hands.</li><li>Some draws gain additional outs.</li><li>Some made hands become more vulnerable.</li><li>New straight and flush possibilities appear.</li><li>The relative strength of different ranges changes.</li><li>The amount of money available for future betting becomes more important.</li></ul>
+<p>Consider a simple example.</p>
+<p>A player holds:</p>
+<h2>A♠ K♣</h2>
+<p>The flop is:</p>
+<h2>K♦ 8♥ 3♠</h2>
+<p>The player has top pair with top kicker.</p>
+<p>The opponent checks, and the player makes a bet. The opponent calls.</p>
+<h2>At this point, the player's hand is likely strong, but the opponent could have a king, a pocket</h2><p>pair, a draw, or another hand.</p>
+<p>Now consider several possible turn cards.</p>
+<h2>Turn: 2♦</h2>
+<h2>This is generally a relatively harmless card. It does not complete an obvious draw or</h2><p>substantially change the board.</p>
+<h2>Turn: 9♠</h2>
+<h2>This card creates additional possibilities. A flush draw becomes available, and some straight</h2><p>draws gain strength.</p>
+<h2>Turn: K♠</h2>
+<p>The player now has three kings, making a much stronger hand.</p>
+<h2>Turn: 7♥</h2>
+<h2>This may be relatively harmless against many ranges, but it could improve certain combinations</h2><p>that called the flop.</p>
+<p>The point is that the same hand can require different decisions depending on the turn card.</p>
+<p>2. Favorable and Unfavorable Turn Cards A favorable turn card improves the player's position or makes the player's range more likely to contain strong hands.</p>
+<p>An unfavorable turn card does the opposite.</p>
+<h2>However, favorable and unfavorable are relative terms. A card can be favorable for one player</h2><p>and unfavorable for another.</p>
+<h2>Favorable turn cards</h2><p>A turn card may be favorable when it:</p>
+<ul><li>Improves the player's hand.</li><li>Completes a strong draw.</li><li>Gives the player additional equity.</li><li>Makes it harder for the opponent to continue.</li><li>Strengthens the player's range relative to the opponent's range.</li><li>Provides a useful card for continuing a bluff.</li></ul>
+<p>For example, a player holds:</p>
+<h2>A♠ Q♠</h2>
+<p>The flop is:</p>
+<h2>K♠ 8♣ 3♠</h2>
+<p>The turn is:</p>
+<h2>7♠</h2>
+<p>The player completes an ace-high flush.</p>
+<p>This is an excellent turn for the player.</p>
+<h2>The player should now consider how to extract value without unnecessarily driving weaker</h2><p>hands out of the pot.</p>
+<h2>Unfavorable turn cards</h2><p>A turn card may be unfavorable when it:</p>
+<ul><li>Completes an obvious draw.</li><li>Improves many of the opponent's possible hands.</li><li>Weakens the player's relative hand strength.</li><li>Creates additional drawing possibilities.</li><li>Makes a previous bluff less credible.</li><li>Reduces the value of a marginal made hand.</li></ul>
+<p>For example, a player holds:</p>
+<h2>A♥ K♦</h2>
+<p>The flop is:</p>
+<h2>K♣ 9♥ 5♥</h2>
+<p>The player has top pair with top kicker.</p>
+<p>The turn is:</p>
+<h2>J♥</h2>
+<p>This completes possible flushes and creates additional straight possibilities.</p>
+<p>The player still has top pair, but the hand is now more vulnerable.</p>
+<h2>The correct response depends on the opponent's range, the betting action, and the size of the</h2><p>pot.</p>
+<h2>The player should not automatically assume that the hand is still strong enough for another</h2><p>large bet.</p>
+<p>3. The Turn and Range Advantage Range advantage refers to which player has the stronger overall collection of possible hands.</p>
+<p>The turn can change that advantage.</p>
+<p>Consider a player who raised before the flop and an opponent who called.</p>
+<p>The flop is:</p>
+<h2>A♣ 7♦ 2♠</h2>
+<h2>The preflop raiser may have an advantage because the raiser's range contains more strong</h2><p>aces and premium hands.</p>
+<p>Now suppose the turn is:</p>
+<h2>K♥</h2>
+<h2>This card may further strengthen the preflop raiser's range because the raiser can have hands</h2><p>such as AK, KK, and other strong combinations.</p>
+<p>The turn may therefore provide an opportunity for the preflop raiser to continue betting.</p>
+<p>Now consider a different flop:</p>
+<h2>9♠ 8♠ 6♦</h2>
+<p>The caller may have more combinations of two pair, sets, and connected hands.</p>
+<p>If the turn is:</p>
+<h2>7♥</h2>
+<p>The card may improve many of the caller's possible straight combinations.</p>
+<h2>The original preflop raiser should not assume that the range advantage from earlier in the hand</h2><p>still exists.</p>
+<h2>Reevaluate the range</h2>
+<p>A practical player should ask:</p>
+<ol><li>Which hands did I have before the flop?</li><li>Which hands could my opponent have called with?</li><li>Which hands did each player likely continue with on the flop?</li><li>Does the turn improve one range more than the other?</li><li>Does the new card make another bet attractive?</li></ol>
+<p>The player does not need to calculate every possible combination at the table.</p>
+<p>The purpose is to recognize that the turn can change which player is strategically favored.</p>
+<p>4. The Turn and Nut Advantage Nut advantage refers to which player is more likely to hold the strongest possible hands.</p>
+<p>Range advantage and nut advantage are related, but they are not identical.</p>
+<h2>A player may have more strong hands overall without having more of the absolute strongest</h2><p>combinations.</p>
+<h2>For example, a player may have many top-pair combinations, while an opponent has more</h2><p>possible sets or straights.</p>
+<h2>The turn can change nut advantage by completing a particular hand or introducing new</h2><p>possibilities.</p>
+<p>Consider:</p>
+<h2>10♠ 9♠</h2>
+<p>Flop:</p>
+<h2>J♦ 8♣ 3♠</h2>
+<p>Turn:</p>
+<h2>Q♠</h2>
+<p>The turn creates additional straight and flush possibilities.</p>
+<h2>A player holding K-10 may now have a straight, while a player holding two spades may have a</h2><p>flush draw.</p>
+<p>The strength of the ranges changes substantially.</p>
+<h2>A practical player should recognize when a turn card makes the strongest possible hands more</h2><p>available to the opponent.</p>
+<p>This does not mean automatically folding.</p>
+<h2>It means avoiding the assumption that the player still has the same advantage that existed on</h2><p>the flop.</p>
+<p>5. Continuing Aggression on the Turn A player who makes a continuation bet on the flop must decide whether to bet again on the turn.</p>
+<p>This second bet is commonly called a second barrel.</p>
+<h2>The subject receives its own detailed treatment in Chapter 23. Here, the focus is on</h2><p>understanding when the turn card supports continued aggression.</p>
+<p>A second bet may be appropriate when:</p>
+<ul><li>The turn improves the player's hand.</li><li>The turn strengthens the player's range.</li><li>The opponent has many hands that cannot comfortably continue.</li><li>The player has a strong draw.</li><li>The player can obtain value from weaker hands.</li><li>The player can apply pressure with a credible representation of strength.</li></ul>
+<p>Consider:</p>
+<h2>A♠ K♠</h2>
+<p>Flop:</p>
+<h2>K♦ 7♣ 2♥</h2>
+<p>The player bets, and the opponent calls.</p>
+<p>Turn:</p>
+<h2>3♣</h2>
+<p>The turn is relatively harmless.</p>
+<h2>The player still has top pair with top kicker. A second bet may earn value from weaker kings,</h2><p>pocket pairs, and other hands that continue.</p>
+<p>Now consider:</p>
+<h2>A♠ K♠</h2>
+<p>Flop:</p>
+<h2>K♦ 7♣ 2♥</h2>
+<p>Turn:</p>
+<h2>8♣</h2>
+<p>This card creates additional possibilities for straight draws and a possible flush draw.</p>
+<p>The player's hand remains strong, but the situation is less straightforward.</p>
+<h2>The player should consider whether a second bet is still likely to be called by enough weaker</h2><p>hands and whether the opponent's range has improved.</p>
+<h2>Do not bet merely because you bet the flop</h2><p>One of the most common mistakes is treating the second barrel as automatic.</p>
+<p>A flop bet does not create an obligation to bet the turn.</p>
+<p>The player should continue aggression when the new situation supports it.</p>
+<p>Sometimes the correct decision is to check.</p>
+<p>6. When the Turn Completes a Draw A turn card that completes a draw can change the entire hand.</p>
+<p>Suppose a player holds:</p>
+<h2>A♠ K♦</h2>
+<p>The flop is:</p>
+<h2>K♣ 9♠ 6♠</h2>
+<p>The player has top pair with top kicker.</p>
+<p>The turn is:</p>
+<h2>7♠</h2>
+<p>A flush is now possible.</p>
+<p>The player must recognize that an opponent who called the flop may have completed a flush.</p>
+<p>The player should consider:</p>
+<ul><li>How likely the opponent was to have a flush draw.</li><li>Whether the opponent could have a set or two pair.</li><li>Whether the player has a useful spade.</li><li>Whether the opponent's betting behavior indicates strength.</li><li>Whether the pot is becoming too large for a marginal hand.</li></ul>
+<p>The player should not automatically fold top pair whenever a flush completes.</p>
+<p>But neither should the player ignore the possibility.</p>
+<h2>Straight-completing cards</h2><p>The same principle applies when the turn completes a straight.</p>
+<p>Suppose the flop is:</p>
+<h2>10♣ 9♦ 4♠</h2>
+<p>The turn is:</p>
+<h2>J♥</h2>
+<h2>Hands containing a queen and a king may now have additional straight possibilities, while some</h2><p>combinations may have completed a straight.</p>
+<p>A player holding top pair should reconsider the hand's relative strength.</p>
+<p>The board has changed. The decision must change with it.</p>
+<p>7. When the Turn Improves a Drawing Hand Not every important turn card completes a draw.</p>
+<p>Sometimes the turn gives a drawing hand additional ways to win.</p>
+<p>For example:</p>
+<h2>A♠ 5♠</h2>
+<p>Flop:</p>
+<h2>K♠ 8♦ 3♣</h2>
+<p>The player has a backdoor flush possibility but no immediate flush draw.</p>
+<p>Turn:</p>
+<h2>7♠</h2>
+<p>The player now has a flush draw.</p>
+<p>The turn has significantly improved the hand's potential.</p>
+<p>The player may now have enough equity to continue against a bet or consider a semi-bluff.</p>
+<p>Another example:</p>
+<h2>10♣ 9♦</h2>
+<p>Flop:</p>
+<h2>K♠ 7♥ 2♣</h2>
+<p>Turn:</p>
+<h2>8♣</h2>
+<h2>The player now has an open-ended straight draw, because a six or a jack can complete a</h2><p>straight.</p>
+<p>A hand that had little drawing value on the flop has become much more interesting on the turn.</p>
+<p>The player should evaluate the new draw rather than rely on the original flop assessment.</p>
+<p>8. Controlling the Size of the Pot Pot control means choosing an action that avoids building a larger pot when the player's hand is not strong enough to comfortably play for a large amount.</p>
+<p>Checking is often the most useful pot-control action.</p>
+<p>Consider:</p>
+<h2>A♦ Q♣</h2>
+<p>Flop:</p>
+<h2>Q♠ 9♥ 5♣</h2>
+<p>The player has top pair with a decent kicker.</p>
+<p>The player bets the flop, and the opponent calls.</p>
+<p>Turn:</p>
+<h2>J♦</h2>
+<p>The turn improves some possible opponent hands and creates additional straight possibilities.</p>
+<h2>The player's top pair may still be ahead, but a large second bet could create a difficult situation</h2><p>if the opponent raises.</p>
+<p>Checking may be a sensible way to keep the pot manageable.</p>
+<p>The player can still call a reasonable bet or evaluate the river.</p>
+<h2>Pot control does not mean giving up</h2><p>Checking does not necessarily mean weakness.</p>
+<p>A player can check with a hand that has meaningful showdown value.</p>
+<p>The purpose may be to avoid betting into a range that contains too many strong hands.</p>
+<p>The player can also protect the checking range by occasionally checking stronger hands.</p>
+<p>This prevents opponents from assuming that every check represents weakness.</p>
+<h2>Avoid building a pot without a plan</h2><p>Before making a large turn bet, the player should consider what happens if the opponent calls or raises.</p>
+<p>If the player does not know how to respond to a raise, the bet may be unnecessarily ambitious.</p>
+<p>The player should have a reason for increasing the size of the pot.</p>
+<p>9. Turn Bet Sizing The turn is an important street for choosing an appropriate bet size.</p>
+<h2>The player should consider the strength of the hand, the board texture, the opponent's range,</h2><p>and the effective stack.</p>
+<h2>Smaller turn bets</h2><p>Smaller bets can be useful when:</p>
+<ul><li>The player wants value from weaker hands.</li><li>The board has not changed significantly.</li><li>The player has a range advantage.</li><li>The player wants to keep the opponent's weaker holdings involved.</li><li>The player wants to avoid committing too much money with a medium-strength hand.</li></ul>
+<h2>Larger turn bets</h2><p>Larger bets may be appropriate when:</p>
+<ul><li>The player has a very strong hand.</li><li>The board is dynamic and vulnerable.</li><li>The player wants to charge drawing hands.</li><li>The player's range contains strong combinations.</li><li>The player wants to apply significant pressure.</li></ul>
+<p>Large bets should not be made simply because the pot is larger than it was on the flop.</p>
+<p>They should serve a specific strategic purpose.</p>
+<h2>Effective stacks matter</h2><p>Suppose the pot is $100 and both players have $150 remaining.</p>
+<p>A large turn bet may leave very little money behind.</p>
+<h2>The player should recognize that the turn decision may effectively determine whether the</h2><p>remaining stack goes into the pot on the river.</p>
+<h2>The same bet size has different consequences when the players have $150 remaining</h2><p>compared with $600 remaining.</p>
+<p>The player should think about the entire hand, not just the current street.</p>
+<p>10. Turn Decisions Against a Bet Sometimes the opponent bets first on the turn.</p>
+<p>The player must decide whether to call, raise, or fold.</p>
+<p>The decision should begin with the strength of the hand and the price of continuing.</p>
+<h2>Calling</h2><p>Calling may be appropriate when:</p>
+<ul><li>The player has a hand with sufficient showdown value.</li><li>The opponent may be betting weaker hands.</li><li>The player has a draw with sufficient equity.</li><li>Raising would isolate the player against stronger holdings.</li><li>The pot odds justify continuing.</li></ul>
+<h2>Raising</h2><p>Raising may be appropriate when:</p>
+<ul><li>The player has a strong made hand.</li><li>The player has a powerful draw.</li><li>The opponent can fold a meaningful portion of the range.</li><li>The player wants to build a pot with a strong hand.</li><li>The raise has a clear strategic purpose.</li></ul>
+<h2>Folding</h2><p>Folding may be appropriate when:</p>
+<ul><li>The opponent's range is substantially stronger.</li><li>The player's hand has little showdown value.</li><li>The draw does not offer sufficient equity.</li><li>The price of continuing is too high.</li><li>The player is likely to face another difficult decision on the river.</li></ul>
+<p>The fact that the player called on the flop does not mean the player must call again on the turn.</p>
+<p>Each street must be evaluated independently.</p>
+<p>11. The Turn in Multiway Pots Turn decisions become more difficult when several opponents remain in the hand.</p>
+<h2>A player may have a strong hand against one opponent but face several possible combinations</h2><p>when multiple players call the flop.</p>
+<p>For example:</p>
+<h2>A♠ K♠</h2>
+<p>Flop:</p>
+<h2>K♦ 9♠ 4♣</h2>
+<p>Three opponents see the flop.</p>
+<p>The player has top pair with top kicker.</p>
+<p>Two opponents call a flop bet.</p>
+<p>Turn:</p>
+<h2>10♠</h2>
+<p>The player still has top pair, but the board now offers additional straight and flush possibilities.</p>
+<p>The player should be cautious about assuming that the hand remains comfortably ahead.</p>
+<h2>Practical multiway principles</h2><p>●   Strong made hands deserve respect, but should still be evaluated. ●   Draws are more likely to be present when several players continue. ●   Bluffing becomes more difficult. ●   A large bet may be called by a stronger range. ●   Checking can be more attractive with medium-strength hands. ●   The player should be careful about committing a large stack with one pair.</p>
+<p>The presence of multiple opponents changes the decision.</p>
+<h2>A hand that supports an aggressive bet heads-up may be better played cautiously in a multiway</h2><p>pot.</p>
+<p>12. The Turn and the Remaining River Card The turn is the last street before the river.</p>
+<p>This makes turn decisions especially important.</p>
+<p>After the turn, only one community card remains.</p>
+<p>A drawing hand that has not completed has only one more opportunity to improve.</p>
+<h2>For example, a player with a nine-out flush draw has approximately an 18% chance of</h2><p>completing on the river.</p>
+<p>The player should not continue calling simply because the draw was attractive on the flop.</p>
+<p>The price of the turn call must justify the remaining chance of improvement.</p>
+<h2>The player should also consider whether the draw has additional value through overcards,</h2><p>straight possibilities, or fold equity.</p>
+<h2>Plan for the river</h2><p>Before making a turn decision, the player should think about what may happen on the river.</p>
+<p>Questions include:</p>
+<ul><li>Which river cards improve my hand?</li><li>Which river cards are dangerous?</li><li>Which cards would make me comfortable betting?</li><li>Which cards would make me comfortable calling?</li><li>What will I do if the opponent bets again?</li><li>What will I do if the opponent checks?</li></ul>
+<p>A player does not need to predict the exact river card.</p>
+<p>The purpose is to avoid making a turn decision without considering the next street.</p>
+<p>13. Practical Turn Examples Example 1: Continuing with top pair The player holds:</p>
+<h2>A♣ K♦</h2>
+<p>The flop is:</p>
+<h2>K♠ 8♥ 3♣</h2>
+<p>The player bets, and the opponent calls.</p>
+<p>Turn:</p>
+<h2>2♦</h2>
+<p>The turn is relatively harmless.</p>
+<p>The player still has top pair with top kicker.</p>
+<p>A second bet may be appropriate because weaker kings and some pocket pairs may continue.</p>
+<h2>The player should choose a size that earns value without unnecessarily forcing weaker hands to</h2><p>fold.</p>
+<h2>Example 2: Slowing down after a dangerous card</h2><p>The player holds:</p>
+<h2>A♥ K♣</h2>
+<p>The flop is:</p>
+<h2>K♦ 10♥ 6♥</h2>
+<p>The player bets, and the opponent calls.</p>
+<p>Turn:</p>
+<h2>Q♥</h2>
+<p>The turn completes possible flushes and improves some straight draws.</p>
+<p>The player's top pair remains a made hand, but its relative strength has declined.</p>
+<p>Checking may be appropriate.</p>
+<h2>If the opponent bets, the player should evaluate the size and the likely strength of the</h2><p>opponent's range before deciding whether to call.</p>
+<h2>Example 3: A draw becomes stronger</h2><p>The player holds:</p>
+<h2>9♠ 8♠</h2>
+<p>The flop is:</p>
+<h2>K♠ 7♦ 2♣</h2>
+<p>The player has limited drawing possibilities.</p>
+<p>Turn:</p>
+<h2>6♠</h2>
+<p>The player now has a flush draw and an open-ended straight draw.</p>
+<p>The turn has greatly improved the hand's potential.</p>
+<p>Depending on the opponent's action, a call or semi-bluff raise may be appropriate.</p>
+<h2>The player should recognize that the hand is now substantially different from the hand held on</h2><p>the flop.</p>
+<h2>Example 4: A draw completes</h2><p>The player holds:</p>
+<h2>A♠ 10♠</h2>
+<p>The flop is:</p>
+<h2>K♠ 8♠ 3♦</h2>
+<p>Turn:</p>
+<h2>5♠</h2>
+<p>The player completes an ace-high flush.</p>
+<p>This is a strong hand and may justify a value bet.</p>
+<h2>However, the player should still consider the possibility of an opponent holding a higher flush</h2><p>only if the player does not have the ace of the suit. In this example, the ace of spades makes the player's flush the highest possible flush.</p>
+<p>The player should focus on extracting value from hands that can continue.</p>
+<h2>Example 5: Controlling the pot with a medium-strength hand</h2><p>The player holds:</p>
+<h2>A♦ Q♣</h2>
+<p>The flop is:</p>
+<h2>Q♠ 9♥ 5♣</h2>
+<p>The player bets, and the opponent calls.</p>
+<p>Turn:</p>
+<h2>J♦</h2>
+<p>The player still has top pair, but the turn improves some of the opponent's possible hands.</p>
+<p>A check may be appropriate.</p>
+<p>The player retains showdown value without automatically building a larger pot.</p>
+<h2>Example 6: Facing a large turn bet</h2><p>The player holds:</p>
+<h2>K♣ Q♣</h2>
+<p>The flop is:</p>
+<h2>K♦ 8♥ 4♠</h2>
+<p>The player bets, and the opponent calls.</p>
+<p>Turn:</p>
+<h2>9♠</h2>
+<p>The opponent now bets $80 into a pot of $100.</p>
+<p>The player has top pair with a good kicker.</p>
+<p>However, the large bet deserves consideration.</p>
+<h2>The player should evaluate whether the opponent can make this bet with weaker kings, bluffs,</h2><p>or draws, or whether the range is weighted toward stronger hands.</p>
+<p>The player should not call simply because the hand was strong on the flop.</p>
+<p>The decision depends on the opponent's likely range and the price of continuing.</p>
+<p>14. Common Turn Mistakes Automatically betting again after a flop continuation bet</p>
+<p>The turn may change the situation. The player must reassess before betting.</p>
+<h2>Ignoring dangerous turn cards</h2>
+<p>A completed flush or straight can significantly reduce the value of a made hand.</p>
+<h2>Assuming every turn card favors the same player</h2>
+<p>A card that looks harmless may improve the opponent's range.</p>
+<h2>Overvaluing top pair</h2>
+<p>Top pair can remain strong, but it is not automatically a hand worth playing for a large pot.</p>
+<h2>Giving up too easily</h2>
+<p>A dangerous card does not mean the opponent necessarily has the completed draw.</p>
+<h2>Calling too often with missed draws</h2>
+<p>The player must consider the remaining equity and the price of continuing.</p>
+<h2>Ignoring effective stacks</h2>
+<p>A turn bet can commit a large portion of the remaining stack and determine the river situation.</p>
+<h2>Failing to plan for the river</h2>
+<p>The player should consider likely river cards before committing additional money on the turn.</p>
+<h2>Treating checking as weakness</h2>
+<p>Checking can be a strategically sound decision with medium-strength and even strong hands.</p>
+<h2>Chapter 22 Takeaway</h2><p>The turn is where a poker hand can change dramatically.</p>
+<h2>A practical GTO player does not continue automatically with the strategy used on the flop. The</h2><p>player evaluates the new card and determines how it changes the hand, the board, and both players' ranges.</p>
+<p>The most important principles are:</p>
+<ul><li>Reevaluate the hand after every turn card.</li><li>Recognize favorable and unfavorable cards.</li><li>Understand how the turn changes range advantage and nut advantage.</li><li>Continue aggression when the new situation supports it.</li><li>Recognize when a draw has completed or gained additional equity.</li><li>Use checking to control the pot when appropriate.</li><li>Choose bet sizes based on the strength of the hand and the board.</li><li>Consider effective stacks before committing additional money.</li><li>Be more cautious in multiway pots.</li><li>Think ahead to the river before making a major turn decision.</li></ul>
+<h2>The central lesson is that the turn is not simply another opportunity to bet. It is a new</h2><p>strategic decision that must account for everything that has happened so far.</p>
+<h2>A player who understands the turn can avoid many expensive mistakes, extract more value</h2><p>from strong hands, and recognize when continuing aggression is no longer justified.</p>
+<h2>The next chapter examines second-barrel betting: when to bet again after a flop continuation</h2><p>bet, which hands benefit from a second bet, and when the player should slow down.</p><nav class="chapter-nav"><a class="prev" href="chapter-21.html">← Previous</a><a class="next" href="chapter-23.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

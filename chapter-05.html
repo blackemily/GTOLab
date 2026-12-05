@@ -1,105 +1,158 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Understanding Poker Ranges | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem;letter-spacing:.02em}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg .red{fill:#e58a85}.chapter-visual svg .gold{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg .green{fill:#6eaa83;stroke:#6eaa83}.chapter-visual svg .dark{fill:#17382f}.chapter-visual svg rect{fill:#17483c}.chapter-visual svg rect.gold{fill:#d7b46a}.chapter-visual svg rect.cell{fill:#286354;stroke:#497e6e;stroke-width:1}.chapter-visual svg .cards rect{fill:#f4eedf;stroke:#d7b46a}.chapter-visual svg .seat circle{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg ellipse{fill:#124638;stroke:#d6e5dc}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 310" role="img" aria-label="Poker ranges"><title>Poker ranges</title><g transform="translate(92 28)"><rect x="0" y="0" width="316" height="216" rx="8"/><g id="grid"><rect x="5" y="5" width="25" height="25" rx="3" class="gold"/><rect x="33" y="5" width="25" height="25" rx="3" class="cell"/><rect x="61" y="5" width="25" height="25" rx="3" class="cell"/><rect x="89" y="5" width="25" height="25" rx="3" class="gold"/><rect x="117" y="5" width="25" height="25" rx="3" class="cell"/><rect x="145" y="5" width="25" height="25" rx="3" class="cell"/><rect x="173" y="5" width="25" height="25" rx="3" class="gold"/><rect x="201" y="5" width="25" height="25" rx="3" class="cell"/><rect x="229" y="5" width="25" height="25" rx="3" class="cell"/><rect x="257" y="5" width="25" height="25" rx="3" class="gold"/><rect x="285" y="5" width="25" height="25" rx="3" class="cell"/><rect x="5" y="33" width="25" height="25" rx="3" class="cell"/><rect x="33" y="33" width="25" height="25" rx="3" class="cell"/><rect x="61" y="33" width="25" height="25" rx="3" class="gold"/><rect x="89" y="33" width="25" height="25" rx="3" class="cell"/><rect x="117" y="33" width="25" height="25" rx="3" class="cell"/><rect x="145" y="33" width="25" height="25" rx="3" class="gold"/><rect x="173" y="33" width="25" height="25" rx="3" class="cell"/><rect x="201" y="33" width="25" height="25" rx="3" class="cell"/><rect x="229" y="33" width="25" height="25" rx="3" class="gold"/><rect x="257" y="33" width="25" height="25" rx="3" class="cell"/><rect x="285" y="33" width="25" height="25" rx="3" class="cell"/><rect x="5" y="61" width="25" height="25" rx="3" class="cell"/><rect x="33" y="61" width="25" height="25" rx="3" class="gold"/><rect x="61" y="61" width="25" height="25" rx="3" class="cell"/><rect x="89" y="61" width="25" height="25" rx="3" class="cell"/><rect x="117" y="61" width="25" height="25" rx="3" class="gold"/><rect x="145" y="61" width="25" height="25" rx="3" class="cell"/><rect x="173" y="61" width="25" height="25" rx="3" class="cell"/><rect x="201" y="61" width="25" height="25" rx="3" class="gold"/><rect x="229" y="61" width="25" height="25" rx="3" class="cell"/><rect x="257" y="61" width="25" height="25" rx="3" class="cell"/><rect x="285" y="61" width="25" height="25" rx="3" class="gold"/><rect x="5" y="89" width="25" height="25" rx="3" class="gold"/><rect x="33" y="89" width="25" height="25" rx="3" class="cell"/><rect x="61" y="89" width="25" height="25" rx="3" class="cell"/><rect x="89" y="89" width="25" height="25" rx="3" class="gold"/><rect x="117" y="89" width="25" height="25" rx="3" class="cell"/><rect x="145" y="89" width="25" height="25" rx="3" class="cell"/><rect x="173" y="89" width="25" height="25" rx="3" class="gold"/><rect x="201" y="89" width="25" height="25" rx="3" class="cell"/><rect x="229" y="89" width="25" height="25" rx="3" class="cell"/><rect x="257" y="89" width="25" height="25" rx="3" class="gold"/><rect x="285" y="89" width="25" height="25" rx="3" class="cell"/><rect x="5" y="117" width="25" height="25" rx="3" class="cell"/><rect x="33" y="117" width="25" height="25" rx="3" class="cell"/><rect x="61" y="117" width="25" height="25" rx="3" class="gold"/><rect x="89" y="117" width="25" height="25" rx="3" class="cell"/><rect x="117" y="117" width="25" height="25" rx="3" class="cell"/><rect x="145" y="117" width="25" height="25" rx="3" class="gold"/><rect x="173" y="117" width="25" height="25" rx="3" class="cell"/><rect x="201" y="117" width="25" height="25" rx="3" class="cell"/><rect x="229" y="117" width="25" height="25" rx="3" class="gold"/><rect x="257" y="117" width="25" height="25" rx="3" class="cell"/><rect x="285" y="117" width="25" height="25" rx="3" class="cell"/><rect x="5" y="145" width="25" height="25" rx="3" class="cell"/><rect x="33" y="145" width="25" height="25" rx="3" class="gold"/><rect x="61" y="145" width="25" height="25" rx="3" class="cell"/><rect x="89" y="145" width="25" height="25" rx="3" class="cell"/><rect x="117" y="145" width="25" height="25" rx="3" class="gold"/><rect x="145" y="145" width="25" height="25" rx="3" class="cell"/><rect x="173" y="145" width="25" height="25" rx="3" class="cell"/><rect x="201" y="145" width="25" height="25" rx="3" class="gold"/><rect x="229" y="145" width="25" height="25" rx="3" class="cell"/><rect x="257" y="145" width="25" height="25" rx="3" class="cell"/><rect x="285" y="145" width="25" height="25" rx="3" class="gold"/><rect x="5" y="173" width="25" height="25" rx="3" class="gold"/><rect x="33" y="173" width="25" height="25" rx="3" class="cell"/><rect x="61" y="173" width="25" height="25" rx="3" class="cell"/><rect x="89" y="173" width="25" height="25" rx="3" class="gold"/><rect x="117" y="173" width="25" height="25" rx="3" class="cell"/><rect x="145" y="173" width="25" height="25" rx="3" class="cell"/><rect x="173" y="173" width="25" height="25" rx="3" class="gold"/><rect x="201" y="173" width="25" height="25" rx="3" class="cell"/><rect x="229" y="173" width="25" height="25" rx="3" class="cell"/><rect x="257" y="173" width="25" height="25" rx="3" class="gold"/><rect x="285" y="173" width="25" height="25" rx="3" class="cell"/></g><text x="158" y="248" class="small">Many possible combinations form one range</text></g></svg><figcaption>A range is a collection of hands, not one holding</figcaption></figure><h1 id="chapter-5-understanding-poker-ranges">Chapter 5 — Understanding
-Poker Ranges</h1>
-<p>A poker player never knows an opponent’s exact cards until the hand
-is shown. Every decision before the showdown is made with incomplete
-information. The most useful way to organize that uncertainty is to
-think in ranges: the collection of hands an opponent could reasonably
-hold after taking a particular action.</p>
-<p>A range is not a wild guess that includes every possible combination.
-It is a working estimate based on position, prior action, stack depth,
-and the choices the opponent has made. The estimate can be broad when
-little information is available and narrower as the hand develops.</p>
-<h2 id="from-one-hand-to-a-group-of-possible-hands">From one hand to a
-group of possible hands</h2>
-<p>Suppose a player raises from early position. It is possible that the
-player holds pocket aces, but it is also possible to hold kings, queens,
-ace-king, or other hands included in a sensible early-position opening
-range. The raise represents all of those possibilities.</p>
-<p>If the same player raises from the button after everyone folds, the
-range can be wider. There are fewer opponents left to act, and the
-button will have position after the flop. The action is still a raise,
-but the likely range is different because the circumstances are
-different.</p>
-<p>This is why a player should not automatically assign one premium hand
-to every raise. The action provides information, not certainty.</p>
-<h2 id="how-ranges-change-as-the-hand-develops">How ranges change as the
-hand develops</h2>
-<p>A range is filtered by each action. A player who calls a preflop
-raise may have many hands at first. If that player then calls a large
-bet on a coordinated flop, some of the weakest hands become less likely.
-If the player raises the turn, the range may become more concentrated
-around strong made hands and selected draws.</p>
-<p>This process is sometimes called narrowing a range. The player starts
-with a plausible group of hands and removes combinations that are less
-consistent with the action. It is not necessary to calculate every
-combination at the table. The goal is to make a disciplined estimate
-rather than focus on one imagined holding.</p>
-<h2 id="strong-medium-and-weak-parts-of-a-range">Strong, medium, and
-weak parts of a range</h2>
-<p>For practical decisions, it helps to divide a range into broad
-categories:</p>
-<ul>
-<li><strong>Strong hands:</strong> combinations that can comfortably bet
-for value or continue against substantial pressure.</li>
-<li><strong>Medium-strength hands:</strong> combinations with showdown
-value that may prefer checking, calling smaller bets, or controlling the
-pot.</li>
-<li><strong>Weak hands:</strong> combinations that have little chance of
-winning at showdown and may need to fold or occasionally bluff when the
-situation supports it.</li>
-</ul>
-<p>These categories are relative. Top pair can be strong on one board
-and medium-strength on another. A missed draw may be a weak hand at
-showdown but a reasonable bluff candidate if it has useful blockers and
-the betting story is credible.</p>
-<h2 id="your-own-range-matters-too">Your own range matters too</h2>
-<p>Range thinking is not only about reading opponents. It also helps
-organize the player’s own actions. If a player bets only strong hands,
-the betting range becomes too narrow and predictable. If the player bets
-every weak hand as a bluff, the range becomes too weak and can be called
-profitably.</p>
-<p>A balanced betting range contains a sensible relationship between
-value hands and bluffs. The exact relationship depends on the bet size
-and the situation. A practical player can begin by asking three
-questions:</p>
-<ol type="1">
-<li>Which worse hands can call this bet?</li>
-<li>Which better hands might fold?</li>
-<li>If the opponent calls, does this hand still have a reasonable chance
-to win?</li>
-</ol>
-<p>If there are no worse hands to call and no better hands to fold,
-betting may have little purpose. Checking may be better.</p>
-<h2 id="ranges-are-estimates-not-facts">Ranges are estimates, not
-facts</h2>
-<p>A common mistake is to treat a range estimate as certainty. Live
-players sometimes call raises with hands that a chart would normally
-fold. They sometimes make unusual bets with weak hands. The player
-should remain open to new information.</p>
-<p>A range is a tool for reasoning. It should become more accurate as
-evidence accumulates, but it should never be confused with knowledge of
-the hidden cards. If the action does not support a confident conclusion,
-the player should preserve uncertainty rather than invent a precise
-read.</p>
-<h2 id="a-practical-example">A practical example</h2>
-<p>A player opens from the cutoff and the big blind calls. The flop is
-J♠ 8♦ 4♣. The big blind checks and the cutoff bets small. The big blind
-calls.</p>
-<p>The big blind’s preflop calling range may include suited connectors,
-broadway hands, pocket pairs, and some weaker hands. After calling the
-flop, the big blind is less likely to hold hands with no pair, no draw,
-and no backdoor potential. The range may now contain J-x, 8-x, pocket
-pairs, straight backdoor possibilities, and occasional slow-played
-strong hands.</p>
-<p>On the turn, the cutoff should not think, “The opponent has a jack.”
-The opponent can have many hands. The next decision should account for
-the full group and how the turn card changes its composition.</p>
-<h2 id="chapter-takeaway">Chapter takeaway</h2>
-<p>Ranges are the foundation of practical GTO. Every action represents a
-group of possible hands, and that group changes as the hand develops.
-The player should estimate ranges from position and action, divide them
-into broad strength categories, and avoid treating guesses as facts.</p>
-<p><strong>At the table:</strong> Replace “What does the opponent have?”
-with “What hands could reasonably take this action?” That question
-produces better decisions.</p>
-<nav class="chapter-nav"><a class="prev" href="chapter-04.html">← Previous</a><a class="next" href="chapter-06.html">Next chapter →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Understanding Poker Ranges One of the biggest differences between ordinary poker thinking and Game Theory Optimal poker is the way a player thinks about an opponent's cards. | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 5 — Understanding Poker Ranges One of the biggest differences between ordinary poker thinking and Game Theory Optimal poker is the way a player thinks about an opponent's cards.</h1><p>A traditional player often asks:</p>
+<p>What hand does my opponent have?</p>
+<p>A GTO-informed player asks a different question:</p>
+<p>What hands could my opponent reasonably have in this situation?</p>
+<p>That second question introduces one of the most important concepts in modern poker: the range.</p>
+<p>A range is simply the collection of hands a player could hold in a particular situation. Instead of trying to guess one exact hand, a player considers the group of possible hands that fit the opponent's position, actions, and decisions.</p>
+<p>This change in thinking is fundamental. It makes poker decisions more consistent, helps prevent emotional guesses, and provides the foundation for understanding nearly every concept covered in the rest of this book.</p>
+<p>1. What Is a Poker Range? A poker range is a group of possible starting hands or combinations of cards that a player might hold.</p>
+<p>For example, imagine a player raises from an early position at a full table. That player is unlikely to be raising with every possible hand. The range will generally contain stronger hands because several players are still waiting to act.</p>
+<p>The range might include hands such as:</p>
+<ul><li>Pocket aces, kings, queens, and jacks.</li><li>Strong ace combinations.</li><li>Strong broadway combinations such as ace-king and king-queen.</li><li>Some medium pairs and other playable hands, depending on the player and game.</li></ul>
+<p>The exact range will vary. A tight player may raise fewer hands, while a loose player may raise considerably more.</p>
+<p>The important point is that the player does not have to identify the exact cards. The goal is to understand the collection of hands that could reasonably explain the action.</p>
+<p>Consider another example.</p>
+<p>A player raises before the flop, and another player calls. The caller's range may contain pocket pairs, suited connectors, suited aces, and other playable hands.</p>
+<p>Neither player has a single predetermined hand from the perspective of an observer. Each has a range of possibilities.</p>
+<p>That is how practical GTO thinking begins.</p>
+<p>2. A Range Is Not a Random Collection of Hands A range should have a reason behind it.</p>
+<p>The hands included in a range depend on several factors:</p>
+<ol><li>The player's position.</li><li>The action that has occurred.</li><li>The player's stack size.</li><li>The number of players involved.</li><li>The player's likely playing style.</li><li>The structure of the game.</li></ol>
+<p>A player who raises from early position is generally representing a different group of hands than a player who raises from the button.</p>
+<p>Why?</p>
+<p>The early-position player has several opponents still waiting to act. The button player has already seen most of the table fold and has a positional advantage after the flop.</p>
+<p>Consequently, a button raise can reasonably contain more hands than an early-position raise.</p>
+<p>This does not mean every button raise is weak or every early-position raise is strong. It means the circumstances produce different ranges.</p>
+<p>A practical player learns to recognize those differences.</p>
+<p>3. Position Changes Ranges Position is one of the most important influences on range construction.</p>
+<p>The earlier a player acts before the flop, the more cautious the opening range generally needs to be. The later a player acts, the more hands can become profitable to play.</p>
+<p>Consider three common positions:</p>
+<h2>Early position</h2>
+<p>A player opening from early position should generally use a relatively strong range. There are many players behind who could call or raise.</p>
+<h2>Middle position</h2>
+<p>The opening range can become somewhat wider because fewer players remain to act.</p>
+<h2>Late position</h2>
+<p>The cutoff and button can generally open with more hands. There are fewer opponents left to get through, and the button has the advantage of acting last after the flop.</p>
+<p>This is one reason position is so valuable.</p>
+<p>A hand that is reasonable to raise from the button may be a poor opening choice from under the gun.</p>
+<p>The cards have not changed. The situation has.</p>
+<p>A simple example Imagine holding king-ten suited.</p>
+<p>From early position, this hand may be too marginal for an opening raise in a full-ring game, depending on the table and the strategy being used.</p>
+<p>From the button, the same hand is much more attractive. There are fewer opponents to get through, and the player will have position after the flop against anyone who calls.</p>
+<p>The lesson is not that king-ten suited must always be played from the button. The lesson is that a hand cannot be evaluated independently of position.</p>
+<p>Ranges make that relationship easier to understand.</p>
+<p>4. Actions Change Ranges A player's range is not fixed throughout a hand.</p>
+<p>It changes as the player takes actions.</p>
+<p>A player who raises before the flop begins with one range. If that player continues betting on the flop, the range becomes more specific. If the player checks the turn, some possibilities become more likely and others become less likely.</p>
+<p>This process is sometimes called narrowing a range.</p>
+<p>For example:</p>
+<ul><li>A preflop raise may represent a relatively broad collection of playable hands.</li><li>A continuation bet on a favorable flop may be consistent with many of those hands.</li></ul>
+<p>●   A large bet on the turn may represent a stronger group of made hands and selected bluffs. ●   A river bet may narrow the range further, depending on the board and the previous action.</p>
+<p>The important point is that every decision provides information.</p>
+<p>However, an action does not reveal a player's cards with certainty. A bet does not automatically mean strength, and a check does not automatically mean weakness.</p>
+<p>A sound player considers what hands can reasonably take each action.</p>
+<p>5. Understanding Hand Combinations A poker range can be discussed in terms of individual hand combinations.</p>
+<p>There are 1,326 possible two-card starting-hand combinations in Texas Hold'em before accounting for the cards visible to the player and on the board.</p>
+<p>The same starting-hand category can have several combinations.</p>
+<p>For example:</p>
+<ul><li>Pocket aces have six possible combinations.</li><li>Pocket kings have six possible combinations.</li><li>Ace-king suited has four possible combinations.</li><li>Ace-king offsuit has twelve possible combinations.</li></ul>
+<p>This distinction matters because a range is not simply a list of hand names. Some hand categories contain more combinations than others.</p>
+<p>A range containing pocket aces and ace-king suited does not contain the same number of combinations from each category.</p>
+<p>The six combinations of pocket aces are:</p>
+<ul><li>A♠ A♥</li><li>A♠ A♦</li><li>A♠ A♣</li><li>A♥ A♦</li><li>A♥ A♣</li><li>A♦ A♣</li></ul>
+<p>There are only six ways to receive pocket aces.</p>
+<p>For ace-king suited, there are four possible combinations:</p>
+<ul><li>A♠ K♠</li><li>A♥ K♥</li><li>A♦ K♦</li><li>A♣ K♣</li></ul>
+<p>For ace-king offsuit, there are twelve combinations.</p>
+<p>This is useful because the number of combinations affects how frequently a player can hold a particular hand.</p>
+<p>It also helps explain why two ranges containing the same number of hand categories may have very different numbers of actual combinations.</p>
+<p>Why combinations matter Suppose a player raises before the flop. An opponent may suspect that the player has pocket aces.</p>
+<p>But pocket aces are only six combinations out of the possible starting hands. There are many other hands the raiser could hold.</p>
+<p>The player should not make a major decision simply because one powerful hand is possible.</p>
+<p>The correct question is how likely that hand is compared with all the other hands in the opponent's range.</p>
+<p>That is the beginning of combination-based thinking.</p>
+<p>6. Strong Ranges and Weak Ranges Not all ranges have the same overall strength.</p>
+<p>A strong range contains a relatively high concentration of premium hands and other hands that perform well in the situation.</p>
+<p>A weaker range contains more marginal hands and fewer premium combinations.</p>
+<p>For example, an early-position opening range is generally stronger than a button opening range because the early-position player must account for more opponents still waiting to act.</p>
+<p>This does not mean the button player has a bad range. It means the button player can profitably include more hands because of the position.</p>
+<p>The distinction becomes particularly important after the flop.</p>
+<p>Imagine a flop containing A♠ K♦ 7♣.</p>
+<p>A player who raised from early position may have many combinations of strong aces, kings, and premium pocket pairs. A player who called from the big blind may have a different collection of hands, including more combinations of weaker pairs and draws.</p>
+<p>The board interacts differently with each player's range.</p>
+<p>This is why GTO-informed poker considers the relationship between the board and both players' possible holdings rather than focusing only on the two visible cards in one player's hand.</p>
+<p>7. Your Own Range Matters Too Ranges are not just a way to study opponents.</p>
+<p>A player must also understand the range represented by his own actions.</p>
+<p>Suppose a player raises from the button and the big blind calls.</p>
+<p>The button's range may contain:</p>
+<ul><li>Premium pocket pairs.</li><li>Strong broadway hands.</li><li>Suited aces.</li><li>Medium and small pocket pairs.</li><li>Suited connectors.</li><li>Other playable hands appropriate for the position.</li></ul>
+<p>The big blind's range may contain a different collection of hands because that player is defending against a raise rather than opening the pot.</p>
+<p>Both players now have ranges.</p>
+<p>As the flop, turn, and river are dealt, both ranges change according to the actions taken.</p>
+<p>This way of thinking prevents a common mistake: treating a player's hand as though it exists independently of the range that the player could have represented.</p>
+<p>A player holding a strong hand still needs to consider how that hand fits into the overall situation.</p>
+<p>Likewise, a player holding a weak hand may sometimes have a reason to continue because it belongs to a range that can profitably defend or bluff.</p>
+<p>8. Ranges and the Flop The flop is where range thinking becomes especially useful.</p>
+<p>Consider a player who raises before the flop and receives one caller.</p>
+<p>The flop comes:</p>
+<h2>A♠ 8♦ 3♣</h2>
+<p>The preflop raiser may have many strong combinations on this board:</p>
+<ul><li>Ace-king.</li><li>Ace-queen.</li><li>Ace-jack.</li><li>Pocket aces.</li><li>Pocket kings and queens.</li></ul>
+<ul><li>Other hands that can continue in appropriate circumstances.</li></ul>
+<p>The caller may also have some aces, but the distribution of possible hands is different.</p>
+<p>The preflop raiser may have a greater concentration of premium ace combinations. The caller may have more medium pairs, smaller pairs, and other hands that connected less strongly with the board.</p>
+<p>This can give the preflop raiser an advantage in the overall strength of the range.</p>
+<p>That advantage can influence betting decisions.</p>
+<p>It does not mean the raiser should automatically bet every hand. It means the raiser should recognize that the board may favor the range that entered the flop as the aggressor.</p>
+<p>The same process applies to other board textures.</p>
+<p>A flop of 9♠ 8♠ 7♦ interacts differently with the ranges of the two players. It creates more possible straight draws, flush draws, and connected pairs.</p>
+<p>A range that was strong before the flop may not remain as strong on every possible flop.</p>
+<p>9. Ranges Are Estimates, Not Certainties A practical player should never confuse a range with a guaranteed description of an opponent's cards.</p>
+<p>Ranges are estimates based on available information.</p>
+<p>A player may raise from early position with a hand that would not normally appear in a standard opening range. Another player may call with a hand that is usually folded.</p>
+<p>Live low-stakes games can contain wide variations in playing styles.</p>
+<p>Some players are extremely tight. Others play too many hands. Some raise aggressively, while others limp into pots with hands that could reasonably be raised.</p>
+<p>This creates an important distinction between a theoretical range and an observed range.</p>
+<p>A theoretical range is based on a structured strategy.</p>
+<p>An observed range is based on what a particular player actually appears to do.</p>
+<p>Practical GTO begins with sound general ranges. It then uses the available evidence to understand whether the situation differs from the standard assumptions.</p>
+<p>The player should not automatically assume that every opponent follows a theoretically balanced strategy.</p>
+<p>Nor should the player abandon sound range thinking because an opponent makes an unusual play.</p>
+<p>The range is a working model, not a promise.</p>
+<p>10. How to Think About Ranges Without a Solver This book is designed for players who want to apply GTO principles without relying on poker solvers.</p>
+<p>That means the goal is not to memorize thousands of combinations or calculate exact frequencies at the table.</p>
+<p>Instead, use a straightforward process.</p>
+<p>Step 1: Identify the position.</p>
+<p>Where did the player enter the pot? An early-position raise generally represents a stronger range than a late-position raise.</p>
+<p>Step 2: Identify the action.</p>
+<p>Did the player raise, call, three-bet, check, or bet? Each action helps define the possible range.</p>
+<p>Step 3: Consider the board.</p>
+<p>Which parts of the range connect with the flop, turn, or river? Which hands have become stronger or weaker?</p>
+<p>Step 4: Consider the stack sizes.</p>
+<p>A hand may be played differently when the effective stacks are shallow than when both players have deep stacks.</p>
+<p>Step 5: Keep multiple possibilities in mind.</p>
+<p>Do not decide that an opponent must have one particular hand. Consider the plausible alternatives.</p>
+<p>This process is simple enough to use at a live table, but it is much more reliable than trying to guess an opponent's exact cards.</p>
+<p>11. A Practical Range Exercise Consider this situation:</p>
+<ul><li>A player raises from the cutoff.</li><li>The button folds.</li><li>The small blind folds.</li><li>The big blind calls.</li><li>The flop comes K♠ 9♦ 4♣.</li></ul>
+<p>Before considering a specific betting decision, think about the two ranges.</p>
+<p>The cutoff raiser may have:</p>
+<ul><li>Strong kings.</li><li>Medium kings.</li><li>Pocket pairs.</li><li>Strong broadway hands.</li><li>Some suited connectors and other playable hands.</li></ul>
+<p>The big blind caller may have:</p>
+<ul><li>Kings with a variety of kickers.</li><li>Nines and other pairs.</li><li>Pocket pairs.</li><li>Straight-draw possibilities.</li><li>Suited hands that connected with the board.</li><li>Some hands that missed the flop.</li></ul>
+<p>The two ranges overlap, but they are not identical.</p>
+<p>The cutoff may have more premium combinations. The big blind may have more combinations of weaker hands and some unusual holdings.</p>
+<p>Now ask three questions:</p>
+<ol><li>Which player is more likely to have the strongest possible hands?</li><li>Which player has more hands that missed the flop?</li><li>What types of hands can reasonably continue against a bet?</li></ol>
+<p>These are range questions.</p>
+<p>They are more useful than immediately deciding that the big blind has a king or that the cutoff must have a strong pair.</p>
+<p>The exercise demonstrates the basic habit that this book will develop: analyze the situation before focusing on one possible hand.</p>
+<p>12. The Most Important Range Principles The following principles should become part of every practical GTO player's thinking:</p>
+<ul><li>A range is a collection of possible hands, not one exact hand.</li><li>Position influences which hands a player can reasonably play.</li><li>Every action provides information about a player's range.</li><li>Ranges change as the hand progresses.</li><li>Hand combinations affect how frequently particular hands can occur.</li><li>The board interacts differently with different ranges.</li><li>Your own range matters just as much as your opponent's.</li><li>A theoretical range is a starting point, not a guarantee of what an opponent holds.</li><li>Practical range analysis does not require a solver.</li></ul>
+<p>A player who understands these principles is already thinking about poker differently.</p>
+<p>Chapter 5 Takeaway Poker is not a game of guessing one exact hand. It is a game of making decisions against the many possible hands an opponent can hold.</p>
+<p>Ranges provide a framework for doing that.</p>
+<p>Position helps determine which hands enter the pot. Actions narrow the possibilities. The board changes how those hands perform. Combinations help explain how frequently particular holdings can occur.</p>
+<p>The practical player does not need to calculate every combination during a hand. The player needs to recognize the likely groups of hands, understand how those groups interact, and make decisions that remain sound against the range as a whole.</p>
+<p>That is the foundation of practical GTO.</p>
+<p>The next chapter builds on this foundation by examining how starting hands should be selected before the flop.</p><nav class="chapter-nav"><a class="prev" href="chapter-04.html">← Previous</a><a class="next" href="chapter-06.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

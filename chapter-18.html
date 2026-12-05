@@ -1,1 +1,262 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Continuation Betting | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg .green{fill:#6eaa83;stroke:#6eaa83}.chapter-visual svg .gold{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg .red{fill:#e58a85;stroke:#e58a85}.chapter-visual svg rect{fill:#17483c}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 300" role="img" aria-label="Continuation Betting diagram"><title>Continuation Betting</title><rect x="35" y="75" width="110" height="85" rx="12"/><rect x="195" y="75" width="110" height="85" rx="12"/><rect x="355" y="75" width="110" height="85" rx="12"/><text x="90" y="110">FLOP</text><text x="90" y="135" class="small">Texture</text><text x="250" y="110">BET?</text><text x="250" y="135" class="small">Purpose</text><text x="410" y="110">PLAN</text><text x="410" y="135" class="small">Turn response</text><path d="M145 118 H195 M305 118 H355"/><text x="250" y="225" class="small">Initiative is an option, not an obligation</text></svg><figcaption>A continuation bet should follow a board assessment and a plan</figcaption></figure><h1>Chapter 18 — Continuation Betting</h1><p>A continuation bet is a bet made on the flop by the player who was the preflop aggressor. It carries the initiative from the previous street, but it is not an obligation. The practical question is whether betting now performs a useful job: earning value, denying equity, generating folds, or setting up a favorable turn plan.</p><h2>Why continuation bets work</h2><p>The preflop raiser often represents a range containing strong pairs and high cards. On some flops, that range connects well and can apply pressure to hands that missed. A continuation bet can also extract value from weaker pairs and draws. But the opponent is not required to fold merely because you raised before the flop. A caller can have strong hands, especially on boards that fit the calling range.</p><h2>Choose boards, not habits</h2><p>A small continuation bet is often practical on dry, high-card boards where the raiser has a range advantage and the caller has many hands that cannot continue. On low, connected boards, the caller may have more two pair, sets, and draws. Betting every hand in that situation risks building a pot against a range that has connected strongly. Board texture, position, number of opponents, and effective stack all matter.</p><h2>Heads-up versus multiway</h2><p>Continuation betting is generally more attractive heads-up than in a pot with several opponents. Each additional player increases the chance that someone has a pair, a draw, or a strong made hand. In multiway pots, use a more selective betting range and be willing to check even hands that might bet heads-up. Do not treat a successful heads-up strategy as a universal multiway rule.</p><h2>Value, protection, and bluffs</h2><p>Before betting, identify the purpose. A value bet aims to get called by worse hands. A protection bet charges hands with meaningful equity. A bluff aims to make better hands fold. Some bets serve more than one purpose, but the distinction helps prevent aimless aggression. If no worse hand can call, no relevant draw needs to pay, and better hands rarely fold, betting may accomplish very little.</p><h2>Plan for the response</h2><p>Think ahead to what happens if called or raised. Which turns improve your hand? Which turns are uncomfortable? Will you continue betting, check, or fold? A continuation bet without a turn plan can lead to automatic second barrels and unnecessary losses. A practical strategy uses the flop action to create a coherent plan for the rest of the hand.</p><h2>Chapter takeaway</h2><p>At the table: Do not ask, “Am I the preflop raiser?” Ask, “Does this flop and my hand give me a good reason to bet?”</p><nav class="chapter-nav"><a class="prev" href="chapter-17.html">← Previous</a><a class="next" href="chapter-19.html">Next →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Continuation Betting | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 18 — Continuation Betting</h1><h2>A continuation bet, commonly called a c-bet, is a bet made on the flop by the player who raised</h2><p>before the flop.</p>
+<h2>The name describes the action: the player who showed strength before the flop continues</h2><p>applying pressure after the community cards appear.</p>
+<h2>Continuation betting is one of the most frequently used strategies in Texas Hold'em. It can win</h2><p>pots immediately, earn value from weaker hands, deny opponents opportunities to improve, and maintain pressure on an opponent's range.</p>
+<h2>However, a continuation bet is not automatically correct simply because a player raised before</h2><p>the flop.</p>
+<h2>The flop may favor the caller. The original raiser may have missed completely. Several</h2><p>opponents may have entered the pot. A large bet may create unnecessary risk.</p>
+<h2>Practical GTO requires understanding when continuation betting makes sense and when</h2><p>checking is the better decision.</p>
+<h2>The objective is to develop a consistent approach that considers board texture, position, range</h2><p>advantage, hand strength, and the number of opponents.</p>
+<p>1. What Is a Continuation Bet? A continuation bet occurs when the preflop aggressor makes the first bet on the flop.</p>
+<p>Consider a 2 cash game.</p>
+<p>The player on the button raises to $6. The big blind calls.</p>
+<p>The flop comes:</p>
+<h2>A♠ 8♦ 3♣</h2>
+<p>The big blind checks.</p>
+<p>The button bets $5.</p>
+<p>That $5 bet is a continuation bet.</p>
+<p>The button raised before the flop and continued betting afterward.</p>
+<h2>The continuation bet does not have to represent a strong made hand. It can be made with top</h2><p>pair, an overpair, a drawing hand, or occasionally a hand that missed completely.</p>
+<p>The important consideration is whether betting is appropriate for the situation.</p>
+<p>2. Why Continuation Betting Works Continuation betting works because the preflop raiser often has a range containing many strong hands.</p>
+<p>The player may have raised with:</p>
+<ul><li>A-A</li><li>K-K</li><li>Q-Q</li><li>A-K</li><li>A-Q</li><li>A-J</li><li>Other strong combinations appropriate to the opening position</li></ul>
+<h2>The caller may have a wider range containing more speculative hands and weaker</h2><p>combinations.</p>
+<p>When the flop contains high cards, the original raiser may have an advantage.</p>
+<p>For example:</p>
+<h2>A♣ K♦ 5♠</h2>
+<h2>A player who raised before the flop may have many combinations of aces, kings, and premium</h2><p>pairs.</p>
+<p>The caller may have missed the board with a substantial portion of the defending range.</p>
+<p>A continuation bet can put pressure on those weaker hands.</p>
+<p>There are several reasons to bet.</p>
+<p>Value: A strong hand can earn money from weaker hands that call.</p>
+<h2>Fold equity: A bet may cause an opponent to fold a hand that currently has some chance of</h2><p>winning.</p>
+<h2>Equity denial: A bet can make an opponent pay to continue rather than receive another</h2><p>community card for free.</p>
+<h2>Range pressure: A bet can make it difficult for the opponent to continue with the weaker parts</h2><p>of the range.</p>
+<h2>A good continuation bet should have a purpose. Betting merely because the player raised</h2><p>before the flop is not enough.</p>
+<h2>The Importance of Board Texture</h2>
+<p>The flop is one of the most important factors in deciding whether to continuation bet.</p>
+<p>Some boards favor the preflop raiser. Others favor the caller.</p>
+<h2>Dry boards</h2><p>Consider:</p>
+<h2>A♠ 8♦ 3♣</h2>
+<p>This is a relatively dry board.</p>
+<p>There are few immediate straight draws, and the cards are not closely connected.</p>
+<h2>If the button raised before the flop and the big blind called, the button may have range</h2><p>advantage.</p>
+<p>A relatively small continuation bet can be effective.</p>
+<h2>The bet can earn value from weaker aces, pocket pairs, and other hands that continue. It can</h2><p>also pressure hands that missed the flop.</p>
+<p>Other examples of relatively dry boards include:</p>
+<ul><li>K♣ 7♦ 2♠</li><li>Q♥ 6♣ 3♦</li><li>A♦ 9♠ 4♣</li></ul>
+<p>These boards often permit more straightforward continuation betting.</p>
+<h2>Wet boards</h2><p>Now consider:</p>
+<h2>J♠ 10♠ 9♦</h2>
+<p>This board is highly coordinated.</p>
+<p>It contains straight possibilities and a flush draw.</p>
+<p>The caller may have many combinations that connect with the flop.</p>
+<h2>A continuation bet may still be appropriate with strong hands and powerful draws, but betting</h2><p>automatically with every hand is dangerous.</p>
+<h2>The original raiser should consider checking more often when the board favors the caller's</h2><p>range or creates substantial drawing possibilities.</p>
+<p>Other examples of wet boards include:</p>
+<ul><li>10♥ 9♥ 8♣</li></ul>
+<ul><li>8♠ 7♠ 5♦</li><li>Q♣ J♦ 10♣</li></ul>
+<h2>The more coordinated the board, the more carefully the player should evaluate a continuation</h2><p>bet.</p>
+<p>4. Range Advantage and Continuation Betting Chapter 17 introduced range advantage.</p>
+<p>Continuation betting is one of the situations where that concept becomes especially useful.</p>
+<p>Suppose the button raises and the big blind calls.</p>
+<p>The flop is:</p>
+<h2>A♣ K♦ 4♠</h2>
+<p>The button's opening range may contain many strong combinations involving aces and kings.</p>
+<h2>The big blind may have some of those hands but also has a wider collection of weaker</h2><p>combinations.</p>
+<p>The button may have a substantial range advantage.</p>
+<p>A continuation bet can take advantage of that situation.</p>
+<p>Now consider:</p>
+<h2>8♠ 7♦ 6♣</h2>
+<p>The big blind can have many connected hands, two-pair combinations, sets, and straight draws.</p>
+<p>The button may have missed with many high-card combinations.</p>
+<p>The big blind may have the stronger overall range.</p>
+<p>In that situation, the button should be less inclined to continuation bet automatically.</p>
+<p>The important principle is:</p>
+<p>Continuation betting should reflect how the flop interacts with both players' ranges.</p>
+<h2>The fact that a player raised before the flop is relevant, but it does not guarantee an advantage</h2><p>on every board.</p>
+<p>5. Small Continuation Bets A small continuation bet can be useful when the preflop raiser has a range advantage and the board is relatively favorable.</p>
+<p>For example, the pot is $13 after the button raises to $6 and the big blind calls in a 2 game.</p>
+<p>The button bets $4.</p>
+<p>That is a relatively small bet.</p>
+<p>Small bets can accomplish several things:</p>
+<ul><li>Put pressure on missed hands.</li><li>Earn value from weaker hands.</li><li>Deny some equity.</li><li>Keep the pot manageable.</li><li>Allow the bettor to continue with a broader range.</li></ul>
+<p>A small bet does not necessarily indicate weakness.</p>
+<h2>It can be a deliberate strategy that allows the player to bet many different types of hands without</h2><p>risking a large amount.</p>
+<p>Why not always bet large? A large continuation bet risks more money.</p>
+<h2>If the opponent folds, the player wins the same existing pot regardless of whether the bet was</h2><p>$4 or $10.</p>
+<p>If the opponent calls or raises, the larger bet can create a much more expensive situation.</p>
+<h2>Small bets can therefore be efficient when the player wants to apply pressure without building a</h2><p>large pot unnecessarily.</p>
+<p>However, small bets are not appropriate on every board.</p>
+<h2>A coordinated flop may require a different strategy, and a strong hand may sometimes benefit</h2><p>from a larger bet.</p>
+<p>6. Larger Continuation Bets Larger continuation bets can be appropriate when the board is more dynamic or when the player has a strong hand that benefits from building the pot.</p>
+<p>Consider:</p>
+<h2>J♠ 10♠ 9♦</h2>
+<p>A player raised before the flop and holds A♠ A♦.</p>
+<p>The player has an overpair, but the board contains numerous draws.</p>
+<p>A larger bet may be considered to charge drawing hands and build a pot with a strong holding.</p>
+<h2>However, the player must recognize that the opponent may already have a made straight, two</h2><p>pair, or a set.</p>
+<p>A larger bet is not automatically safer because it is larger.</p>
+<h2>It commits more money and can create a difficult situation when the opponent responds</h2><p>aggressively.</p>
+<h2>The player should choose a size that makes sense for the board, the range, the pot, and the</h2><p>effective stacks.</p>
+<p>7. Continuation Betting With Strong Hands Strong made hands are natural candidates for value continuation bets.</p>
+<p>Examples include:</p>
+<ul><li>Top pair with a strong kicker.</li><li>Overpairs.</li><li>Two pair.</li><li>Sets.</li><li>Straights.</li><li>Flushes.</li></ul>
+<p>Suppose the button raises with A-K and the big blind calls.</p>
+<p>The flop is:</p>
+<h2>A♦ 8♣ 3♠</h2>
+<p>The button has top pair with top kicker.</p>
+<h2>A continuation bet can earn value from weaker aces, pocket pairs, and other hands that may</h2><p>call.</p>
+<p>The player should not slow down automatically simply because the hand is strong.</p>
+<p>Betting can build the pot and protect the hand against possible improvements.</p>
+<p>However, the strength of the hand must always be considered relative to the board.</p>
+<p>Top pair on a dry board is different from top pair on a highly coordinated board.</p>
+<p>8. Continuation Betting With Drawing Hands Continuation betting is not limited to made hands.</p>
+<p>A player can also bet with a strong draw.</p>
+<p>Suppose the button holds:</p>
+<h2>A♠ 5♠</h2>
+<p>The flop comes:</p>
+<h2>K♠ 8♠ 3♦</h2>
+<p>The player has a flush draw.</p>
+<p>A continuation bet may be appropriate depending on the opponent's range and the board.</p>
+<h2>The bet can win the pot immediately if the opponent folds. If called, the player still has</h2><p>opportunities to complete the flush.</p>
+<p>A draw can therefore have both equity and fold equity.</p>
+<p>This is sometimes called a semi-bluff.</p>
+<h2>A semi-bluff is different from a pure bluff because the hand has a realistic chance to improve</h2><p>when called.</p>
+<p>The player should favor draws with sufficient potential rather than betting every weak possibility.</p>
+<p>9. Continuation Betting With Missed Hands Sometimes the preflop raiser completely misses the flop.</p>
+<p>For example, the button raises with:</p>
+<h2>Q♣ J♦</h2>
+<p>The big blind calls.</p>
+<p>The flop is:</p>
+<h2>A♠ 8♦ 3♣</h2>
+<p>The button has no pair.</p>
+<p>Should the button continuation bet?</p>
+<p>The answer depends on the situation.</p>
+<h2>The board may favor the button's range because the button has many strong aces and premium</h2><p>hands.</p>
+<p>A small continuation bet may therefore be reasonable.</p>
+<p>But the player should not assume that a missed hand must bet.</p>
+<p>Some missed hands are better checked.</p>
+<p>The player should consider:</p>
+<ul><li>Whether the flop favors the preflop raiser.</li><li>Whether the opponent is likely to fold.</li><li>Whether the hand has useful backdoor possibilities.</li><li>Whether checking provides an opportunity to improve.</li><li>Whether the opponent is likely to call too frequently.</li></ul>
+<p>Against an opponent who rarely folds, bluff continuation bets become less attractive.</p>
+<h2>A player should not continue bluffing simply because the strategy appears theoretically</h2><p>balanced.</p>
+<p>10. When to Check Instead Checking is an important part of continuation-betting strategy.</p>
+<p>A player who always continuation bets becomes predictable.</p>
+<h2>Opponents can respond by calling more frequently, raising more often, or allowing the player to</h2><p>invest money with weak hands.</p>
+<p>Checking protects the player's checking range.</p>
+<p>It also keeps the pot smaller when the hand does not need protection or additional value.</p>
+<h2>Check with marginal hands</h2><p>Suppose the button raises with:</p>
+<h2>A♣ 10♦</h2>
+<p>The big blind calls.</p>
+<p>The flop comes:</p>
+<h2>K♠ J♦ 8♣</h2>
+<p>The button has ace-high.</p>
+<p>The board connects with many hands that the big blind could have defended.</p>
+<p>A continuation bet may accomplish little.</p>
+<p>Checking can be a sensible choice.</p>
+<h2>Check with some strong hands</h2><p>Checking with strong hands can also prevent the opponent from assuming that every check represents weakness.</p>
+<p>Suppose the button holds:</p>
+<h2>K♣ K♦</h2>
+<p>The flop is:</p>
+<h2>K♠ 8♦ 3♣</h2>
+<p>The player has top set.</p>
+<h2>A bet is certainly a reasonable possibility, but checking can sometimes keep weaker hands</h2><p>involved and protect the checking range.</p>
+<p>The decision depends on the opponent, the board, and the overall strategy.</p>
+<p>The important point is that checking does not mean surrendering the hand.</p>
+<p>11. Continuation Betting Against Multiple Opponents Continuation betting becomes more difficult when several opponents see the flop.</p>
+<p>Suppose a player raises before the flop and receives calls from three opponents.</p>
+<p>The flop comes:</p>
+<h2>A♠ 8♦ 3♣</h2>
+<h2>Even if the original raiser has range advantage, three opponents have more opportunities to</h2><p>connect with the board.</p>
+<h2>The chance that at least one opponent has a strong hand is greater than when facing only one</h2><p>player.</p>
+<p>Bluffs also become less effective because more players must fold.</p>
+<h2>The player should generally be more selective about continuation betting into multiple</h2><p>opponents.</p>
+<p>Strong value hands and powerful draws may still justify betting.</p>
+<p>However, automatically betting every flop is likely to create unnecessary losses.</p>
+<h2>A practical rule</h2><p>The more opponents who see the flop, the stronger the reason should be for continuation betting.</p>
+<h2>This is especially important in live low-stakes games, where several players may call preflop</h2><p>raises.</p>
+<p>12. Continuation Betting Against Different Opponent Types The theory of continuation betting provides a framework, but the player should still recognize how opponents respond.</p>
+<h2>Against opponents who fold frequently</h2><p>A continuation bet can win many pots without requiring a strong hand.</p>
+<p>However, the player should avoid becoming predictable by bluffing every time.</p>
+<h2>Against calling-oriented opponents</h2><p>Some low-stakes players call too frequently.</p>
+<p>They may continue with weak pairs, overcards, and backdoor possibilities.</p>
+<h2>Against these opponents, value betting becomes more important and pure bluffing becomes</h2><p>less attractive.</p>
+<h2>Against aggressive opponents</h2><p>An aggressive opponent may raise continuation bets frequently.</p>
+<p>The player should avoid betting weak hands that cannot withstand pressure.</p>
+<p>Checking some stronger hands can also discourage the opponent from attacking every check.</p>
+<h2>Against straightforward opponents</h2><p>Some opponents reveal useful information through their actions.</p>
+<h2>A player who rarely raises may be showing considerable strength when raising a continuation</h2><p>bet.</p>
+<h2>The practical response should reflect the opponent's demonstrated behavior rather than blindly</h2><p>following a predetermined betting frequency.</p>
+<p>13. Choosing a Continuation-Bet Size The bet size should relate to the pot and the characteristics of the board.</p>
+<p>Consider a $13 pot.</p>
+<h2>Bet size    Amount</h2><p>25% pot $3.25</p>
+<h2>33% pot About $4.30</h2><p>50% pot $6.50 75% pot $9.75 100% $13.00 pot</p>
+<p>These percentages provide a useful way to think about bet sizing.</p>
+<h2>In a live cash game, players often use convenient dollar amounts rather than exact</h2><p>percentages.</p>
+<p>A practical approach is:</p>
+<p>●    Use smaller bets when the board and range structure favor a broad betting strategy. ●    Consider larger bets when strong hands and draws benefit from building the pot or charging opponents. ●    Avoid large bets with weak hands that cannot continue against resistance. ●    Consider the effective stack before choosing a size. ●    Adjust for the tendencies of the opponents.</p>
+<p>The player should not choose a bet size simply because it looks intimidating.</p>
+<p>A bet should have a clear strategic purpose.</p>
+<p>14. Practical Continuation-Betting Examples Example 1: Strong hand on a dry board The button raises with A-K.</p>
+<p>The big blind calls.</p>
+<p>Flop:</p>
+<h2>A♣ 8♦ 3♠</h2>
+<p>The button has top pair with top kicker.</p>
+<p>The board is dry, and the button likely has range advantage.</p>
+<p>A small continuation bet is a reasonable choice.</p>
+<p>The player can earn value while keeping the pot manageable.</p>
+<h2>Example 2: Missed hand on a favorable board</h2><p>The button raises with Q-J.</p>
+<p>The big blind calls.</p>
+<p>Flop:</p>
+<h2>A♠ K♦ 4♣</h2>
+<p>The button has missed, but the board favors the button's range.</p>
+<p>A small continuation bet may pressure weaker hands.</p>
+<p>However, checking is also reasonable if the opponent is unlikely to fold.</p>
+<h2>Example 3: Overpair on a wet board</h2><p>The button raises with A-A.</p>
+<p>The big blind calls.</p>
+<p>Flop:</p>
+<h2>J♠ 10♠ 9♦</h2>
+<p>The button has an overpair, but the board is highly coordinated.</p>
+<p>The player should evaluate the opponent's possible straights, two pair, sets, and draws.</p>
+<p>Betting may be appropriate, but automatic large continuation betting is dangerous.</p>
+<h2>Example 4: Missed hand on a board favoring the caller</h2><p>The button raises with A-K.</p>
+<p>The big blind calls.</p>
+<p>Flop:</p>
+<h2>8♠ 7♦ 6♣</h2>
+<p>The button has missed.</p>
+<p>The big blind may have many connected hands that interact strongly with the board.</p>
+<p>A continuation bet is less attractive.</p>
+<p>Checking is often the more disciplined starting point.</p>
+<h2>Example 5: Several opponents</h2><p>The player raises with A-Q and receives three calls.</p>
+<p>The flop is:</p>
+<h2>A♦ 9♣ 4♠</h2>
+<p>The player has top pair with a strong kicker.</p>
+<p>A value bet may still be appropriate.</p>
+<h2>However, the presence of three opponents means the player should be more cautious about</h2><p>assuming the hand is far ahead.</p>
+<p>The action of the opponents will provide important information.</p>
+<p>15. A Practical Continuation-Betting Checklist Before making a continuation bet, ask:</p>
+<ol><li>Did I raise before the flop?</li><li>How many opponents called?</li><li>Does this flop favor my range or the caller's range?</li><li>Is the board dry or coordinated?</li><li>Do I have a strong made hand?</li><li>Do I have a useful drawing hand?</li><li>Will weaker hands call?</li><li>Can better hands realistically fold?</li><li>Is the opponent likely to call too frequently?</li><li>What happens if the opponent raises?</li><li>Does the effective stack justify the size of the bet?</li></ol>
+<p>Then choose an action:</p>
+<p>●   Bet for value when weaker hands can call. ●   Bet as a semi-bluff when the hand has meaningful drawing potential and fold equity. ●   Bluff selectively when the board and opponent make folding plausible. ●   Check when betting has little benefit or the opponent's range is well connected with the board.</p>
+<p>16. Common Continuation-Betting Mistakes Betting every flop after raising preflop</p>
+<p>The original raiser does not have an automatic advantage on every board.</p>
+<h2>Ignoring board texture</h2>
+<p>A dry ace-high flop and a connected low-card flop create different situations.</p>
+<h2>Bluffing calling-oriented opponents too frequently</h2>
+<p>Some opponents simply do not fold enough to make repeated bluff continuation bets profitable.</p>
+<h2>Using the same bet size on every board</h2>
+<p>Different boards and ranges call for different sizing strategies.</p>
+<h2>Betting into too many opponents</h2>
+<p>A bluff that might work against one player may be ineffective against three.</p>
+<h2>Failing to consider what happens after a raise</h2>
+<h2>Before betting, the player should know whether the hand can continue if the opponent responds</h2><p>aggressively.</p>
+<h2>Checking only weak hands</h2>
+<p>This makes the checking range predictable and allows opponents to attack it.</p>
+<h2>Confusing continuation betting with automatic aggression</h2>
+<p>The goal is not to bet frequently for its own sake. The goal is to make profitable decisions.</p>
+<h2>Chapter 18 Takeaway</h2><p>Continuation betting is an important part of practical GTO, but it must be used intelligently.</p>
+<p>The most important principles are:</p>
+<p>●   A continuation bet is a flop bet made by the preflop aggressor. ●   Continuation betting can earn value, generate folds, and deny equity. ●   Dry boards often provide favorable opportunities for the preflop raiser. ●   Wet and coordinated boards require more careful evaluation. ●   Range advantage helps determine when continuation betting is attractive. ●   Small bets can apply pressure without risking too much. ●   Larger bets may be appropriate when the board and hand justify building the pot. ●   Strong draws can be used as semi-bluffs. ●   Checking protects the player's checking range and controls the pot. ●   Continuation betting should generally become more selective against multiple opponents. ●   Opponent tendencies should influence the decision.</p>
+<h2>The central lesson is that a continuation bet should be based on the board, the ranges,</h2><p>and the purpose of the bet—not merely on the fact that the player raised before the flop.</p>
+<p>A disciplined player knows when to continue applying pressure and when to stop.</p>
+<h2>The next chapter examines the other side of flop strategy: check-raising. It explains why a</h2><p>player may check first and then raise when an opponent bets, how to use the action with strong hands and selected bluffs, and how to avoid turning every check into a defensive reaction.</p><nav class="chapter-nav"><a class="prev" href="chapter-17.html">← Previous</a><a class="next" href="chapter-19.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

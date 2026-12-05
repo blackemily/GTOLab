@@ -1,1 +1,377 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Expected Value: The Money Behind Every Decision | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg rect{fill:#17483c}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 280" role="img" aria-label="Expected Value: The Money Behind Every Decision diagram"><title>Expected Value: The Money Behind Every Decision</title><rect x="35" y="50" width="125" height="75" rx="10"/><rect x="340" y="50" width="125" height="75" rx="10"/><text x="97" y="80">WIN</text><text x="97" y="105" class="small">30% · +$100</text><text x="402" y="80">LOSE</text><text x="402" y="105" class="small">70% · −$20</text><path d="M160 88 H205 M295 88 H340 M205 88 L250 160 L295 88"/><rect x="165" y="185" width="170" height="55" rx="10"/><text x="250" y="218">EV = +$16</text></svg><figcaption>A decision tree shows each possible result and weights it by its probability to estimate EV.</figcaption></figure><h1>Chapter 29 — Expected Value: The Money Behind Every Decision</h1><p>Expected value (EV) is the average result of a decision if the same situation could be repeated many times. A profitable decision can lose in one hand; an unprofitable decision can win. The quality of the choice is judged by its long-run expectation, not by the immediate result.</p><h2><h2>A simple two-outcome example</h2><p>Suppose a $20 call wins a $100 pot 30% of the time and loses the $20 call 70% of the time. The net result when you win is $100 (the pot you win, excluding your own call); when you lose, it is −$20. EV = (0.30 × $100) + (0.70 × −$20) = $16. The call is profitable on these assumptions.</p><h2>Compare choices, not feelings</h2><p>A fold has an EV of zero from the current decision point because it risks no additional chips. A call or raise should be compared with that available alternative. Money already invested in the pot is sunk; it does not make a bad call better. Evaluate only the money still at risk and the outcomes from this point forward.</p><h2>Betting can earn through calls and folds</h2><p>A bet may win when called by worse hands, or it may win immediately when opponents fold. For a simplified bluff with no equity when called, EV = (fold probability × pot) − (call probability × bet). If the pot is $100, the bet is $50, and the opponent folds 40%: EV = (0.40 × $100) − (0.60 × $50) = $10. This assumes one opponent, no ties, and no further betting.</p><h2>The assumptions matter</h2><p>Poker EV estimates depend on ranges, fold frequencies, equity, bet sizing, and future action. Those inputs are uncertain. The goal is not to pretend every estimate is exact; it is to make a disciplined estimate and avoid decisions based only on hope, fear, or the last result.</p><h2>Variance and decision quality</h2><p>A correct call can lose because the opponent hits a draw. A correct fold can be followed by a card that would have made your hand. Do not judge a decision solely by the revealed cards. Review whether the information available at the time supported the action.</p><h2>A useful review habit</h2><p>After a session, record a few large or uncertain decisions. Write down the pot, action, your estimated ranges, the price, and the reason for your choice. Review the reasoning before looking at the result. Patterns in repeated decisions are more useful than one dramatic hand.</p><h2>Chapter takeaway</h2><p>Expected value evaluates the decision over repeated opportunities. Separate decision quality from the short-term outcome.</p><nav class="chapter-nav"><a class="prev" href="chapter-28.html">← Previous</a><a class="next" href="chapter-30.html">Next →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Expected Value: The Money Behind Every Decision | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 29 — Expected Value: The Money Behind Every Decision</h1><p>Every poker decision has a financial consequence.</p>
+<p>A player may call, fold, raise, or check. Each action creates a different set of possible outcomes. Some outcomes produce a profit. Others produce a loss.</p>
+<p>The challenge is that the player does not know which outcome will occur.</p>
+<p>This is where expected value becomes important.</p>
+<h2>Expected value, commonly abbreviated as EV, measures the average financial result of a</h2><p>decision when the same situation is repeated many times.</p>
+<p>It answers a fundamental poker question:</p>
+<h2><strong>Is this decision expected to make money or lose money over the long run?</strong></h2>
+<h2>A player can make a correct decision and lose the hand. A player can make a poor decision and</h2><p>win the hand. The outcome of one hand does not necessarily tell the player whether the decision was profitable.</p>
+<h2>Practical GTO emphasizes making decisions that have positive expected value rather than</h2><p>judging every action by its immediate result.</p>
+<h2>The objective is not to win every pot. It is to make decisions that produce the best financial</h2><p>results over time.</p>
+<h2>1. What Expected Value Means</h2>
+<h2>Expected value is the average result of a decision when all possible outcomes are considered</h2><p>and weighted by their probabilities.</p>
+<p>In poker, a decision might have two possible outcomes:</p>
+<ul><li>The player wins money.</li><li>The player loses money.</li></ul>
+<p>Each outcome has a probability of occurring and a financial value.</p>
+<p>For example, imagine a player makes a call that has:</p>
+<ul><li>A 30% chance of winning $150.</li><li>A 70% chance of losing $50.</li></ul>
+<p>The player will lose more often than win.</p>
+<p>However, the winning outcome is worth three times as much as the losing outcome.</p>
+<h2>The expected value is calculated by multiplying each possible result by its probability and</h2><p>combining the results.</p>
+<p>The calculation is:</p>
+<ul><li>Winning outcome: 30% × $150 = $45.</li><li>Losing outcome: 70% × −35.</li><li>Expected value: $45 − 10**.</li></ul>
+<p>The decision has an expected value of positive $10.</p>
+<h2>This does not mean the player receives $10 immediately. The player will either win $150 or lose</h2><p>$50 in the actual hand.</p>
+<p>The $10 represents the average expected result over many equivalent decisions.</p>
+<p>That distinction is essential.</p>
+<h2>2. Positive EV, Negative EV, and Zero EV</h2>
+<p>Expected value can be positive, negative, or zero.</p>
+<h3>Positive expected value</h3>
+<p>A decision has positive expected value when the average financial result is profitable.</p>
+<p>For example:</p>
+<ul><li>Expected winnings: $60.</li><li>Expected losses: $40.</li><li>Net expected value: +$20.</li></ul>
+<p>The decision is profitable over repeated situations.</p>
+<h2>A positive-EV decision is generally the action a player should prefer when comparing available</h2><p>alternatives.</p>
+<h3>Negative expected value</h3>
+<p>A decision has negative expected value when the average financial result is a loss.</p>
+<p>For example:</p>
+<ul><li>Expected winnings: $30.</li><li>Expected losses: $50.</li><li>Net expected value: −$20.</li></ul>
+<p>The decision loses money over time.</p>
+<h2>A player may still win an individual hand after making a negative-EV decision. That does not</h2><p>make the decision profitable.</p>
+<h3>Zero expected value</h3>
+<p>A decision has zero expected value when the average result is neither a profit nor a loss.</p>
+<p>It is a break-even decision under the assumptions used in the calculation.</p>
+<h2>In practical poker, decisions close to zero EV deserve particular attention because small</h2><p>changes in assumptions can change the result.</p>
+<h2>Rake, opponent tendencies, future betting, and the accuracy of an equity estimate can all affect</h2><p>a marginal decision.</p>
+<h2>3. Expected Value When Calling a Bet</h2>
+<p>One of the easiest ways to understand expected value is to examine a calling decision.</p>
+<p>Suppose the following situation occurs:</p>
+<ul><li>The pot contains $100.</li></ul>
+<ul><li>An opponent bets $50.</li><li>The player must call $50.</li><li>The final pot after calling will be $200.</li></ul>
+<p>The player is risking $50 to compete for the $150 already in the pot.</p>
+<p>If the player wins, the net profit from the decision is $150.</p>
+<p>If the player loses, the player loses the $50 call.</p>
+<p>Now assume the player's hand has 30% equity against the opponent's range.</p>
+<p>The possible outcomes are:</p>
+<h2>| Outcome | Probability | Net result |</h2><p>|---|---:|---:| | Win | 30% | +$150 | | Lose | 70% | −$50 |</p>
+<p>The expected value is:</p>
+<ul><li>30% of $150 = $45.</li><li>70% of $50 = $35.</li><li>Expected profit = $45 − $35 = $10.</li></ul>
+<p>The call has an expected value of positive $10.</p>
+<h2>The player should expect to make money over repeated situations with these same</h2><p>characteristics, even though the player will lose this particular hand more often than win it.</p>
+<h3>What if the player's equity is only 20%?</h3>
+<p>The calculation changes:</p>
+<ul><li>20% of $150 = $30.</li><li>80% of $50 = $40.</li><li>Expected result = −$10.</li></ul>
+<p>The call now has negative expected value.</p>
+<p>The player would lose an average of $10 over repeated equivalent decisions.</p>
+<h3>What if the player's equity is exactly 25%?</h3>
+<p>The calculation becomes:</p>
+<ul><li>25% of $150 = $37.50.</li><li>75% of $50 = $37.50.</li><li>Expected result = $0.</li></ul>
+<p>The call is break-even before accounting for rake and other complications.</p>
+<p>This example connects directly to Chapter 28.</p>
+<h2>The pot odds calculation tells the player that 25% equity is required. Expected value shows</h2><p>what happens financially when the player's actual equity is above, below, or equal to that threshold.</p>
+<h2>4. Why a Winning Hand Does Not Prove a Good Decision</h2>
+<p>One of the most damaging habits in poker is judging decisions entirely by their outcomes.</p>
+<p>Imagine a player makes a river call with only 10% equity.</p>
+<p>The opponent shows a bluff.</p>
+<p>The player wins the pot.</p>
+<p>It is tempting to conclude that the call was correct.</p>
+<h2>But suppose the opponent was bluffing only 10% of the time and holding a stronger hand 90%</h2><p>of the time.</p>
+<h2>The call may still have been profitable or unprofitable depending on the price, but the fact that</h2><p>the opponent happened to be bluffing does not establish that the decision was sound.</p>
+<p>The reverse is also true.</p>
+<p>A player may make a profitable call with 35% equity when only 25% is required.</p>
+<p>The opponent wins the hand.</p>
+<h2>The player loses money on that particular occasion, but the decision was still mathematically</h2><p>profitable.</p>
+<h3>The difference between decision quality and outcome</h3>
+<h2>| Decision | Result | What it means |</h2>
+<h2>|---|---|---|</h2><p>| Good decision | Win | Positive result from a sound decision | | Good decision | Loss | Unfortunate result; decision may still be profitable | | Poor decision | Win | Favorable outcome from a weak decision | | Poor decision | Loss | Unfavorable outcome from a weak decision |</p>
+<h2>A player who constantly changes strategy based on individual outcomes will struggle to develop</h2><p>a consistent system.</p>
+<p>The better approach is to evaluate the information available when the decision was made.</p>
+<h2>5. Expected Value and Pot Odds</h2>
+<p>Pot odds and expected value are closely related, but they answer slightly different questions.</p>
+<p>Pot odds determine how much equity is required to justify a call.</p>
+<h2>Expected value measures the financial result of making that call with a particular amount of</h2><p>equity.</p>
+<p>Consider the following situation:</p>
+<ul><li>Pot before the opponent bets: $80.</li><li>Opponent bets: $40.</li><li>Player must call: $40.</li><li>Final pot after calling: $160.</li></ul>
+<p>The player needs 25% equity to break even.</p>
+<p>Now consider three possible equity estimates.</p>
+<h2>| Estimated equity | Expected value of call |</h2><p>|---:|---:| | 20% | −$8 | | 25% | $0 | | 30% | +$8 |</p>
+<p>The calculation for 30% equity is:</p>
+<ul><li>30% × $120 net profit = $36.</li><li>70% × $40 loss = $28.</li><li>Expected value = +$8.</li></ul>
+<p>The player earns an expected $8 from making the call under these assumptions.</p>
+<p>This is why pot odds are useful. They establish the break-even point.</p>
+<p>Expected value shows how far above or below that point the decision falls.</p>
+<h2>6. Expected Value When Betting for Value</h2>
+<p>Expected value also helps evaluate betting decisions.</p>
+<p>A value bet is intended to be called by weaker hands.</p>
+<h2>Suppose a player holds top pair and believes an opponent will respond to a $50 river bet in one</h2><p>of two ways:</p>
+<ul><li>The opponent calls with a weaker hand 60% of the time.</li><li>The opponent folds 40% of the time.</li></ul>
+<p>Assume the player wins whenever called.</p>
+<p>The player bets $50 into a $100 pot.</p>
+<p>From the moment the player makes the bet:</p>
+<p>- If the opponent folds, the player wins the existing $100. - If the opponent calls and loses, the player wins the opponent's $50 call plus the existing $100, while the player's own bet is returned as part of the pot.</p>
+<p>The net result of the betting decision is:</p>
+<ul><li>Fold: +$100.</li><li>Call by a weaker hand: +$150.</li></ul>
+<p>The expected value of the bet is:</p>
+<ul><li>40% × $100 = $40.</li><li>60% × $150 = $90.</li><li>Total expected value = +$130.</li></ul>
+<h2>This is the value of the bet relative to having no additional money invested on the river, under</h2><p>the simplified assumption that the player always wins when called.</p>
+<h2>However, this example also illustrates why betting for value can be profitable even when the</h2><p>opponent folds frequently.</p>
+<p>The player does not need every bet to receive a call.</p>
+<p>A bet can earn money through folds as well as through calls by weaker hands.</p>
+<h2>In actual poker, the player must also account for the possibility that a stronger hand calls or</h2><p>raises.</p>
+<h2>7. Expected Value When Bluffing</h2>
+<p>Bluffing is another situation in which expected value is especially useful.</p>
+<p>Suppose the player bets $50 into a $100 pot.</p>
+<p>The player has little chance of winning if called.</p>
+<p>There are two possible outcomes:</p>
+<ul><li>The opponent folds, and the player wins $100.</li><li>The opponent calls, and the player loses the $50 bet.</li></ul>
+<p>Assume the opponent folds 50% of the time and calls 50% of the time.</p>
+<p>The calculation is:</p>
+<ul><li>50% × $100 = $50.</li><li>50% × −25.</li><li>Expected value = +$25.</li></ul>
+<p>The bluff has positive expected value.</p>
+<p>Now suppose the opponent folds only 25% of the time.</p>
+<p>The calculation becomes:</p>
+<ul><li>25% × $100 = $25.</li><li>75% × −37.50.</li><li>Expected value = −$12.50.</li></ul>
+<p>The same bluff is now unprofitable.</p>
+<h2>The cards have not changed. The bet size has not changed. Only the opponent's folding</h2><p>frequency has changed.</p>
+<p>This is why opponent tendencies matter.</p>
+<h2>A bluff that is profitable against a player who folds frequently may be a poor decision against a</h2><p>calling station.</p>
+<h3>The break-even point for a pure bluff</h3>
+<h2>When a player risks $50 to win $100, the bluff must succeed more than one-third of the time to</h2><p>show a profit, assuming it has no meaningful chance of winning when called.</p>
+<p>The break-even calculation is:</p>
+<ul><li>Win 33.3% of the time: approximately +$33.33.</li><li>Lose 66.7% of the time: approximately −$33.33.</li><li>Expected value: approximately $0.</li></ul>
+<h2>This is the same relationship between bet size and required fold frequency discussed in Chapter</h2><p>27.</p>
+<p>Expected value provides the financial explanation behind that relationship.</p>
+<h2>8. Expected Value and Raising</h2>
+<p>A raise can produce value in more than one way.</p>
+<p>The player may raise because a weaker hand will call.</p>
+<p>The player may also raise because an opponent may fold a stronger hand.</p>
+<p>A raise with a drawing hand can combine both possibilities.</p>
+<p>This is called a semi-bluff.</p>
+<p>Suppose a player raises with a flush draw.</p>
+<p>The raise may produce one of three results:</p>
+<ol><li>The opponent folds immediately.</li><li>The opponent calls, and the player completes the flush.</li><li>The opponent calls, and the player misses the draw.</li></ol>
+<p>The expected value depends on the probability and financial value of each outcome.</p>
+<p>This is more complicated than a simple call because the player has introduced fold equity.</p>
+<p>Fold equity is the value created by the possibility that an opponent folds to a bet or raise.</p>
+<p>A raise can therefore be profitable even when the player's hand is not currently the favorite.</p>
+<p>The player has two ways to win:</p>
+<ul><li>The opponent folds.</li><li>The player improves and wins at showdown.</li></ul>
+<h2>However, the player must also consider the possibility of being reraised or called by a stronger</h2><p>hand.</p>
+<p>The mere presence of a drawing hand does not automatically justify raising.</p>
+<h2>9. Expected Value and Checking</h2>
+<p>Checking is often treated as a passive action, but it can have positive expected value.</p>
+<p>A player may check because:</p>
+<ul><li>The hand has reasonable showdown value.</li><li>A bet would be called mostly by stronger hands.</li><li>The opponent is unlikely to fold.</li><li>The player wants to control the size of the pot.</li><li>The player wants to preserve weaker hands in the opponent's range.</li><li>The player wants to avoid committing additional money with a marginal holding.</li></ul>
+<p>Consider a player holding second pair on the river.</p>
+<p>The opponent checks.</p>
+<h2>The player believes that a bet will be called primarily by top pair and stronger hands, while</h2><p>weaker hands will fold.</p>
+<p>A bet may look aggressive, but it could have negative expected value.</p>
+<p>Checking may allow the player to win against missed draws and weaker hands.</p>
+<h2>The important lesson is that the most profitable action is not always the action that puts more</h2><p>money into the pot.</p>
+<p>Sometimes checking protects the value already present in the hand.</p>
+<h2>10. Expected Value and Folding</h2>
+<p>Folding can also be a positive-EV decision.</p>
+<p>This may seem unusual because folding does not win the pot.</p>
+<h2>But folding prevents the player from losing additional money in a situation where continuing</h2><p>would have negative expected value.</p>
+<p>Suppose a player faces a $100 bet and estimates having only 15% equity.</p>
+<p>The player needs 33.3% equity to call.</p>
+<p>Calling would have negative expected value under the simplified assumptions.</p>
+<p>Folding avoids that additional loss.</p>
+<p>The player gives up the possibility of winning, but also avoids paying an unfavorable price.</p>
+<p>This is one reason disciplined folding is essential to profitable poker.</p>
+<h2>A player who refuses to fold because of money already invested is allowing past decisions to</h2><p>influence a new decision.</p>
+<p>The correct question is not:</p>
+<h2>&quot;How much money have I already put into this pot?&quot;</h2>
+<p>The correct question is:</p>
+<h2>&quot;Is putting more money into this pot profitable now?&quot;</h2>
+<h2>11. The Sunk Cost Problem</h2>
+<h2>A sunk cost is money that has already been spent and cannot be recovered simply by making</h2><p>another decision.</p>
+<p>Poker players frequently fall into the sunk cost trap.</p>
+<p>Imagine a player has invested $100 in a pot.</p>
+<p>An opponent now makes a large bet.</p>
+<p>The player has only a weak hand and believes the call would be unprofitable.</p>
+<p>But the player thinks:</p>
+<h2>&quot;I've already put $100 into this pot. I can't fold now.&quot;</h2>
+<p>This is faulty reasoning.</p>
+<p>The $100 already invested is no longer under the player's control.</p>
+<p>Calling requires a new investment.</p>
+<p>That new investment should be evaluated independently.</p>
+<h2>If the call has negative expected value, folding is the correct decision even if the player has</h2><p>already invested a substantial amount.</p>
+<h3>Why sunk costs are dangerous</h3>
+<p>Sunk cost thinking encourages players to:</p>
+<ul><li>Call because they have already invested money.</li><li>Continue drawing when the price is too high.</li><li>Chase losses.</li><li>Make emotional decisions.</li><li>Refuse to abandon a weak hand.</li><li>Treat folding as admitting that an earlier decision was wrong.</li></ul>
+<p>A disciplined player evaluates each new decision based on the current situation.</p>
+<h2>Previous investments may affect the size of the pot and therefore the available reward, but they</h2><p>do not justify an otherwise unprofitable call.</p>
+<h2>12. Expected Value Over Many Hands</h2>
+<p>Poker is a game of repeated decisions.</p>
+<p>A player may encounter similar situations hundreds or thousands of times.</p>
+<p>The value of a decision becomes clearer when viewed across those repetitions.</p>
+<p>Suppose a player makes the same type of call 100 times.</p>
+<p>Each call has:</p>
+<ul><li>A 30% chance of winning $150.</li></ul>
+<ul><li>A 70% chance of losing $50.</li></ul>
+<p>The expected value of each call is positive $10.</p>
+<p>Across 100 equivalent decisions, the expected total profit is:</p>
+<h2>\[</h2><p>100\times \$10=\$1,000 \]</p>
+<p>The player will not necessarily finish exactly $1,000 ahead.</p>
+<p>Actual results vary because of randomness.</p>
+<p>The player might win more often than expected or less often than expected.</p>
+<h2>But the expected result remains $1,000 if the assumptions are correct and the decisions are</h2><p>genuinely equivalent.</p>
+<p>This is the difference between expected profit and guaranteed profit.</p>
+<h3>Variance</h3>
+<p>Variance describes how much actual results can differ from the expected result.</p>
+<p>A profitable decision can produce a losing session.</p>
+<p>A profitable strategy can experience losing weeks or months.</p>
+<h2>A player who understands expected value is less likely to panic after a series of unfavorable</h2><p>outcomes.</p>
+<h2>The player still needs to review decisions, but should not automatically assume that every loss</h2><p>proves the strategy is wrong.</p>
+<h2>13. Expected Value and Variance</h2>
+<p>Expected value tells the player what the average result should be.</p>
+<p>Variance explains how much actual results can fluctuate around that average.</p>
+<p>Consider two hypothetical decisions.</p>
+<h2><strong>Decision A</strong></h2>
+<ul><li>Expected profit: $5.</li><li>Relatively small possible wins and losses.</li></ul>
+<h2><strong>Decision B</strong></h2>
+<ul><li>Expected profit: $5.</li><li>Much larger possible wins and losses.</li></ul>
+<p>Both decisions have the same expected value.</p>
+<p>However, Decision B produces more dramatic swings.</p>
+<h2>This distinction matters in live low-stakes poker because a player must have enough money</h2><p>available to withstand ordinary fluctuations.</p>
+<p>A player can make good decisions and still experience a losing session.</p>
+<p>A player can also experience a large winning session without having played particularly well.</p>
+<p>Short-term results are not always a reliable measure of long-term decision quality.</p>
+<h3>Bankroll implications</h3>
+<p>Expected value does not eliminate financial risk.</p>
+<p>A positive-EV strategy can still produce losing streaks.</p>
+<p>Players should therefore:</p>
+<ul><li>Play stakes appropriate for their available bankroll.</li><li>Avoid using money needed for ordinary expenses.</li><li>Avoid increasing stakes simply to recover losses.</li><li>Recognize that even sound decisions can produce unfavorable short-term results.</li><li>Evaluate performance over a meaningful number of hands.</li></ul>
+<h2>The objective is to make profitable decisions while managing the financial consequences of</h2><p>variance.</p>
+<h2>14. Expected Value and Practical GTO</h2>
+<h2>Game theory optimal poker is concerned with strategies that perform well against strong</h2><p>opposition.</p>
+<p>Expected value provides a way to evaluate individual decisions within that broader strategy.</p>
+<p>A practical GTO player considers:</p>
+<ul><li>The expected value of calling.</li><li>The expected value of folding.</li><li>The expected value of betting.</li><li>The expected value of raising.</li><li>The expected value of checking.</li></ul>
+<p>The best action is not determined by aggression alone.</p>
+<p>It is determined by the relative value of the available choices.</p>
+<h3>Why balance matters</h3>
+<p>A player who only bets strong hands may become predictable.</p>
+<p>A player who bluffs too frequently may lose money when opponents call.</p>
+<h2>A balanced strategy attempts to combine value hands and bluffs in a way that prevents</h2><p>opponents from exploiting predictable behavior.</p>
+<p>Expected value helps explain why this balance matters.</p>
+<h2>A strategy that makes money only when opponents make large mistakes may perform poorly</h2><p>against stronger players.</p>
+<h2>A well-constructed strategy seeks profitable decisions while limiting opportunities for opponents</h2><p>to exploit it.</p>
+<h3>Practical GTO is not about calculating every decision exactly</h3>
+<p>A live 2 or 3 player does not need to calculate precise expected values at the table.</p>
+<p>That would be unrealistic.</p>
+<p>Instead, the player should develop an understanding of the factors that determine EV:</p>
+<ul><li>The size of the pot.</li><li>The amount required to call.</li><li>The player's estimated equity.</li><li>The opponent's likely range.</li><li>The probability of a fold.</li></ul>
+<ul><li>The strength of the player's hand.</li><li>The possibility of future betting.</li><li>The effect of rake.</li></ul>
+<h2>The purpose of learning EV is to improve judgment, not to turn every hand into a lengthy</h2><p>mathematical exercise.</p>
+<h2>15. Expected Value in Live Low-Stakes Games</h2>
+<p>Live low-stakes games often contain opponents who make predictable mistakes.</p>
+<p>Some call too frequently.</p>
+<p>Some fold too often.</p>
+<p>Some bet too aggressively with marginal hands.</p>
+<p>Others avoid betting unless they hold a strong hand.</p>
+<p>These tendencies affect the expected value of the player's decisions.</p>
+<h3>Against players who call too often</h3>
+<p>Bluffing generally becomes less attractive.</p>
+<p>Value betting becomes more important.</p>
+<p>A player may earn more by betting strong hands and allowing weaker hands to call.</p>
+<h3>Against players who fold too often</h3>
+<p>Selected bluffs may become more profitable.</p>
+<h2>The player should identify situations where the opponent's range is weak and the board</h2><p>supports the player's perceived range.</p>
+<h3>Against players who bet too aggressively</h3>
+<h2>Calling with appropriately strong hands may become more profitable because the opponent's</h2><p>range can include bluffs and weaker holdings.</p>
+<h3>Against players who rarely bluff</h3>
+<p>Large calls with marginal hands may have negative expected value.</p>
+<h2>The player should not assume every opponent is bluffing simply because a bluff is theoretically</h2><p>possible.</p>
+<h2>The practical lesson is that expected value depends on realistic assumptions about the</h2><p>opponent.</p>
+<h2>A mathematical calculation based on an inaccurate range estimate can produce a misleading</h2><p>answer.</p>
+<h2>16. Common Expected Value Mistakes</h2>
+<h2><strong>Judging decisions by the result</strong></h2>
+<h2>Winning a hand does not prove that the decision was profitable. Losing a hand does not prove</h2><p>that the decision was wrong.</p>
+<h2><strong>Ignoring probabilities</strong></h2>
+<h2>A large possible win does not automatically make a decision profitable. The probability of</h2><p>achieving that win matters.</p>
+<h2><strong>Ignoring the amount at risk</strong></h2>
+<h2>A decision that can win a large pot may still be unprofitable if the player must risk too much</h2><p>money.</p>
+<h2><strong>Confusing expected value with guaranteed profit</strong></h2>
+<p>EV is an average over repeated situations. It does not predict the result of the next hand.</p>
+<h2><strong>Using unrealistic opponent assumptions</strong></h2>
+<p>A calculation is only as reliable as the assumptions behind it.</p>
+<h2><strong>Ignoring rake</strong></h2>
+<p>Rake can turn a marginally profitable decision into a losing one.</p>
+<h2><strong>Continuing because of sunk costs</strong></h2>
+<p>Money already invested is not a reason to make another unprofitable investment.</p>
+<h2><strong>Treating every aggressive action as profitable</strong></h2>
+<p>Betting and raising are not automatically better than checking or folding.</p>
+<h2><strong>Ignoring variance</strong></h2>
+<p>A losing session does not necessarily mean the player made poor decisions.</p>
+<h2><strong>Overcomplicating ordinary decisions</strong></h2>
+<h2>The purpose of EV is to improve practical judgment. A player should not spend several minutes</h2><p>calculating a marginal decision during a live hand.</p>
+<h2>17. A Practical Expected Value Decision System</h2>
+<p>Before making an important decision, consider the following process.</p>
+<h2><strong>Step 1: Identify the available actions.</strong></h2>
+<p>Can the player check, call, bet, raise, or fold?</p>
+<h2><strong>Step 2: Identify the possible outcomes.</strong></h2>
+<p>What happens if the opponent folds, calls, raises, or reaches showdown?</p>
+<h2><strong>Step 3: Estimate the probabilities.</strong></h2>
+<p>How likely is each outcome based on the opponent's range and observed behavior?</p>
+<h2><strong>Step 4: Identify the financial result of each outcome.</strong></h2>
+<p>How much does the player win or lose in each case?</p>
+<h2><strong>Step 5: Compare the available actions.</strong></h2>
+<p>Which action produces the best expected result?</p>
+<h2><strong>Step 6: Consider future betting.</strong></h2>
+<h2>A call on the flop may create additional decisions on the turn and river. The player should not</h2><p>assume that the hand ends immediately.</p>
+<h2><strong>Step 7: Account for rake and practical conditions.</strong></h2>
+<p>Marginal decisions should be evaluated carefully.</p>
+<h2><strong>Step 8: Avoid sunk cost thinking.</strong></h2>
+<p>Do not continue simply because money has already been invested.</p>
+<h2><strong>Step 9: Make the best decision with the available information.</strong></h2>
+<h2>The player does not need perfect certainty. The player needs a reasonable estimate and a</h2><p>disciplined process.</p>
+<h2><strong>Step 10: Evaluate the decision afterward.</strong></h2>
+<p>Review the reasoning, not just the result.</p>
+<h2>18. Expected Value Practice Examples</h2>
+<h3>Example 1: A profitable call</h3>
+<p>The pot contains $100.</p>
+<p>An opponent bets $50.</p>
+<p>The player must call $50.</p>
+<p>The player estimates having 30% equity against the opponent's range.</p>
+<p>The player wins $150 net when the call succeeds and loses $50 when it fails.</p>
+<h2><strong>Calculation:</strong></h2>
+<ul><li>30% × $150 = $45.</li><li>70% × −35.</li><li>Expected value = +$10.</li></ul>
+<p><strong>Decision:</strong> The call is profitable under the assumptions.</p>
+<h3>Example 2: An unprofitable call</h3>
+<p>The same pot and bet are used.</p>
+<p>The player estimates having only 20% equity.</p>
+<h2><strong>Calculation:</strong></h2>
+<ul><li>20% × $150 = $30.</li><li>80% × −40.</li><li>Expected value = −$10.</li></ul>
+<p><strong>Decision:</strong> Folding is preferable under the simplified assumptions.</p>
+<h3>Example 3: A profitable bluff</h3>
+<p>The player bets $50 into a $100 pot.</p>
+<p>The opponent folds 50% of the time.</p>
+<p>The player wins $100 when the opponent folds and loses $50 when called.</p>
+<h2><strong>Calculation:</strong></h2>
+<ul><li>50% × $100 = $50.</li><li>50% × −25.</li><li>Expected value = +$25.</li></ul>
+<p><strong>Decision:</strong> The bluff is profitable if the fold estimate is accurate.</p>
+<h3>Example 4: An unprofitable bluff</h3>
+<p>The same bluff is attempted against an opponent who folds only 25% of the time.</p>
+<h2><strong>Calculation:</strong></h2>
+<ul><li>25% × $100 = $25.</li><li>75% × −37.50.</li><li>Expected value = −$12.50.</li></ul>
+<p><strong>Decision:</strong> The bluff should generally be avoided.</p>
+<h3>Example 5: A correct fold</h3>
+<p>The player has invested $60 in the pot.</p>
+<p>An opponent now makes a large bet.</p>
+<p>The player estimates that calling would have negative expected value.</p>
+<p><strong>Decision:</strong> Fold.</p>
+<h2>The earlier $60 is already invested. Calling requires a new investment that must be evaluated</h2><p>on its own merits.</p>
+<h3>Example 6: A profitable decision that loses</h3>
+<p>The player calls a bet with 35% equity when the pot odds require only 25%.</p>
+<p>The opponent wins the hand.</p>
+<p><strong>Decision:</strong> The call may still have been correct.</p>
+<h2>The player had more equity than the price required. The loss was an unfavorable outcome, not</h2><p>necessarily a strategic mistake.</p>
+<p>Expected value is the financial foundation behind poker decisions.</p>
+<p>It helps explain why some calls, bets, raises, checks, and folds are profitable over time.</p>
+<p>The most important principles are:</p>
+<ul><li>Expected value measures the average financial result of a decision over repeated situations.</li><li>Positive EV represents a profitable decision under the assumptions used.</li><li>Negative EV represents a losing decision.</li><li>Zero EV represents a break-even decision.</li><li>A correct decision can lose an individual hand.</li><li>A poor decision can win an individual hand.</li><li>Pot odds establish the equity required for a call.</li><li>Expected value measures the financial result of calling with a particular amount of equity.</li><li>Bluffing depends on the likelihood of making an opponent fold.</li><li>Value betting earns money when weaker hands call.</li><li>Checking and folding can both be profitable actions.</li><li>Money already invested should not justify an additional negative-EV decision.</li><li>Variance causes actual results to differ from expected results.</li><li>Opponent tendencies and accurate range estimates are essential to practical EV decisions.</li></ul>
+<h2>**The central lesson is that poker should be judged by the quality of decisions over time, not by</h2><p>the result of a single hand.**</p>
+<h2>A player who consistently makes positive-EV decisions gives himself the best opportunity to</h2><p>become profitable over the long run.</p>
+<h2>The next chapter examines equity realization: why having a certain percentage of equity does</h2><p>not always mean a player will collect that percentage of the pot, and how position, aggression, and future betting affect the value of a hand.</p><nav class="chapter-nav"><a class="prev" href="chapter-28.html">← Previous</a><a class="next" href="chapter-30.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>

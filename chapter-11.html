@@ -1,61 +1,217 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Building Position-Based Opening Ranges | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"><style>.chapter-visual{margin:1.8rem 0 2.2rem;padding:1rem;background:#092b25;border:1px solid #28574b;border-radius:16px;color:#f4eedf}.chapter-visual svg{display:block;width:100%;height:auto;max-height:330px}.chapter-visual figcaption{font-size:.82rem;color:#c6d8ce;text-align:center;margin-top:.5rem;letter-spacing:.02em}.chapter-visual svg *{stroke:#d6e5dc;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.chapter-visual svg text{stroke:none;fill:#f4eedf;font:700 14px Arial,sans-serif;text-anchor:middle}.chapter-visual svg text.small{font-size:12px;font-weight:400;fill:#c6d8ce}.chapter-visual svg .red{fill:#e58a85}.chapter-visual svg .gold{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg .green{fill:#6eaa83;stroke:#6eaa83}.chapter-visual svg .dark{fill:#17382f}.chapter-visual svg rect{fill:#17483c}.chapter-visual svg rect.gold{fill:#d7b46a}.chapter-visual svg rect.cell{fill:#286354;stroke:#497e6e;stroke-width:1}.chapter-visual svg .cards rect{fill:#f4eedf;stroke:#d7b46a}.chapter-visual svg .seat circle{fill:#d7b46a;stroke:#d7b46a}.chapter-visual svg ellipse{fill:#124638;stroke:#d6e5dc}</style></head><body><header class="top"><a href="index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><figure class="chapter-visual"><svg viewBox="0 0 500 310" role="img" aria-label="Position-based opening ranges"><title>Position-based opening ranges</title><g><rect x="55" y="75" width="90" height="115" rx="8"/><rect x="155" y="75" width="90" height="115" rx="8"/><rect x="255" y="75" width="90" height="115" rx="8"/><rect x="355" y="75" width="90" height="115" rx="8"/><path d="M75 165L125 165M175 145L225 145M275 120L325 120M375 95L425 95"/><text x="100" y="215" class="small">UTG</text><text x="200" y="215" class="small">MP</text><text x="300" y="215" class="small">CO</text><text x="400" y="215" class="small">BTN</text><text x="250" y="265" class="small">Illustrative widening, not a chart of exact hands</text></g></svg><figcaption>Opening ranges generally widen toward the button</figcaption></figure><h1 id="chapter-11-building-position-based-opening-ranges">Chapter 11 —
-Building Position-Based Opening Ranges</h1>
-<p>An opening range is the collection of hands a player chooses to raise
-when action folds to that player. A range is not a promise to play every
-listed hand. It is a framework for making consistent decisions while
-recognizing that table conditions matter.</p>
-<h2 id="begin-with-the-seats">Begin with the seats</h2>
-<p>In a full-ring game, early position means several players remain to
-act. Middle position has fewer players behind. The cutoff and button are
-late positions, while the small blind and big blind are the blinds. In a
-six-handed game, the labels and number of players differ, but the
-principle remains: the later the seat, the fewer opponents remain who
-can act after the raise.</p>
-<p>A sensible opening range is narrowest from the earliest seats and
-becomes wider toward the button. The small blind is a special case. It
-is out of position after the flop and the big blind receives a discount,
-so opening strategy from the small blind should not simply copy the
-button range.</p>
-<h2 id="use-a-range-framework-not-a-rigid-chart">Use a range framework,
-not a rigid chart</h2>
-<p>A practical starting framework is to open premium pairs and strong
-broadway hands from every position, add medium pairs and stronger suited
-aces as position improves, and include selected suited connectors,
-suited one-gappers, and weaker broadway hands from late position. The
-weakest offsuit hands are usually the first hands removed from
-early-position ranges.</p>
-<p>This framework describes the shape of a range, not exact
-solver-approved combinations. Exact ranges vary with table size, rake,
-raise size, and the players behind. A chart should be treated as a
-reference that helps maintain discipline, not as a substitute for
-understanding the situation.</p>
-<h2 id="adjust-for-the-table-structure">Adjust for the table
-structure</h2>
-<p>If the game is unusually loose and several players frequently call,
-marginal opens lose some value because they are more likely to see a
-flop multiway. If the blinds are tight, late-position steals can become
-more attractive. If aggressive players are seated behind, opening the
-bottom of a range becomes less appealing because a three-bet may force a
-fold.</p>
-<p>The size of the open matters too. Larger raises risk more to win the
-blinds and make the pot bigger when called. Smaller raises risk less but
-may invite more callers. Choose a size that fits the game and use it
-consistently enough that it does not reveal hand strength.</p>
-<h2 id="a-simple-construction-exercise">A simple construction
-exercise</h2>
-<p>Build the range in layers. First include hands that are clearly
-strong enough to open. Next add hands that benefit from position and can
-make strong pairs or draws. Finally consider the marginal hands at the
-edge of the range. Ask how often the blinds defend, how often players
-behind three-bet, and how well the hand performs when called.</p>
-<p>If the answer is uncertain, leave the marginal hand out. A player
-does not need to open every theoretically marginal combination to play a
-sound low-stakes game.</p>
-<h2 id="chapter-takeaway">Chapter takeaway</h2>
-<p>Opening ranges widen with position because fewer opponents remain and
-postflop position improves. The range should still reflect table size,
-rake, raise size, and players behind.</p>
-<p><strong>At the table:</strong> Use a tighter opening range early,
-widen deliberately in late position, and avoid treating any chart as a
-command to ignore the actual game.</p>
-<nav class="chapter-nav"><a class="prev" href="chapter-10.html">← Previous</a><a class="next" href="chapter-12.html">Next chapter →</a></nav><p class="back"><a href="index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Building Position-Based Opening Ranges | Practical Low-Stakes GTO</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a href="practical-low-stakes-gto/index.html" class="brand">PRACTICAL <b>LOW-STAKES GTO</b></a><a href="practical-low-stakes-gto/index.html#contents">Contents</a></header><main class="reading"><div class="eyebrow">JACK POWERS · PRACTICAL LOW-STAKES GTO</div><h1>Chapter 11 — Building Position-Based Opening Ranges</h1><p>A player sitting at a poker table does not have the same opening opportunities from every seat.</p>
+<h2>When the action reaches a player in early position, several opponents remain who may hold</h2><p>strong hands. When the action reaches the button, only the two blinds remain. That difference creates an opportunity to play more hands profitably from late position.</p>
+<p>This is one of the most important ideas in practical GTO.</p>
+<h2>A player should not use one fixed starting-hand list for every seat. Instead, the player should</h2><p>use a series of opening ranges that become progressively wider as position improves.</p>
+<h2>This chapter develops a practical opening system for live 2 and 3 Texas Hold'em games. The</h2><p>ranges are designed to provide a disciplined starting point without requiring a solver or memorization of complicated frequency charts.</p>
+<h2>The goal is consistency: know which hands generally belong in an opening range, understand</h2><p>why that range changes by position, and recognize when the action in front of the player requires a different decision.</p>
+<p>1. What Is an Opening Range? An opening range is the group of hands a player chooses to raise with when everyone before that player has folded.</p>
+<p>For example, suppose a player is under the gun and receives A♠ K♦.</p>
+<p>If everyone has folded, the player can open the pot by raising.</p>
+<p>If the player receives 7♣ 3♦, the normal decision is to fold.</p>
+<p>The opening range is the collection of hands that fall between those decisions.</p>
+<p>It is important to distinguish an opening range from a calling range or a three-betting range.</p>
+<ul><li>Opening range: Hands used to make the first raise when the pot has not been entered.</li><li>Calling range: Hands used to call an existing bet or raise.</li><li>Three-betting range: Hands used to reraise an initial raise.</li></ul>
+<p>This chapter deals primarily with opening an unopened pot.</p>
+<p>The other situations are covered in later chapters.</p>
+<p>2. Why Opening Ranges Change by Position Imagine a nine-handed poker table.</p>
+<h2>The player under the gun acts first before the flop. The player on the button acts near the end of</h2><p>the preflop sequence.</p>
+<h2>The under-the-gun player has eight opponents who may still act. The button has only the small</h2><p>blind and big blind remaining.</p>
+<p>That difference affects risk.</p>
+<h2>When an early-position player raises with a marginal hand, several opponents can still wake up</h2><p>with strong holdings. The raiser is also more likely to play the remainder of the hand out of position.</p>
+<h2>When the button raises, there are fewer opponents left to act. If the blinds call, the button will</h2><p>usually have position after the flop.</p>
+<p>Position provides information and control.</p>
+<h2>A player acting later can observe what opponents do before making a decision. That advantage</h2><p>makes it possible to open a wider range of hands.</p>
+<p>The practical rule is:</p>
+<h2>The earlier the position, the stronger the opening range should be. The later the position,</h2><p>the wider the opening range can become.</p>
+<h2>This does not mean that every late-position hand is automatically profitable. It means the player</h2><p>has more opportunities to enter the pot with hands that would be unsuitable from early position.</p>
+<p>3. Understanding the Positions The exact number of seats and their labels can vary depending on the table size. For this chapter, the examples use a typical nine-handed table.</p>
+<p>The positions are:</p>
+<h2>Position                        Description</h2><p>Under the gun (UTG) First player to act before the flop Middle position (MP) Seats following early position Hijack (HJ)              Seat immediately before the cutoff Cutoff (CO)              Seat immediately before the button Dealer position; last to act after the Button (BTN) flop Small blind (SB)         First blind position</p>
+<h2>Big blind (BB)        Second blind position</h2>
+<h2>The hijack is included because it is a useful late-position seat. The opening ranges become</h2><p>wider as the action moves from early position toward the button.</p>
+<h2>The blinds are different. They have already posted forced bets and face special decisions. Their</h2><p>opening and defending strategies require separate consideration.</p>
+<p>4. Under-the-Gun Opening Range Under the gun is the most restrictive position.</p>
+<h2>The player acts first and has no information about what the other players intend to do. Eight</h2><p>opponents may still enter the pot.</p>
+<h2>A practical opening range should therefore emphasize hands that perform well against a</h2><p>relatively strong group of possible opponents.</p>
+<p>A conservative baseline includes:</p>
+<h2>Pocket pairs</h2>
+<ul><li>A-A</li><li>K-K</li><li>Q-Q</li><li>J-J</li><li>10-10</li><li>9-9</li><li>8-8</li></ul>
+<h2>Strong aces</h2>
+<ul><li>A-K suited</li><li>A-K offsuit</li><li>A-Q suited</li><li>A-Q offsuit</li><li>A-J suited</li></ul>
+<h2>Strong suited broadway hands</h2>
+<ul><li>K-Q suited</li><li>K-J suited</li><li>Q-J suited</li></ul>
+<h2>Selected additional hands</h2>
+<ul><li>A-J offsuit</li><li>7-7, depending on table conditions and the player's comfort</li></ul>
+<h2>This is a practical baseline, not a universal solver chart. A tighter range may be appropriate at a</h2><p>particularly aggressive table or when players behind frequently three-bet.</p>
+<p>The important point is to avoid opening weak hands simply because they look interesting.</p>
+<h2>Hands such as A-8 offsuit, K-9 offsuit, Q-9 offsuit, and weak suited connectors are generally</h2><p>poor candidates for an early-position opening range in a full-ring game.</p>
+<h2>Why the early range is tight</h2><p>Consider A-J offsuit.</p>
+<h2>It is a respectable hand, but several opponents remain. A player who raises with A-J and</h2><p>receives a call from an opponent holding A-Q or A-K may be dominated.</p>
+<p>The same problem can occur with K-Q offsuit and weaker pocket pairs.</p>
+<h2>The early-position range reduces the frequency of these difficult situations by emphasizing</h2><p>hands with stronger overall potential.</p>
+<p>5. Middle-Position Opening Range Middle position allows the player to open more hands than under the gun.</p>
+<h2>Several opponents have already acted, so fewer players remain behind. However, there are still</h2><p>enough opponents left that the player should maintain a reasonably disciplined range.</p>
+<p>A practical middle-position opening range can include:</p>
+<h2>Pocket pairs</h2>
+<ul><li>A-A through 6-6</li></ul>
+<h2>Strong and medium aces</h2>
+<ul><li>A-K suited and offsuit</li><li>A-Q suited and offsuit</li><li>A-J suited and offsuit</li><li>A-10 suited</li><li>A-10 offsuit, depending on the exact seat and table</li></ul>
+<h2>Suited broadway hands</h2>
+<ul><li>K-Q suited</li><li>K-J suited</li><li>K-10 suited</li><li>Q-J suited</li><li>Q-10 suited</li><li>J-10 suited</li></ul>
+<h2>Selected offsuit broadway hands</h2>
+<ul><li>K-Q offsuit</li><li>K-J offsuit</li><li>Q-J offsuit</li></ul>
+<h2>Selected suited connectors</h2>
+<ul><li>10-9 suited</li><li>9-8 suited</li></ul>
+<h2>The range is wider than the under-the-gun range, but it is not an invitation to play every suited</h2><p>hand.</p>
+<h2>The player should still avoid weak offsuit combinations and hands that frequently make</h2><p>dominated pairs.</p>
+<h2>Middle position is a transition between the conservative early-position strategy and the more</h2><p>aggressive late-position strategy.</p>
+<p>6. The Hijack Opening Range The hijack is the seat immediately before the cutoff.</p>
+<p>It is often treated as a late-position opportunity because fewer opponents remain.</p>
+<p>A player in the hijack can begin adding hands that would normally be folded from early position.</p>
+<p>A practical range can include:</p>
+<h2>Pocket pairs</h2>
+<ul><li>All pocket pairs</li></ul>
+<h2>Aces</h2>
+<ul><li>A-K through A-8 suited</li><li>A-K through A-10 offsuit</li></ul>
+<h2>Suited kings</h2>
+<ul><li>K-Q through K-9 suited</li></ul>
+<h2>Suited queens</h2>
+<ul><li>Q-J through Q-9 suited</li></ul>
+<h2>Suited jacks and connectors</h2>
+<ul><li>J-10 through J-8 suited</li><li>10-9 suited</li></ul>
+<ul><li>9-8 suited</li><li>8-7 suited</li></ul>
+<h2>Selected offsuit broadway hands</h2>
+<ul><li>K-Q offsuit</li><li>K-J offsuit</li><li>Q-J offsuit</li><li>J-10 offsuit</li></ul>
+<p>The precise lower boundary should depend on the table and the players still to act.</p>
+<h2>If the cutoff and button are aggressive three-bettors, the hijack should not automatically use the</h2><p>widest version of this range.</p>
+<h2>If the players behind are passive and rarely reraise, a somewhat wider opening range may be</h2><p>reasonable.</p>
+<h2>The player should recognize that the hijack is not as favorable as the button. Two or more</h2><p>players may still have position after the flop if they call.</p>
+<p>7. Cutoff Opening Range The cutoff is one of the most profitable positions from which to open.</p>
+<p>Only the button and the two blinds remain to act.</p>
+<p>A cutoff raise can win the blinds immediately. If called, the cutoff may still have position against the blinds, although a button call would put the cutoff out of position after the flop.</p>
+<p>A practical cutoff range can include:</p>
+<h2>Pocket pairs</h2>
+<ul><li>All pocket pairs</li></ul>
+<h2>Aces</h2>
+<ul><li>All suited aces</li><li>A-K through A-9 offsuit</li></ul>
+<h2>Kings</h2>
+<p>●    K-2 through K-9 suited, with the weakest combinations more dependent on table conditions ●    K-Q through K-9 offsuit</p>
+<h2>Queens</h2>
+<ul><li>Q-5 through Q-9 suited</li><li>Q-J through Q-8 offsuit</li></ul>
+<h2>Jacks</h2>
+<ul><li>J-7 through J-9 suited</li><li>J-10 through J-8 offsuit</li></ul>
+<h2>Suited connectors and one-gappers</h2>
+<ul><li>10-9 suited</li><li>10-8 suited</li><li>9-8 suited</li><li>9-7 suited</li><li>8-7 suited</li><li>7-6 suited</li></ul>
+<p>This is a wider range than the early-position ranges.</p>
+<h2>The player should still avoid treating every hand listed as an automatic raise. The weakest</h2><p>combinations are more sensitive to the blinds, stack sizes, and the likelihood of facing a three- bet.</p>
+<p>The cutoff is a good position for learning how to open more hands without becoming careless.</p>
+<p>8. Button Opening Range The button is the most favorable position at the table.</p>
+<h2>After the flop, the button acts last when the hand is heads-up or when the button is involved with</h2><p>players in the blinds. That positional advantage makes it possible to play a wider range than from any other seat.</p>
+<p>A practical button opening range can include:</p>
+<h2>Pocket pairs</h2>
+<ul><li>All pocket pairs</li></ul>
+<h2>Aces</h2>
+<ul><li>All suited aces</li><li>Most offsuit aces</li></ul>
+<h2>Kings</h2>
+<ul><li>All suited kings</li><li>Many offsuit kings</li></ul>
+<h2>Queens</h2>
+<ul><li>Most suited queens</li><li>Selected offsuit queens</li></ul>
+<h2>Jacks</h2>
+<ul><li>Most suited jacks</li><li>Selected offsuit jacks</li></ul>
+<h2>Broadway and connected hands</h2>
+<ul><li>Most suited broadway combinations</li><li>J-10 offsuit</li><li>10-9 offsuit</li><li>9-8 offsuit</li></ul>
+<h2>Suited connectors</h2>
+<ul><li>10-9 suited</li><li>9-8 suited</li><li>8-7 suited</li><li>7-6 suited</li><li>6-5 suited</li><li>Selected lower suited connectors</li></ul>
+<h2>Selected suited one-gappers</h2>
+<ul><li>10-8 suited</li><li>9-7 suited</li><li>8-6 suited</li><li>7-5 suited</li></ul>
+<p>The button can open hands that would be clear folds from early position.</p>
+<p>However, a wide button range still needs discipline.</p>
+<h2>If the blinds are aggressive and frequently three-bet, the player should tighten the weakest part</h2><p>of the range. If the blinds fold too often, a wider opening range can become attractive.</p>
+<p>The purpose is to use position to create opportunities, not to play every two cards.</p>
+<p>9. Small Blind Considerations The small blind is a special position.</p>
+<h2>The player has already posted half a blind, but that does not mean the player should enter the</h2><p>pot simply because some money is already invested.</p>
+<p>When everyone folds to the small blind, the player has an opportunity to raise.</p>
+<p>However, the big blind remains behind and will have position after the flop if the big blind calls.</p>
+<p>The small blind therefore has a positional disadvantage.</p>
+<h2>A practical small-blind opening strategy should emphasize hands that can withstand a call or a</h2><p>three-bet.</p>
+<p>A reasonable starting range includes:</p>
+<ul><li>All pocket pairs.</li><li>Strong suited aces.</li><li>Most strong offsuit aces.</li><li>Strong suited kings and queens.</li><li>Strong broadway combinations.</li><li>Selected suited connectors.</li></ul>
+<h2>The small blind should generally avoid excessive limping and should not assume that a weak</h2><p>hand becomes playable because half a blind has already been posted.</p>
+<h2>There are situations in advanced poker strategy where a small-blind limping range can be</h2><p>useful. This chapter establishes a simpler baseline: when the action folds to the small blind, use a deliberate raising strategy rather than entering randomly.</p>
+<p>The small blind's strategy when facing a raise is different and will be covered in Chapter 14.</p>
+<p>10. Big Blind Considerations The big blind is also different from the other positions.</p>
+<h2>The player has already posted a full blind and may receive an opportunity to check when</h2><p>nobody raises.</p>
+<h2>If everyone folds to the small blind and the small blind completes, the big blind can check and</h2><p>see the flop without putting in additional money.</p>
+<p>If the small blind raises, the big blind must decide whether to fold, call, or reraise.</p>
+<h2>The big blind does not use an ordinary opening range when facing an unopened pot because it</h2><p>is already the forced blind position.</p>
+<h2>Its strategy is primarily about defending against raises and completing or checking when</h2><p>permitted.</p>
+<p>That distinction is important.</p>
+<h2>A player should not confuse the big blind's defense range with the range used to open a pot</h2><p>from another position.</p>
+<p>Chapter 14 examines blind defense in detail.</p>
+<p>11. A Position-Based Opening Reference The following table summarizes the general progression.</p>
+<h2>Range</h2><p>Position                         Opening approach width Under the gun Strong hands and selected premium combinations               Tightest Strong hands plus additional pairs and suited Middle position                                                            Tight broadways Hijack            Adds more suited aces, kings, queens, and connectors Medium Cutoff            Opens a substantially wider range                        Wide Button            Uses the widest ordinary opening range                   Widest Small blind       Selective raising strategy with positional disadvantage Special case Big blind         Primarily a defending position                           Special case</p>
+<p>The exact hand boundaries will vary with table size and conditions.</p>
+<h2>A six-handed game has fewer seats than a nine-handed game. A player who is under the gun at</h2><p>a six-handed table is not facing the same number of opponents as a player under the gun at a full table.</p>
+<h2>For that reason, the ranges in this chapter should be understood as a practical full-ring baseline,</h2><p>not as a universal chart for every game.</p>
+<p>12. Choosing an Opening Raise Size A good opening range needs a consistent raising strategy.</p>
+<h2>For many live 2 and 3 games, a player may begin with a standard opening raise in the</h2><p>neighborhood of three to four big blinds, adjusting for the room's normal raise sizes and the action at the table.</p>
+<p>Examples:</p>
+<ul><li>In a 2 game, a three-big-blind raise is $6.</li><li>In a 3 game, a three-big-blind raise is $9.</li></ul>
+<p>Live games frequently require larger raises because several players may call small raises.</p>
+<h2>The objective is to choose a size that makes sense for the game rather than automatically</h2><p>copying an online sizing strategy.</p>
+<h2>The player should generally avoid changing the raise size based on whether the hand is strong</h2><p>or weak.</p>
+<h2>If premium hands receive large raises while weaker opening hands receive small raises,</h2><p>observant opponents may recognize the pattern.</p>
+<p>A consistent sizing approach helps protect the range.</p>
+<p>The next chapter will examine raising, calling, and folding in greater detail.</p>
+<p>13. Adjusting the Opening Range Without Abandoning the System A practical GTO baseline is not a rigid list that must be followed regardless of circumstances.</p>
+<h2>The player should recognize conditions that make the weakest part of an opening range less</h2><p>attractive.</p>
+<p>For example:</p>
+<h2>Aggressive players behind</h2>
+<p>If players behind frequently three-bet, opening marginal hands becomes less appealing.</p>
+<h2>Very passive blinds</h2>
+<p>If the blinds rarely defend, opening from the cutoff and button becomes more attractive.</p>
+<h2>Short effective stacks</h2>
+<h2>Speculative hands may lose some of their appeal when there is not enough money behind to</h2><p>justify entering for their implied potential.</p>
+<h2>Deep effective stacks</h2>
+<h2>Some suited connectors and small pocket pairs may become more attractive when there is</h2><p>sufficient potential to win additional money after making a strong hand.</p>
+<h2>Unusually large live raises</h2>
+<h2>A player should not automatically use the same opening range when the table's normal raise</h2><p>size is much larger than expected.</p>
+<p>These are adjustments to the baseline, not permission to abandon discipline.</p>
+<h2>The player should first establish a sound default range and then make adjustments for clear</h2><p>reasons.</p>
+<p>14. Common Mistakes in Position-Based Opening Several mistakes occur repeatedly in low-stakes games.</p>
+<h2>Playing the same range from every seat</h2><p>This ignores the difference between early and late position.</p>
+<p>A hand that is reasonable on the button may be a poor opening hand under the gun.</p>
+<h2>Opening too many weak aces</h2>
+<p>An ace is attractive, but weak aces can make dominated top pairs.</p>
+<p>Players should be particularly careful with offsuit aces from early position.</p>
+<h2>Treating suited cards as automatically playable</h2><p>Suitedness improves a hand, but it does not make every combination profitable.</p>
+<h2>Ignoring the players behind</h2><p>A player should consider who is likely to act after the raise.</p>
+<p>Aggressive players behind make the weakest opening hands less attractive.</p>
+<h2>Opening too wide because the table has been quiet</h2><p>A player should not widen the range simply because several hands have been folded.</p>
+<p>Each decision should be based on position and circumstances, not impatience.</p>
+<h2>Confusing opening ranges with calling ranges</h2><p>A hand may be profitable to open but unprofitable to call a large raise with.</p>
+<p>The two decisions are not interchangeable.</p>
+<p>15. Practical Exercises The following situations illustrate how position changes the decision.</p>
+<h2>Situation One: A-J offsuit</h2>
+<p>The player receives A♠ J♦.</p>
+<ul><li>Under the gun: This is near the lower boundary of a conservative full-ring opening range.</li><li>Middle position: Generally a reasonable opening candidate.</li><li>Cutoff: A standard opening candidate.</li><li>Button: A comfortable opening candidate.</li></ul>
+<p>The hand remains the same. Its relative attractiveness improves as position improves.</p>
+<h2>Situation Two: 8-7 suited</h2>
+<p>The player receives 8♠ 7♠.</p>
+<ul><li>Under the gun: Generally fold in the baseline strategy.</li><li>Middle position: Usually fold in a full-ring game.</li><li>Hijack: May become playable under favorable conditions.</li><li>Cutoff: A reasonable candidate.</li></ul>
+<ul><li>Button: A natural candidate for an opening raise.</li></ul>
+<p>The hand benefits from position because it can realize its drawing potential more effectively.</p>
+<h2>Situation Three: A-5 offsuit</h2>
+<p>The player receives A♣ 5♦.</p>
+<ul><li>Under the gun: Generally fold.</li><li>Middle position: Usually fold in a conservative baseline.</li><li>Cutoff: May be considered depending on the table.</li><li>Button: More attractive, although still weaker than suited versions and stronger aces.</li></ul>
+<p>This example demonstrates why having an ace does not automatically make a hand playable.</p>
+<h2>Situation Four: 5-5</h2>
+<p>The player receives 5♠ 5♦.</p>
+<p>●   Under the gun: Can be opened in some strategies, but the player should understand the postflop difficulties. ●   Middle position: Generally playable. ●   Hijack: Playable. ●   Cutoff: Playable. ●   Button: Playable.</p>
+<h2>The hand's set potential gives it value, but stack depth and the amount of resistance from</h2><p>opponents remain important.</p>
+<h2>Chapter 11 Takeaway</h2><p>A strong preflop strategy begins with position-based opening ranges.</p>
+<h2>The player should use a tighter range from early position and progressively expand the range</h2><p>toward the cutoff and button.</p>
+<p>The most important principles are:</p>
+<p>●   An opening range is the group of hands used to make the first raise into an unopened pot. ●   Early position requires stronger starting hands because more opponents remain. ●   Middle position allows additional hands but still requires discipline. ●   The hijack and cutoff offer opportunities to widen the range. ●   The button has the greatest positional advantage and generally supports the widest opening range. ●   The small blind requires special care because it will be out of position after the flop. ●   The big blind is primarily a defending position, not an ordinary opening position. ●   Raise sizing should be consistent and appropriate for the live game. ●   Adjustments should be based on clear circumstances rather than impatience or guesswork.</p>
+<p>The central lesson is simple: position determines how wide a player can profitably open.</p>
+<h2>The next chapter examines what happens after someone enters the pot first. The player must</h2><p>then decide whether to raise, call, or fold—and understand why those three choices are not interchangeable.</p><nav class="chapter-nav"><a class="prev" href="chapter-10.html">← Previous</a><a class="next" href="chapter-12.html">Next →</a></nav><p class="back"><a href="practical-low-stakes-gto/index.html#contents">← Return to the complete table of contents</a></p></main><footer>Practical Low-Stakes GTO · Jack Powers</footer></body></html>
